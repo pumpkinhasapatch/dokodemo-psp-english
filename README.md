@@ -100,8 +100,6 @@ The build scripts use the following programs. **Most of them are downloaded or b
 
 If a program is missing, the build script tells you exactly what it needs and stops before changing anything, so you can install everything in one go and run it again.
 
-> **A note on Wine:** Atlas and GimConv are 32-bit Windows programs. On a 64-bit Linux system you may also need 32-bit support, for example `sudo dpkg --add-architecture i386 && sudo apt update && sudo apt install wine32:i386` on Debian/Ubuntu.
-
 ### Windows
 
 **Requirements:** Windows 10/11, [Python 3](https://www.python.org/downloads) installed to PATH.
@@ -119,10 +117,12 @@ If a program is missing, the build script tells you exactly what it needs and st
 
 **Optional:** a C compiler such as `gcc` (to build bpar from the included source), [pngquant](https://pngquant.org) (downloaded automatically if missing), [PPSSPP emulator](https://ppsspp.org) (the patched build folder is started automatically when PPSSPP is found).
 
+> **A note on Wine:** Atlas and GimConv are 32-bit Windows programs. On a 64-bit Linux system you may also need 32-bit support, for example `sudo dpkg --add-architecture i386 && sudo apt update && sudo apt install wine32:i386` on Debian/Ubuntu.
+
 #### Linux commands
 ```sh
 # Download the translation project source code from GitHub
-git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english
+git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english.git
 
 cd dokodemo-psp-english
 
@@ -133,9 +133,6 @@ sudo chmod -R a+xX ./*
 # pngquant, Atlas, 7-Zip and bpar are set up by the build script automatically,
 # but installing pngquant and gcc yourself also works.
 sudo apt install wine -y
-
-# Allow bpar file extraction tool to run as an executable.
-sudo chmod +x ./tools/bpar/bpar
 
 # Attempt to patch the game based on current source files.
 # Should tell you if any files are missing.
@@ -158,7 +155,7 @@ For how to convert your patched game folder into a disc image or .xdelta file, p
 
 Doko Demo Issyo is a text-focused game with thousands of Japanese messages that need to be translated for this project to work. We could really use your help in searching for new data in the game's files and providing accurate Japanese-English translations.
 
-If you are a skilled programmer or Japanese reader, Join our [Discord server](https://pumpkin.moe/discord) to talk with the translation team and learn more.
+Interested in helping with translation, code, or testing? See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and join our [Discord server](https://pumpkin.moe/discord) to talk with the translation team and learn more.
 
 On GitHub, documentation is provided on [our wiki](https://github.com/pumpkinhasapatch/dokodemo-psp-english/wiki), and you can [create an issue](https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues/new) if you find any bugs or problems with translated text, or fork and open a [pull request](https://github.com/pumpkinhasapatch/dokodemo-psp-english/pulls/new) if you have edited the code in this repository with new fixes or translations.
 
