@@ -44,7 +44,7 @@ Assume the machine output is wrong until it has been checked. In particular:
 - It invents plausible text for lines it cannot actually read, which is
   especially likely with this game's compressed, context-free message fragments.
 - It drops or mangles the game's control codes. Codes like `[WORDn]`, `[VARn]`,
-  `[NYA]`, `[KERO]`, `[LR]` and `[HEART]` are not decoration; the game will
+  `[NYA]`, `[KERO]`, `[LR]` and `♥` are not decoration; the game will
   misbehave or crash if they are altered. See `scripts/extract_ksc_strings.py`.
 - It loses character voice. Toro, Suzuki, Jun, Pierre and Ricky do not sound
   alike, and a model with no context will flatten them into the same voice.

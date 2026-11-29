@@ -8,7 +8,7 @@ Special codes:
   - [NYA] = 17 17 00 (Pokepi catchphrase: "meow", "woof", "beep", "squeak")
   - [KERO] = 17 1A 00 (similar to [NYA], used by Ricky/KAERU.KSC only)
   - [LR] = 0A (line return)
-  - [HEART] = 85 40 (heart symbol)
+  - ♥ = 85 40 (heart symbol)
 
 Strings start after byte 0x48 or 0x8E and end at null byte 0x00.
 BUT: Must verify 0x48/0x8E are not part of valid Shift-JIS sequences:
@@ -91,7 +91,7 @@ def extract_strings(filepath):
                 
                 # Check for heart symbol: 85 40
                 if b == 0x85 and j + 1 < len(data) and data[j+1] == 0x40:
-                    text_bytes.extend(b'[HEART]')
+                    text_bytes.extend(b'♥')
                     j += 2
                     continue
                 
@@ -226,7 +226,7 @@ def main():
     with open(txt_file, 'w', encoding='utf-8') as f:
         f.write(f"# Extracted Shift-JIS strings from {filepath}\n")
         f.write(f"# Total strings: {len(strings)}\n")
-        f.write(f"# Special codes: [WORDn] = 16 14 n 00 16, [VARn] = 14 n 00, [NYA] = 17 17 00, [KERO] = 17 1A 00, [LR] = 0A, [HEART] = 85 40\n")
+        f.write(f"# Special codes: [WORDn] = 16 14 n 00 16, [VARn] = 14 n 00, [NYA] = 17 17 00, [KERO] = 17 1A 00, [LR] = 0A, ♥ = 85 40\n")
         f.write("="*100 + "\n\n")
         
         for s in strings:
@@ -242,14 +242,14 @@ def main():
     var_count = sum(1 for s in strings if any(f'[VAR' in s['text'] for i in range(256)))
     meow_count = sum(1 for s in strings if '[NYA]' in s['text'])
     kero_count = sum(1 for s in strings if '[KERO]' in s['text'])
-    heart_count = sum(1 for s in strings if '[HEART]' in s['text'])
+    heart_count = sum(1 for s in strings if '♥' in s['text'])
     
     print(f"\nStatistics:")
     print(f"  Strings with [WORDn]: {word_count}")
     print(f"  Strings with [VARn]: {var_count}")
     print(f"  Strings with [NYA]: {meow_count}")
     print(f"  Strings with [KERO]: {kero_count}")
-    print(f"  Strings with [HEART]: {heart_count}")
+    print(f"  Strings with ♥: {heart_count}")
 
 
 if __name__ == '__main__':

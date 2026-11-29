@@ -166,7 +166,7 @@ Files without that header, such as `patches/boot.txt` and
 The PSP screen is narrow and the font is proportional. `scripts/char_widths.txt`
 has per-character pixel widths and `scripts/word_wrap.py` wraps text to fit.
 Control codes that appear in extracted text (`[WORDn]`, `[VARn]`, `[NYA]`,
-`[KERO]`, `[LR]`, `[HEART]`) must be preserved exactly; they are byte sequences
+`[KERO]`, `[LR]`, `♥`) must be preserved exactly; they are byte sequences
 the game interprets, not literal text. `scripts/extract_ksc_strings.py`
 documents them.
 
