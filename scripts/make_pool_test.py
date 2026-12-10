@@ -24,7 +24,7 @@ import hashlib
 import os
 import shutil
 import struct
-import subprocess
+import subprocess  # nosec B404 - used only to run this project's own tools, always with an argument list (no shell)
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))   # scripts/
@@ -92,7 +92,7 @@ def bpar_cmd():
 
 
 def bpar(args, cwd=None):
-    r = subprocess.run(bpar_cmd() + args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    r = subprocess.run(bpar_cmd() + args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
     return r
 
 
@@ -128,7 +128,10 @@ def main():
         sys.exit(f"{out} already exists and is not empty. Delete it or pass --out NEWNAME.")
 
     print("Checking the ISO (MD5)...")
-    h = hashlib.md5()
+    try:   # MD5 only identifies the Redump disc image (the build's own check), it is not used for security
+        h = hashlib.md5(usedforsecurity=False)
+    except TypeError:   # Python before 3.9
+        h = hashlib.md5()  # nosec B324
     with open(a.iso, "rb") as f:
         for chunk in iter(lambda: f.read(1 << 22), b""):
             h.update(chunk)
@@ -147,7 +150,7 @@ def main():
 
     py = [sys.executable, "-I"]
     print("Patching BOOT.BIN...")
-    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "patch-boot", boot], check=True)
+    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "patch-boot", boot], check=True)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
     shutil.copyfile(boot, eboot)
     sfo = os.path.join(out, "PSP_GAME", "PARAM.SFO")
     if set_sfo_title(sfo, "DDI POOL TEST"):
@@ -177,7 +180,7 @@ def main():
         if os.path.isdir(pool_dir):
             patches += sorted(os.path.join(pool_dir, n) for n in os.listdir(pool_dir) if n.endswith(".txt"))
     print("Moving the test lines into the pool...")
-    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "apply", orig_ksc, "--out", new_ksc,
+    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "apply", orig_ksc, "--out", new_ksc,  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
                          "--residual-dir", os.path.join(work, "resid")]
                         + (["--inplace"] if a.with_real else []) + patches, check=True)
 

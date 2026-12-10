@@ -36,7 +36,7 @@ normal build left them.
 import argparse
 import os
 import shutil
-import subprocess
+import subprocess  # nosec B404 - used only to run this project's own tools, always with an argument list (no shell)
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -54,7 +54,7 @@ def bpar_cmd():
 
 
 def bpar(args, cwd):
-    return subprocess.run(bpar_cmd() + args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    return subprocess.run(bpar_cmd() + args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
 
 
 # BOOT.BIN link addresses of "addiu $v0,$zero,8" that set the typed-word length limit
@@ -121,7 +121,7 @@ def main():
         print("BOOT.BIN already has the pool handlers (this build was run through pool_build.py before).")
     else:
         print("Adding the pool handlers to BOOT.BIN...")
-        r = subprocess.run(py + [pool, "patch-boot", boot_new])
+        r = subprocess.run(py + [pool, "patch-boot", boot_new])  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
         if r.returncode != 0:
             shutil.rmtree(work)
             sys.exit("\nBOOT.BIN was not changed. It does not look like an unpatched BOOT.BIN: run the normal build again, then this script.")
@@ -143,7 +143,7 @@ def main():
 
     new_ksc = os.path.join(work, "insert", "NEKO.KSC")
     print("Applying Toro's patches with the pool tool...")
-    subprocess.run(py + [pool, "apply", orig_ksc, "--out", new_ksc, "--inplace"] + (["--no-op-rewrite"] if a.no_op_rewrite else []) + [
+    subprocess.run(py + [pool, "apply", orig_ksc, "--out", new_ksc, "--inplace"] + (["--no-op-rewrite"] if a.no_op_rewrite else []) + [  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
                          "--residual-dir", os.path.join(work, "resid")] + patches, check=True)
 
     # How big is NEKO.KSC inside DATA.BP right now? (the original size on a fresh build, bigger on a rerun)
