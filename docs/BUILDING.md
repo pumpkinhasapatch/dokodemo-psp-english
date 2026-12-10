@@ -56,6 +56,10 @@ Run `python scripts/pool_build.py --help` for the full list.
 - **Old text still shows:** build from a fresh clone. Stale files in `patches/` or `build/` from an older checkout are picked up.
 - **`bpar` errors:** run step 1 first; step 2 needs `build/` and `extract/` from it.
 
+## Security scanners
+
+Starting other programs goes through one helper, `scripts/run_tool.py`. It runs argument lists only (no shell) and refuses anything except the running Python, `sh`, or a program inside `tools/` or `scripts/`. Static analysers (Codacy, Bandit, Semgrep) flag any subprocess call; the remaining ones are false positives for that reason and are marked in the code.
+
 ## Checking patch files
 
 ```
