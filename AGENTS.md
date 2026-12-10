@@ -27,7 +27,10 @@ Do not assume you can test end-to-end. See "Testing" below.
 | `patches/` | Atlas text scripts. `boot.txt` and per-character message files. |
 | `textures/GUI/` | English UI textures as `.png`, in per-menu folders. Exported from private vector sources, not edited in place. |
 | `xmb/` | Game icon and background shown in the XMB / PPSSPP menu. |
-| `scripts/` | Python and batch helpers for translators. Not part of the build. |
+| `patches/pool/` | Toro's extra lines, applied by `scripts/pool_build.py` (not Atlas). Highest priority of the pool layers, `toro_*.txt` A-Z, later wins. |
+| `patches/pool_base/`, `patches/pool_base_long/` | Lowest-priority base layer: unreviewed machine translation for the rest of Toro. Replace entries by putting reviewed text in `patches/pool/`. |
+| `scripts/pool_build.py` | Second build step after `build.sh`/`build.cmd`: long-text pool, `NEKO.DIC` words, 16-character word limit. Python 3 standard library only, no new dependencies. |
+| `scripts/` | Python and batch helpers (`ksc_pool.py`, `fix_msgs.py`, `gen_msg_block.py`, `check_patches.py`, ...). See `docs/`. |
 | `tools/` | Third-party programs. Vendored, licensed separately, do not modify. |
 | `shiftjis.tbl` | Shift-JIS character table used by Atlas for text encoding. |
 | `build/`, `extract/`, `insert/` | Generated at build time. Gitignored. |

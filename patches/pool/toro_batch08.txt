@@ -1,0 +1,752 @@
+// Batch 8 of lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//[WORD2]は 海をわたって [WORD1]に帰るんだって〜
+#FIXEDLENGTH(42,0)
+#JMP($45099)
+[WORD2] swims across the sea back to [WORD1], they say～<END>
+
+//途中で 命を落とす [WORD2]も いるらしいの[NYA]…[LR]
+#FIXEDLENGTH(44,0)
+#JMP($45104)
+Some [WORD2] apparently die on the way, [NYA]…[LR]<END>
+
+//[WORD1]の？
+#FIXEDLENGTH(9,0)
+#JMP($45256)
+In [WORD1]?<END>
+
+//[WORD2]に 人口呼吸 してほしい[NYA]〜
+#FIXEDLENGTH(32,0)
+#JMP($453E3)
+I want [WORD2] to give me CPR, [NYA]～<END>
+
+//[WORD2]に オバケが 出るって ウワサが あるんだって〜
+#FIXEDLENGTH(49,0)
+#JMP($455A5)
+They say there's a rumor of a ghost at [WORD2]～<END>
+
+//不幸の手紙が きた[NYA]〜
+#FIXEDLENGTH(22,0)
+#JMP($456C3)
+I got a chain letter, [NYA]～<END>
+
+//[VAR3]00人も いないよ〜
+#FIXEDLENGTH(20,0)
+#JMP($45785)
+There aren't even [VAR3]00 of them～<END>
+
+//[WORD2]が 苦手な 生き物って なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($458BB)
+What creature is [WORD2] bad with?<END>
+
+//そうじ機で [WORD1] 吸い込んじゃった〜
+#FIXEDLENGTH(35,0)
+#JMP($45919)
+The vacuum sucked up [WORD1]～<END>
+
+//[WORD3]…[LR]夜中に ひとりで [WORD2]してたら…
+#FIXEDLENGTH(39,0)
+#JMP($45AF8)
+[WORD3]…[LR]If you [WORD2] alone at night…<END>
+
+//[WORD0]が 飛び出してきたの[NYA]！
+#FIXEDLENGTH(29,0)
+#JMP($45BED)
+[WORD0] popped out, [NYA]!<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($45C0C)
+[WORD0]?<END>
+
+//誰かが のぞいてた 気がする[NYA]〜
+#FIXEDLENGTH(31,0)
+#JMP($45CB5)
+I feel like someone was peeking, [NYA]～<END>
+
+//[WORD1]から？
+#FIXEDLENGTH(11,0)
+#JMP($45CD6)
+From [WORD1]?<END>
+
+//[WORD2]の お部屋に 置いてあるモノって なぁに？
+#FIXEDLENGTH(44,0)
+#JMP($45D51)
+What's in [WORD2]'s room?<END>
+
+//「[VAR1]魔人」が 出てくるの[NYA]〜
+#FIXEDLENGTH(29,0)
+#JMP($45DF3)
+A "[VAR1] genie" comes out, [NYA]～<END>
+
+//ポンポンって たたくと イイ音が するんだって〜
+#FIXEDLENGTH(45,0)
+#JMP($45EC8)
+If you pat it, it makes a nice sound, they say～<END>
+
+//[WORD0]を？
+#FIXEDLENGTH(9,0)
+#JMP($45EF7)
+[WORD0]?<END>
+
+//こわくて [WORD0] 食べらんにゃい…[LR]
+#FIXEDLENGTH(32,0)
+#JMP($45F73)
+I'm too scared to eat [WORD0]…[LR]<END>
+
+//「毒[VAR0]」が いるらしい[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($45FEE)
+Apparently there's a "poison [VAR0]", [NYA]～<END>
+
+//毒[WORD0]？
+#FIXEDLENGTH(9,0)
+#JMP($4600F)
+Poison [WORD0]?<END>
+
+//すぐに 毒を 吸い出して[NYA]！
+#FIXEDLENGTH(27,0)
+#JMP($46059)
+Suck the poison out right away, [NYA]!<END>
+
+//夜 ひとりで 寝るの コワイよね…？
+#FIXEDLENGTH(33,0)
+#JMP($4617B)
+Sleeping alone at night is scary, right…?<END>
+
+//ひとりで 行くのは 危険[NYA]…
+#FIXEDLENGTH(27,0)
+#JMP($46352)
+Going alone is dangerous, [NYA]…<END>
+
+//ちょっとだけ 開いたままは 危険[NYA]…
+#FIXEDLENGTH(35,0)
+#JMP($46519)
+Leaving it open a little is dangerous, [NYA]…<END>
+
+//天井を見ちゃ ダメだよ〜
+#FIXEDLENGTH(23,0)
+#JMP($466CE)
+Don't look at the ceiling～<END>
+
+//[WORD2]が よく使うモノって なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($46786)
+What does [WORD2] use a lot?<END>
+
+//[WORD4]のように 見える シミが あるよ〜
+#FIXEDLENGTH(36,0)
+#JMP($46853)
+There's a stain that looks like [WORD4]～<END>
+
+//[WORD2]の 好きな 有名人って だぁれ??
+#FIXEDLENGTH(34,0)
+#JMP($4698B)
+Which celebrity does [WORD2] like??<END>
+
+//[WORD3]の形に 見えてくるの[NYA]〜
+#FIXEDLENGTH(29,0)
+#JMP($46A4D)
+It starts to look like a [WORD3] shape, [NYA]～<END>
+
+//[WORD3]の形？
+#FIXEDLENGTH(11,0)
+#JMP($46A6C)
+A [WORD3] shape?<END>
+
+//[WORD1]の オバケが いるのかも…
+#FIXEDLENGTH(29,0)
+#JMP($46BA3)
+Maybe there's a ghost of [WORD1]…<END>
+
+//なんか 誰かに 見られてる 気がするの〜
+#FIXEDLENGTH(37,0)
+#JMP($46CD5)
+I feel like someone is watching me～<END>
+
+//ち、血が〜
+#FIXEDLENGTH(10,0)
+#JMP($46E73)
+B-blood～<END>
+
+//[WORD1]に血？
+#FIXEDLENGTH(11,0)
+#JMP($46E7F)
+Blood on [WORD1]?<END>
+
+//ミシッ ミシッって…[LR]屋根から 変な音が するよ〜
+#FIXEDLENGTH(46,0)
+#JMP($46FF5)
+Creak, creak…[LR]there's a strange sound from the roof～<END>
+
+//[WORD2]は どんな テレビ番組を 見てるの？
+#FIXEDLENGTH(38,0)
+#JMP($47121)
+What TV shows does [WORD2] watch?<END>
+
+//半透明の [WORD3]が 映るんだって〜
+#FIXEDLENGTH(31,0)
+#JMP($471DE)
+A translucent [WORD3] shows up, they say～<END>
+
+//[WORD2]が よく おでかけする 場所って どこ？
+#FIXEDLENGTH(41,0)
+#JMP($4724B)
+Where does [WORD2] often go out?<END>
+
+//よつんばいの [WORD4]に 出会っちゃうの[NYA]！
+#FIXEDLENGTH(40,0)
+#JMP($47352)
+You run into a [WORD4] on all fours, [NYA]!<END>
+
+//うわーん！ うわーん！
+#FIXEDLENGTH(21,0)
+#JMP($473F0)
+Waaah! Waaah!<END>
+
+//なんか [WORD3]が 重く 感じてくる らしい[NYA]…
+#FIXEDLENGTH(42,0)
+#JMP($474FF)
+Apparently your [WORD3] starts to feel heavy, [NYA]…<END>
+
+//[WORD3]が？
+#FIXEDLENGTH(9,0)
+#JMP($4752B)
+[WORD3]?<END>
+
+//立ち止まらずに そこから 逃げて[NYA]！
+#FIXEDLENGTH(35,0)
+#JMP($47555)
+Don't stop, run away from there, [NYA]!<END>
+
+//うわーん！ うわーん！
+#FIXEDLENGTH(21,0)
+#JMP($47632)
+Waaah! Waaah!<END>
+
+//[WORD2]が よく おでかけする 場所って どこ？
+#FIXEDLENGTH(41,0)
+#JMP($476A2)
+Where does [WORD2] often go out?<END>
+
+//バンッ！ バンッ！[LR]って たたかれるの〜
+#FIXEDLENGTH(37,0)
+#JMP($4776C)
+You get banged on, bang! bang!～<END>
+
+//[WORD3]を？
+#FIXEDLENGTH(9,0)
+#JMP($47793)
+[WORD3]?<END>
+
+//おしっこが 止まらなく なっちゃうん だって〜
+#FIXEDLENGTH(43,0)
+#JMP($4787C)
+Apparently you can't stop peeing～<END>
+
+//[WORD1]が パンパンに はれちゃうん だって〜
+#FIXEDLENGTH(40,0)
+#JMP($47992)
+Apparently your [WORD1] swells up tight～<END>
+
+//[WORD1]が？
+#FIXEDLENGTH(9,0)
+#JMP($479BC)
+[WORD1]?<END>
+
+//そのまま 落ちちゃった[NYA]…
+#FIXEDLENGTH(26,0)
+#JMP($47A69)
+It fell right down, [NYA]…<END>
+
+//[WORD1]の顔が 生えてたら どうしよ〜？
+#FIXEDLENGTH(35,0)
+#JMP($47C61)
+What if a [WORD1] face grew there～?<END>
+
+//[WORD2]に？
+#FIXEDLENGTH(9,0)
+#JMP($47C86)
+On [WORD2]?<END>
+
+//[WORD1]の顔？
+#FIXEDLENGTH(11,0)
+#JMP($47C91)
+A [WORD1] face?<END>
+
+//ば、化け[VAR0]って 知ってる〜？
+#FIXEDLENGTH(28,0)
+#JMP($47D2A)
+D-do you know about [VAR0] ghosts～?<END>
+
+//化け[WORD0]？
+#FIXEDLENGTH(11,0)
+#JMP($47D48)
+Ghost [WORD0]?<END>
+
+//ろくろ[WORD0]って オバケが いるの[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($47DF9)
+A stretchy-neck [WORD0] ghost exists, [NYA]～<END>
+
+//ろくろ[WORD0]？
+#FIXEDLENGTH(13,0)
+#JMP($47E1F)
+Stretchy-neck [WORD0]?<END>
+
+//「吸血[VAR0]」が いるんだって〜
+#FIXEDLENGTH(28,0)
+#JMP($47EDC)
+Apparently there's a "vampire [VAR0]"～<END>
+
+//吸血[WORD0]？
+#FIXEDLENGTH(11,0)
+#JMP($47EFA)
+Vampire [WORD0]?<END>
+
+//宇宙[WORD0]？
+#FIXEDLENGTH(11,0)
+#JMP($47FEB)
+Space [WORD0]?<END>
+
+//[WORD2]が よく使うモノって なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($480B1)
+What does [WORD2] use a lot?<END>
+
+//「死を呼ぶ 13[VAR1]」 って 知ってる〜？
+#FIXEDLENGTH(36,0)
+#JMP($48105)
+Do you know the "deadly 13 [VAR1]"～?<END>
+
+//13個どころか…[LR][WORD1]、14個も あったよ!?
+#FIXEDLENGTH(39,0)
+#JMP($481C9)
+Not just 13…[LR]there were [WORD1], 14 of them!?<END>
+
+//電子レンジで かわかしたら ダメなんだよ〜
+#FIXEDLENGTH(40,0)
+#JMP($48314)
+You can't dry it in a microwave～<END>
+
+//[WORD0]を 生のまま 丸のみしたら…
+#FIXEDLENGTH(31,0)
+#JMP($483D5)
+If you swallow [WORD0] whole and raw…<END>
+
+//[WORD0]を？
+#FIXEDLENGTH(9,0)
+#JMP($483F6)
+[WORD0]?<END>
+
+//[WORD1]が あらわれたん だって！
+#FIXEDLENGTH(29,0)
+#JMP($4858A)
+Apparently [WORD1] appeared!<END>
+
+//[WORD1]の辺りに 変なカゲが 写ってたん だって…
+#FIXEDLENGTH(44,0)
+#JMP($4869F)
+A strange shadow showed up by [WORD1]…<END>
+
+//[WORD2]の 知ってる 有名人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($48754)
+Tell me about a celebrity [WORD2] knows～<END>
+
+//「[VAR1]電話」ってのが あるの[NYA]！
+#FIXEDLENGTH(31,0)
+#JMP($487D3)
+There's something called a "[VAR1] phone", [NYA]!<END>
+
+//[WORD1]電話？
+#FIXEDLENGTH(11,0)
+#JMP($487F4)
+[WORD1] phone?<END>
+
+//って おはなし できるの[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($48885)
+You can chat like that, [NYA]～<END>
+
+//[WORD0]に [WORD0]が 追突する 事故が あったんだって〜
+#FIXEDLENGTH(48,0)
+#JMP($48A2D)
+[WORD0] rear-ended [WORD0] once～<END>
+
+//[WORD0]の？
+#FIXEDLENGTH(9,0)
+#JMP($48A5F)
+[WORD0]'s?<END>
+
+//[WORD0]に キズを 作っちゃうと…
+#FIXEDLENGTH(29,0)
+#JMP($48B56)
+If you scratch [WORD0]…<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($48B75)
+On [WORD0]?<END>
+
+//なんだって〜
+#FIXEDLENGTH(12,0)
+#JMP($48CC8)
+They say～<END>
+
+//壁に [WORD0]？
+#FIXEDLENGTH(12,0)
+#JMP($48CD6)
+[WORD0] on the wall?<END>
+
+//障子に [WORD1]？
+#FIXEDLENGTH(14,0)
+#JMP($48CE4)
+[WORD1] on the paper screen?<END>
+
+//のぞいてみたら 真っ赤に 見えたら すぐに 逃げて[NYA]〜
+#FIXEDLENGTH(51,0)
+#JMP($48DB7)
+If it looks all red, run away, [NYA]～<END>
+
+//[WORD0]が 向こう側からも のぞいてるの[NYA]〜
+#FIXEDLENGTH(40,0)
+#JMP($48E37)
+[WORD0] is peeking from the other side too, [NYA]～<END>
+
+//ニョキ！[LR]って 飛び出して くるかも〜
+#FIXEDLENGTH(35,0)
+#JMP($48E9E)
+It might pop out, boing!～<END>
+
+//[WORD2]の 知ってる 有名人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($48EE4)
+Tell me about a celebrity [WORD2] knows～<END>
+
+//４つの 自動販売機が ならんでる所が あるの…
+#FIXEDLENGTH(43,0)
+#JMP($48F73)
+There's a spot with four vending machines…<END>
+
+//[WORD3]に？
+#FIXEDLENGTH(9,0)
+#JMP($48FA0)
+At [WORD3]?<END>
+
+//厚さ１cmの [WORD1]が いるの[NYA]〜
+#FIXEDLENGTH(30,0)
+#JMP($48FE5)
+There's a [WORD1] that's 1 cm thick, [NYA]～<END>
+
+//そしたら 未来の ケッコン相手の 顔が 映るんだって〜
+#FIXEDLENGTH(50,0)
+#JMP($4916C)
+You'll see your future spouse's face～<END>
+
+//[WORD1]したり 悪いコト してるとね…
+#FIXEDLENGTH(33,0)
+#JMP($49338)
+If you [WORD1] or do bad things…<END>
+
+//少しずつ 前に押されてる 気がするの！
+#FIXEDLENGTH(36,0)
+#JMP($4947B)
+I feel like I'm being pushed forward bit by bit!<END>
+
+//[WORD2]の 好きな 有名人 おしえて〜
+#FIXEDLENGTH(32,0)
+#JMP($49539)
+Tell me a celebrity [WORD2] likes～<END>
+
+//さすが [WORD1]…[LR]有名人だ[NYA]…
+#FIXEDLENGTH(28,0)
+#JMP($4960B)
+As expected of [WORD1]…[LR]a celebrity, [NYA]…<END>
+
+//[WORD0]を 骨折して ギプス したんだって…
+#FIXEDLENGTH(38,0)
+#JMP($49727)
+They broke their [WORD0] and got a cast…<END>
+
+//[WORD0]を？
+#FIXEDLENGTH(9,0)
+#JMP($4974F)
+[WORD0]?<END>
+
+//お医者さまに ガマン するように 言われたの〜
+#FIXEDLENGTH(43,0)
+#JMP($497C6)
+The doctor told me to hold back～<END>
+
+//中から ちっちゃな [WORD1]が ゾロゾロ〜
+#FIXEDLENGTH(36,0)
+#JMP($49857)
+Lots of tiny [WORD1] come pouring out～<END>
+
+//[WORD2]が よく おでかけする 場所って どこ？
+#FIXEDLENGTH(41,0)
+#JMP($498D4)
+Where does [WORD2] often go out?<END>
+
+//何百年も 年をとらずに 生きてる人が いるんだって〜
+#FIXEDLENGTH(49,0)
+#JMP($499DB)
+Some people live hundreds of years without aging～<END>
+
+//[WORD2]が よく おでかけする 場所って どこ？
+#FIXEDLENGTH(41,0)
+#JMP($49B07)
+Where does [WORD2] often go out?<END>
+
+//[WORD2]の 知ってる 有名人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($49B6C)
+Tell me about a celebrity [WORD2] knows～<END>
+
+//「人面[VAR5]」が 出るらしい[NYA]〜
+#FIXEDLENGTH(29,0)
+#JMP($49C36)
+A "human-faced [VAR5]" shows up, apparently, [NYA]～<END>
+
+//人面[VAR5]？
+#FIXEDLENGTH(9,0)
+#JMP($49C55)
+Human-faced [VAR5]?<END>
+
+//[WORD2]が よく おでかけする 場所って どこ？
+#FIXEDLENGTH(41,0)
+#JMP($49CD2)
+Where does [WORD2] often go out?<END>
+
+//「？」マークの 標識が あるらしい[NYA]…
+#FIXEDLENGTH(37,0)
+#JMP($49D92)
+There's a sign with a "?" mark, apparently, [NYA]…<END>
+
+//ブー！[LR]って 怒られる時が あるの[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($49F05)
+Sometimes I get scolded with a buzz, [NYA]～<END>
+
+//寝る時間に なったんだけど いきなり…
+#FIXEDLENGTH(36,0)
+#JMP($4A061)
+It was bedtime, but suddenly…<END>
+
+//強引に [WORD0]に 連れてかれたの[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($4A0FF)
+I was dragged off to [WORD0], [NYA]…<END>
+
+//ふたりで お部屋を 脱出したん だって〜
+#FIXEDLENGTH(37,0)
+#JMP($4A1B3)
+The two of them escaped the room, they say～<END>
+
+//「狂[VAR0]病」 ってのが あるんだって〜
+#FIXEDLENGTH(35,0)
+#JMP($4A254)
+There's a "[VAR0] rabies", they say～<END>
+
+//狂[VAR0]病？
+#FIXEDLENGTH(9,0)
+#JMP($4A279)
+[VAR0] rabies?<END>
+
+//ネコや 人間に うつったり しないか[NYA]？
+#FIXEDLENGTH(38,0)
+#JMP($4A2D7)
+Can it spread to cats or humans, [NYA]?<END>
+
+//死んじゃうんだって〜
+#FIXEDLENGTH(20,0)
+#JMP($4A3EC)
+They die, apparently～<END>
+
+//[WORD1]、 忘れっぽいから…
+#FIXEDLENGTH(24,0)
+#JMP($4A43A)
+[WORD1] is forgetful, so…<END>
+
+//紫の [WORD0]
+#FIXEDLENGTH(10,0)
+#JMP($4A454)
+Purple [WORD0]<END>
+
+//白い [WORD0]
+#FIXEDLENGTH(10,0)
+#JMP($4A460)
+White [WORD0]<END>
+
+//[WORD0]は 生きてるの[NYA]！
+#FIXEDLENGTH(23,0)
+#JMP($4A547)
+[WORD0] is alive, [NYA]!<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($4A560)
+[WORD0]?<END>
+
+//古い 「[VAR1]」って なんか…
+#FIXEDLENGTH(25,0)
+#JMP($4A6A1)
+Old "[VAR1]" are kind of…<END>
+
+//[WORD1]の ポスターには 気をつけて[NYA]…
+#FIXEDLENGTH(36,0)
+#JMP($4A794)
+Be careful of [WORD1] posters, [NYA]…<END>
+
+//[WORD1]の お人形には 気をつけて[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($4A898)
+Be careful of [WORD1] dolls, [NYA]…<END>
+
+//ボタンが いっぱい あるよね…？
+#FIXEDLENGTH(30,0)
+#JMP($4A94C)
+There are so many buttons, right…?<END>
+
+//だれか 隠れてる 気がする[NYA]…
+#FIXEDLENGTH(29,0)
+#JMP($4AB08)
+I feel like someone's hiding, [NYA]…<END>
+
+//[WORD1]が…
+#FIXEDLENGTH(9,0)
+#JMP($4AB27)
+[WORD1]…<END>
+
+//[WORD3]が…
+#FIXEDLENGTH(9,0)
+#JMP($4AB32)
+[WORD3]…<END>
+
+//「ポチャン ポチャン…」[LR]って 水の音が するの[NYA]…
+#FIXEDLENGTH(49,0)
+#JMP($4AC33)
+There's a "plip, plop…"[LR]sound of water, [NYA]…<END>
+
+//[WORD0]から…
+#FIXEDLENGTH(11,0)
+#JMP($4AC66)
+From [WORD0]…<END>
+
+//[WORD1]から…
+#FIXEDLENGTH(11,0)
+#JMP($4AC73)
+From [WORD1]…<END>
+
+//体の上に なんか 黒いカゲが のってるの[NYA]…
+#FIXEDLENGTH(42,0)
+#JMP($4AE14)
+A black shadow is on top of my body, [NYA]…<END>
+
+//[WORD1]が…
+#FIXEDLENGTH(9,0)
+#JMP($4AE40)
+[WORD1]…<END>
+
+//[WORD3]が…
+#FIXEDLENGTH(9,0)
+#JMP($4AE4B)
+[WORD3]…<END>
+
+//「ピタ… ピタ…」[LR]って 音が するの[NYA]…
+#FIXEDLENGTH(39,0)
+#JMP($4AF5B)
+There's a "pat… pat…"[LR]sound, [NYA]…<END>
+
+//[WORD0]で…
+#FIXEDLENGTH(9,0)
+#JMP($4AF84)
+With [WORD0]…<END>
+
+//[WORD1]で…
+#FIXEDLENGTH(9,0)
+#JMP($4AF8F)
+With [WORD1]…<END>
+
+//電話が かかってきた[NYA]…
+#FIXEDLENGTH(24,0)
+#JMP($4B0F3)
+A phone call came, [NYA]…<END>
+
+//あらわれるの[NYA]…
+#FIXEDLENGTH(17,0)
+#JMP($4B2B1)
+It appears, [NYA]…<END>
+
+//[VAR2]に？
+#FIXEDLENGTH(7,0)
+#JMP($4B2C4)
+At [VAR2]?<END>
+
+//あらわれるの[NYA]…
+#FIXEDLENGTH(17,0)
+#JMP($4B46A)
+It appears, [NYA]…<END>
+
+//[VAR1]に？
+#FIXEDLENGTH(7,0)
+#JMP($4B47D)
+At [VAR1]?<END>
+
+//「私の [WORD0] キレイ？」って…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($4B4B7)
+"Am I [WORD0] pretty?"…[LR]<END>
+
+//出るらしい[NYA]…
+#FIXEDLENGTH(15,0)
+#JMP($4B591)
+It shows up, [NYA]…<END>
+
+//[VAR1]に？
+#FIXEDLENGTH(7,0)
+#JMP($4B5A2)
+At [VAR1]?<END>
+
+//さいごの １本を 消すと…
+#FIXEDLENGTH(24,0)
+#JMP($4B755)
+When you put out the last one…<END>
+
+//100回…
+#FIXEDLENGTH(7,0)
+#JMP($4B76F)
+100 times…<END>
+
+//終わると？
+#FIXEDLENGTH(10,0)
+#JMP($4B778)
+When it ends?<END>
+
+//身長 ３センチの [WORD1]が 住んでるん だって〜
+#FIXEDLENGTH(43,0)
+#JMP($4B897)
+Apparently a [WORD1] only 3 cm tall lives there～<END>
+
+//って 数を かぞえてる [WORD1]が いるんだって…
+#FIXEDLENGTH(43,0)
+#JMP($4BA1E)
+There's a [WORD1] counting like that, they say…<END>
+
+//[WORD1]が？
+#FIXEDLENGTH(9,0)
+#JMP($4BA4B)
+[WORD1]?<END>
+
+//[WORD2]の 知ってる 有名人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($4BB39)
+Tell me about a celebrity [WORD2] knows～<END>
+
+//[WORD1]って 実は…[LR]５人 いるんだって〜
+#FIXEDLENGTH(36,0)
+#JMP($4BBB6)
+Actually, [WORD1]…[LR]there are 5 of them, they say～<END>

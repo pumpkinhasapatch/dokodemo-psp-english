@@ -1,0 +1,77 @@
+// Clock / time-of-day conversation lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//あれ？ 今 何時？
+#FIXEDLENGTH(16,0)
+#JMP($75716)
+Huh? What time is it now?<END>
+
+//[WORD1]時[WORD2]分だよ
+#FIXEDLENGTH(18,0)
+#JMP($7573F)
+[WORD1]h [WORD2]m<END>
+
+//[WORD1]では [WORD2]大会が 開かれてる 時間だ[NYA]〜
+#FIXEDLENGTH(44,0)
+#JMP($75938)
+It's time for the [WORD2] tournament in [WORD1], [NYA]～<END>
+
+//[WORD1]で？
+#FIXEDLENGTH(9,0)
+#JMP($75966)
+In [WORD1]?<END>
+
+//[WORD2]大会？
+#FIXEDLENGTH(11,0)
+#JMP($75971)
+A [WORD2] tournament?<END>
+
+//住んでる場所で 時間が ちがうなんて…
+#FIXEDLENGTH(36,0)
+#JMP($75AAF)
+Time differs depending on where you live…<END>
+
+//[WORD1]では [WORD2]が 起きる時間…
+#FIXEDLENGTH(30,0)
+#JMP($75B20)
+In [WORD1], it's time for [WORD2] to wake up…<END>
+
+//[WORD0]と [WORD1]が 恋に 落ちてるかも[NYA]〜
+#FIXEDLENGTH(38,0)
+#JMP($75BEB)
+Maybe [WORD0] and [WORD1] are falling in love, [NYA]～<END>
+
+//[WORD0]と [WORD1]が？
+#FIXEDLENGTH(17,0)
+#JMP($75C13)
+[WORD0] and [WORD1]?<END>
+
+//[WORD7]の [VAR2]月の 時間割りに よると〜
+#FIXEDLENGTH(35,0)
+#JMP($75DCF)
+According to [WORD7]'s timetable for month [VAR2]～<END>
+
+//[VAR2]月の？
+#FIXEDLENGTH(9,0)
+#JMP($75DF4)
+For month [VAR2]?<END>
+
+//[WORD0]の時間なの[NYA]！
+#FIXEDLENGTH(20,0)
+#JMP($75E48)
+It's [WORD0] time, [NYA]!<END>
+
+//[WORD0]の？
+#FIXEDLENGTH(9,0)
+#JMP($75E61)
+[WORD0]?<END>
+
+//人間は 時計で 時間が わかるんだよね〜
+#FIXEDLENGTH(37,0)
+#JMP($75F68)
+Humans can tell time with clocks, right～<END>
+
+//あれ？[LR]なんか 忘れてる 気がする[NYA]…
+#FIXEDLENGTH(36,0)
+#JMP($762B3)
+Huh?[LR]I feel like I'm forgetting something, [NYA]…<END>

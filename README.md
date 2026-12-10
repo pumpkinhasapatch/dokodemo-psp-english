@@ -96,7 +96,7 @@ The build scripts use the following programs. **Most of them are downloaded or b
 | **pngquant** | Converts textures to 8-bit alpha PNG before GimConv | Downloaded automatically from [pngquant.org](https://pngquant.org), or install it with `sudo apt install pngquant`. |
 | **7-Zip** | Extracts the game ISO | Downloaded automatically from [its releases page](https://github.com/ip7z/7zip/releases). |
 | **curl**, **tar** | Used to download the tools above | Usually already installed. Only needed for the automatic downloads. |
-| **Python 3** | Only for the translator helper scripts in `scripts/` | [python.org](https://www.python.org/downloads). Not needed for a normal build. |
+| **Python 3** | Runs `scripts/pool_build.py`, the second build step that adds Toro's long lines and the 16-character word limit (standard library only, no `pip install`) | [python.org](https://www.python.org/downloads). Needed for the full build. |
 
 If a program is missing, the build script tells you exactly what it needs and stops before changing anything, so you can install everything in one go and run it again.
 
@@ -109,7 +109,9 @@ If a program is missing, the build script tells you exactly what it needs and st
 1. Download the translation source code from this page or run `git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english.git`.
 2. Place your original unmodified game iso in the project folder. 
 3. In Command Prompt or PowerShell, run `.\build.cmd`.
-4. The game files will be extracted to the `build` folder and modified, and if it all works, you can launch the game directly from this folder in [PPSSPP](https://ppsspp.org) when finished.
+4. The game files will be extracted to the `build` folder and modified.
+5. Run `python scripts\pool_build.py`. This second step adds Toro's long English lines and the 16-character typed-word limit to the build (see [docs/BUILDING.md](docs/BUILDING.md)). Close PPSSPP first, it locks the files.
+6. If it all works, you can launch the game directly from the `build` folder in [PPSSPP](https://ppsspp.org) when finished.
 
 ### Linux
 
@@ -142,7 +144,14 @@ sudo apt install wine -y
 # script finds it automatically. The checksum is verified and the build
 # folder is cleared before the game is extracted.
 ./build.sh path/to/ddipsp.iso
+
+# Second step: Toro's long English lines and the 16-character word limit.
+python3 scripts/pool_build.py
 ```
+
+### Full build, in short
+
+`build.cmd` / `build.sh` followed by `python scripts/pool_build.py` gives the complete patch. The second step is needed because Atlas cannot make a line longer than the Japanese original. See [docs/](docs/README.md) for how it works, how the translation was done (including which text is unreviewed machine translation), and known issues.
 
 ### MacOS
 
