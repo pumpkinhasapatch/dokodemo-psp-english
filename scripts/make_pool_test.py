@@ -92,7 +92,7 @@ def bpar_cmd():
 
 
 def bpar(args, cwd=None):
-    r = subprocess.run(bpar_cmd() + args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
+    r = subprocess.run(bpar_cmd() + args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths  # nosemgrep: python.lang.security.audit.dangerous-subprocess-use-audit
     return r
 
 
@@ -150,7 +150,7 @@ def main():
 
     py = [sys.executable, "-I"]
     print("Patching BOOT.BIN...")
-    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "patch-boot", boot], check=True)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
+    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "patch-boot", boot], check=True)  # nosec B603 - argument list, no shell; the arguments are this tool's own paths  # nosemgrep: python.lang.security.audit.dangerous-subprocess-use-audit
     shutil.copyfile(boot, eboot)
     sfo = os.path.join(out, "PSP_GAME", "PARAM.SFO")
     if set_sfo_title(sfo, "DDI POOL TEST"):
@@ -180,7 +180,7 @@ def main():
         if os.path.isdir(pool_dir):
             patches += sorted(os.path.join(pool_dir, n) for n in os.listdir(pool_dir) if n.endswith(".txt"))
     print("Moving the test lines into the pool...")
-    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "apply", orig_ksc, "--out", new_ksc,  # nosec B603 - argument list, no shell; the arguments are this tool's own paths
+    subprocess.run(py + [os.path.join(HERE, "ksc_pool.py"), "apply", orig_ksc, "--out", new_ksc,  # nosec B603 - argument list, no shell; the arguments are this tool's own paths  # nosemgrep: python.lang.security.audit.dangerous-subprocess-use-audit
                          "--residual-dir", os.path.join(work, "resid")]
                         + (["--inplace"] if a.with_real else []) + patches, check=True)
 
