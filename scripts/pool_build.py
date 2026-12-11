@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-pool_build.py - second step of a full build: Toro's long English lines.
+pool_build.py - last step of a full build (run by build.cmd / build.sh): Toro's long English lines.
 
 build.sh / build.cmd (Atlas) cannot make a line longer than its Japanese original.
 This script runs AFTER the normal build, on the finished  build/  folder, and redoes Toro's

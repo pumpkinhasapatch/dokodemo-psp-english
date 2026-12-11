@@ -18,10 +18,9 @@ This adds a second build step, `scripts/pool_build.py`, that removes the "Englis
 
 ```
 .\build.cmd                         (or ./build.sh game.iso)
-python scripts\pool_build.py        (new second step; close PPSSPP first)
 ```
 
-`build.cmd` and `build.sh` are **unchanged**. Python 3 (standard library only, no new dependencies) is now needed for the full build. Whether to fold step 2 into the build scripts is your call. See `docs/BUILDING.md`.
+Following the review suggestion, `build.cmd` and `build.sh` now run `scripts/pool_build.py` as their last step, after the textures, and check for Python at the start (so a missing Python is reported before the long part). Python 3.8+ (standard library only, no new dependencies) is now needed. The step can also be run alone: `python scripts/pool_build.py` (close PPSSPP first). The Atlas patching is unchanged; moving more of it into the pool tool would be a later cleanup. See `docs/BUILDING.md`.
 
 ## AI disclosure (AI_POLICY.md)
 

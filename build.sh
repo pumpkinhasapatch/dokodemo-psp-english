@@ -117,6 +117,19 @@ fetch_tool() {
   return 1
 }
 
+# Python 3 runs scripts/pool_build.py, the last build step (long text, word limit, extra translations)
+py=""
+for candidate in python3 python; do
+  if command -v "$candidate" > /dev/null 2>&1 &&
+     "$candidate" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)' > /dev/null 2>&1; then
+    py=$candidate
+    break
+  fi
+done
+if [ -z "$py" ]; then
+  missing_program "Python 3.8 or newer" "It runs the last build step (scripts/pool_build.py). Install it using 'sudo apt install python3' or your package manager."
+fi
+
 # Wine runs the Windows tools this project depends on (Atlas and GimConv),
 # so without it the build cannot do anything useful
 if ! command -v wine > /dev/null 2>&1; then
@@ -481,6 +494,14 @@ export pngquant_cmd
   find . -type f -name '*.GIM' -delete
   find . -type f -name '*-fs8.png' -delete
 )
+
+# Long text pool, 16-character typed words and the extra Toro translations
+# (Atlas cannot make a line longer than the Japanese original)
+echo Applying long text and the typed-word limit...
+"$py" "$baseDir/scripts/pool_build.py" || {
+  echo "scripts/pool_build.py failed, see the message above. If PPSSPP is open, close it and run this script again."
+  exit 1
+}
 
 echo All done! Check for any errors above, then find your patched Doko Demo Issyo game files in the build folder.
 

@@ -2,7 +2,7 @@
 
 | Page | What it covers |
 |------|----------------|
-| [BUILDING.md](BUILDING.md) | Build instructions, including the second step (`pool_build.py`), its options, and troubleshooting |
+| [BUILDING.md](BUILDING.md) | Build instructions, including the `pool_build.py` step, its options, and troubleshooting |
 | [LONG_TEXT_POOL.md](LONG_TEXT_POOL.md) | The long-text fix: how English lines longer than the Japanese fit, and how the game reads them |
 | [TYPED_WORD_LIMIT.md](TYPED_WORD_LIMIT.md) | The typed-word limit raised from 8 to 16 characters |
 | [TRANSLATION_WORKFLOW.md](TRANSLATION_WORKFLOW.md) | How Toro's text was translated, patch layers and precedence, tools, review status |

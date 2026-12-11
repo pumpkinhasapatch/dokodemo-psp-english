@@ -20,6 +20,6 @@ Details, addresses and test results: [../scripts/KSC_TEXT_POOL.md](../scripts/KS
 
 The game breaks lines by pixel width (about 124 px per bubble row, not at word boundaries) and a bubble holds about four rows. `scripts/fix_msgs.py` re-wraps bubble messages at spaces with `[LR]` and writes `patches/pool/toro_msgfix.txt`; rerun it after editing messages. It only touches `0x48` bubbles. Diary pages and inventory boxes have other widths ([KNOWN_ISSUES.md](KNOWN_ISSUES.md)).
 
-## Why not in `build.sh`/`build.cmd`?
+## How it is run
 
-That would make Python a requirement of both scripts and they must stay in sync (see `AGENTS.md`). That is a maintainer decision, so step 2 is a separate command for now.
+`build.cmd` and `build.sh` call `scripts/pool_build.py` as their last step (after the textures), and check for Python at the start. The two scripts are kept in sync (see `AGENTS.md`).

@@ -1,9 +1,11 @@
 # Building
 
-The full patch is built in two steps.
+`build.cmd` / `build.sh` do everything in one go. The build has two parts:
 
-1. **`build.cmd` / `build.sh`** (unchanged): extracts the game, runs Atlas with the hand-written patches, converts textures, repacks `DATA.BP`. Atlas can only write text that is **no longer than the Japanese original**.
-2. **`scripts/pool_build.py`** (new): reads the finished `build/` folder and adds what Atlas cannot do: lines longer than the original, the string-table and word-list text, and the 16-character typed-word limit.
+1. **Atlas and textures** (the original build): extracts the game, runs Atlas with the hand-written patches, converts textures, repacks `DATA.BP`. Atlas can only write text that is **no longer than the Japanese original**.
+2. **`scripts/pool_build.py`**, run automatically at the end: adds what Atlas cannot do: lines longer than the original, the string-table and word-list text, and the 16-character typed-word limit.
+
+The scripts check for Python before they start, so a missing Python is reported at the beginning, not after the long part.
 
 ## Requirements
 
@@ -16,19 +18,19 @@ git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english.git
 cd dokodemo-psp-english
 :: put your original game .iso in this folder
 .\build.cmd
-python scripts\pool_build.py
 ```
 
 ## Linux
 
 ```
 ./build.sh path/to/game.iso
-python3 scripts/pool_build.py
 ```
 
 Then open the `build` folder in PPSSPP (Load Directory), or `build/PSP_GAME/SYSDIR/EBOOT.BIN`. Start a new game or a save made with the patched build, not an old save state.
 
-## What step 2 does
+To run only the last step again (for example after editing a patch file), use `python scripts/pool_build.py` (close PPSSPP first).
+
+## What `pool_build.py` does
 
 1. Patches `BOOT.BIN` and `EBOOT.BIN` with two new script opcodes (see [LONG_TEXT_POOL.md](LONG_TEXT_POOL.md)).
 2. Raises the typed-word limit (see [TYPED_WORD_LIMIT.md](TYPED_WORD_LIMIT.md)).
@@ -54,7 +56,7 @@ Run `python scripts/pool_build.py --help` for the full list.
 - **`PermissionError` / WinError 32:** PPSSPP (or Explorer preview) has the files open. Close it and run again.
 - **`character 'X' is not in shiftjis.tbl`:** a patch line uses a character the game font table lacks (`>`, `<`, the em dash, `〜`). Use `^`, `-`, `～` or reword. The message names the file.
 - **Old text still shows:** build from a fresh clone. Stale files in `patches/` or `build/` from an older checkout are picked up.
-- **`bpar` errors:** run step 1 first; step 2 needs `build/` and `extract/` from it.
+- **`bpar` errors:** run `build.cmd`/`build.sh` first; `pool_build.py` needs `build/` and `extract/` from it.
 
 ## Security scanners
 

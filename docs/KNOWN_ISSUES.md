@@ -27,4 +27,4 @@ Entries whose `#FIXEDLENGTH` does not match the game file are skipped (`$986A`, 
 
 ## Build integration
 
-`build.cmd`/`build.sh` are unchanged. Folding step 2 in (and making Python a requirement) is left to the maintainers.
+`build.cmd`/`build.sh` run `scripts/pool_build.py` as their last step, so Python 3.8+ is now a build requirement. A possible later cleanup is to move more of the Atlas patching into the pool tool, so Atlas is only needed for the menus and textures.
