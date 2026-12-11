@@ -1,0 +1,752 @@
+// Batch 7 of lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//毛が 短いネコが いるんだよ〜
+#FIXEDLENGTH(28,0)
+#JMP($3D02E)
+There are cats with short fur～<END>
+
+//[WORD0]の毛が なくなって ツルツルに なるよね〜
+#FIXEDLENGTH(44,0)
+#JMP($3D11B)
+[WORD0]'s fur falls out and gets all smooth, right～<END>
+
+//そして 人間に なったんだって〜
+#FIXEDLENGTH(30,0)
+#JMP($3D1D0)
+And then they became human, they say～<END>
+
+//まちがえて [WORD0]に 変身しちゃうん だって〜
+#FIXEDLENGTH(42,0)
+#JMP($3D2B8)
+They accidentally turn into [WORD0], they say～<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($3D2E8)
+Into [WORD0]?<END>
+
+//[WORD0]に なった [WORD1]を 食べないでね？
+#FIXEDLENGTH(37,0)
+#JMP($3D31A)
+Don't eat [WORD1] that turned into [WORD0], okay?<END>
+
+//[WORD2]の 好きな人って だぁれ？
+#FIXEDLENGTH(29,0)
+#JMP($3D43B)
+Who does [WORD2] like?<END>
+
+//わーい！[LR]とか やってみたい[NYA]〜
+#FIXEDLENGTH(31,0)
+#JMP($3D640)
+I want to try "Yay!"[LR]and stuff, [NYA]～<END>
+
+//[WORD1]の コドモじゃ ないもん[NYA]…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($3D738)
+I'm not [WORD1]'s child, [NYA]…[LR]<END>
+
+//あさって、[WORD1]が 人間に なって〜
+#FIXEDLENGTH(33,0)
+#JMP($3D831)
+The day after tomorrow, [WORD1] will become human～<END>
+
+//[WORD0]だけが 人間に 変身する ユメ見ちゃった…
+#FIXEDLENGTH(44,0)
+#JMP($3D931)
+I dreamed only [WORD0] turned into a human…<END>
+
+//[WORD0]だけ？
+#FIXEDLENGTH(11,0)
+#JMP($3D95F)
+Only [WORD0]?<END>
+
+//変なユメ 見ちゃった…
+#FIXEDLENGTH(21,0)
+#JMP($3D9DF)
+I had a weird dream…<END>
+
+//変なユメ 見ちゃった…
+#FIXEDLENGTH(21,0)
+#JMP($3DB09)
+I had a weird dream…<END>
+
+//って どうか[NYA]？
+#FIXEDLENGTH(16,0)
+#JMP($3DCCD)
+How about it, [NYA]?<END>
+
+//お城のような [WORD1] 大きな お家を…[LR]
+#FIXEDLENGTH(35,0)
+#JMP($3DDFE)
+A [WORD1] big house like a castle…[LR]<END>
+
+//って どうか[NYA]？
+#FIXEDLENGTH(16,0)
+#JMP($3DE4E)
+How about it, [NYA]?<END>
+
+//「[VAR2]太郎」
+#FIXEDLENGTH(11,0)
+#JMP($3E001)
+"[VAR2] Taro"<END>
+
+//将来のために 貯金を はじめたの〜
+#FIXEDLENGTH(32,0)
+#JMP($3E11C)
+I started saving for the future～<END>
+
+//やっぱ 体力が 必要だと 思うの[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($3E216)
+I think you need stamina after all, [NYA]…<END>
+
+//やっぱ 健康じゃないと ダメだと 思うの[NYA]…
+#FIXEDLENGTH(42,0)
+#JMP($3E356)
+I think you need to be healthy after all, [NYA]…<END>
+
+//世界中の みんなが シアワセに なれる方法！
+#FIXEDLENGTH(41,0)
+#JMP($3E4B6)
+A way to make everyone in the world happy!<END>
+
+//今すぐに 人間に なれる方法！
+#FIXEDLENGTH(28,0)
+#JMP($3E6C4)
+A way to become human right now!<END>
+
+//[WORD0]に いるらしい[NYA]〜
+#FIXEDLENGTH(23,0)
+#JMP($3E869)
+They're apparently in [WORD0], [NYA]～<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($3E882)
+In [WORD0]?<END>
+
+//ふたつに 増えるらしい[NYA]！
+#FIXEDLENGTH(26,0)
+#JMP($3EA76)
+Apparently it doubles, [NYA]!<END>
+
+//空を 飛ぶ方法を 考えた[NYA]！
+#FIXEDLENGTH(27,0)
+#JMP($3EB6C)
+I thought of a way to fly, [NYA]!<END>
+
+//にゃ〜ッ!!
+#FIXEDLENGTH(10,0)
+#JMP($3EC4A)
+Nyaaa!!<END>
+
+//[WORD0]の 新しい 使い方 考えた[NYA]！
+#FIXEDLENGTH(33,0)
+#JMP($3ED88)
+I thought of a new way to use [WORD0], [NYA]!<END>
+
+//大ヒット しそうな 新商品 考えたの[NYA]！
+#FIXEDLENGTH(38,0)
+#JMP($3EF10)
+I thought of a new product that could be a big hit, [NYA]!<END>
+
+//「[VAR1]型 [VAR0]」
+#FIXEDLENGTH(13,0)
+#JMP($3EFDB)
+"[VAR1]-type [VAR0]"<END>
+
+//[WORD1]型？
+#FIXEDLENGTH(9,0)
+#JMP($3EFED)
+[WORD1]-type?<END>
+
+//[WORD2]の 好きな 有名人って だぁれ？
+#FIXEDLENGTH(34,0)
+#JMP($3F0E4)
+Which celebrity does [WORD2] like?<END>
+
+//未来の生活 考えたの[NYA]！
+#FIXEDLENGTH(24,0)
+#JMP($3F181)
+I thought of future life, [NYA]!<END>
+
+//１家に １台 あるの[NYA]！
+#FIXEDLENGTH(23,0)
+#JMP($3F293)
+One in every home, [NYA]!<END>
+
+//[WORD1]型？
+#FIXEDLENGTH(9,0)
+#JMP($3F2AC)
+[WORD1]-type?<END>
+
+//未来の生活、考えた[NYA]！
+#FIXEDLENGTH(23,0)
+#JMP($3F39C)
+I thought of future life, [NYA]!<END>
+
+//[WORD1]の 機能が 付いてるの[NYA]！
+#FIXEDLENGTH(30,0)
+#JMP($3F433)
+It has [WORD1] functions, [NYA]!<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($3F453)
+To [WORD0]?<END>
+
+//[WORD1]の機能？
+#FIXEDLENGTH(13,0)
+#JMP($3F45E)
+[WORD1] functions?<END>
+
+//きっと [WORD4] 便利な 世の中に なるんだ[NYA]〜[LR]
+#FIXEDLENGTH(43,0)
+#JMP($3F4CA)
+The world will surely become [WORD4] convenient, [NYA]～[LR]<END>
+
+//[WORD2]が 好きな するコト って なぁに？
+#FIXEDLENGTH(37,0)
+#JMP($3F511)
+What does [WORD2] love to do?<END>
+
+//お昼に [WORD3] 食べたりするの[NYA]！
+#FIXEDLENGTH(32,0)
+#JMP($3F5C1)
+I eat [WORD3] at lunch, [NYA]!<END>
+
+//[WORD0]するのが ユメなの[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($3F6B4)
+My dream is to [WORD0], [NYA]～<END>
+
+//[WORD2]が 好きな人 って だぁれ？
+#FIXEDLENGTH(30,0)
+#JMP($3F73E)
+Who does [WORD2] like?<END>
+
+//[WORD1]に 放課後の [WORD3]に 呼び出されたり するんだよね〜
+#FIXEDLENGTH(54,0)
+#JMP($3F7C8)
+I get called out to [WORD3] after school by [WORD1], right～<END>
+
+//[WORD1]に？
+#FIXEDLENGTH(9,0)
+#JMP($3F800)
+By [WORD1]?<END>
+
+//[WORD2]が 好きな人 って だぁれ？
+#FIXEDLENGTH(30,0)
+#JMP($3F855)
+Who does [WORD2] like?<END>
+
+//[WORD1]から もらうの[NYA]〜！
+#FIXEDLENGTH(25,0)
+#JMP($3F8F3)
+I get it from [WORD1], [NYA]～!<END>
+
+//[WORD2]が 好きな人 って だぁれ？
+#FIXEDLENGTH(30,0)
+#JMP($3F9AE)
+Who does [WORD2] like?<END>
+
+//[WORD1]みたいな先生 いるか[NYA]？
+#FIXEDLENGTH(29,0)
+#JMP($3FA2F)
+Is there a teacher like [WORD1], [NYA]?<END>
+
+//授業参観には [WORD2]、来てね〜？
+#FIXEDLENGTH(30,0)
+#JMP($3FB50)
+Please come to parents' day, [WORD2]～?<END>
+
+//[WORD1]の 重さを はかるの[NYA]！
+#FIXEDLENGTH(28,0)
+#JMP($3FC98)
+I weigh [WORD1], [NYA]!<END>
+
+//学校に 行ったら 運動会 するの[NYA]！
+#FIXEDLENGTH(34,0)
+#JMP($3FD59)
+If I go to school, we'll have a sports day, [NYA]!<END>
+
+//学校に 行ったら 部活するの[NYA]！
+#FIXEDLENGTH(31,0)
+#JMP($3FE58)
+If I go to school, I'll join a club, [NYA]!<END>
+
+//学校指定の [WORD1]が あるんだって〜
+#FIXEDLENGTH(33,0)
+#JMP($3FF68)
+There's a school-designated [WORD1], they say～<END>
+
+//[WORD2]の おトモダチって だぁれ？
+#FIXEDLENGTH(31,0)
+#JMP($40067)
+Who are [WORD2]'s friends?<END>
+
+//授業中に こっそり [WORD3] しちゃうの[NYA]！
+#FIXEDLENGTH(39,0)
+#JMP($40102)
+I'll secretly [WORD3] during class, [NYA]!<END>
+
+//[WORD0]で？
+#FIXEDLENGTH(9,0)
+#JMP($4025A)
+At [WORD0]?<END>
+
+//[WORD0]の中に？
+#FIXEDLENGTH(13,0)
+#JMP($4030A)
+In [WORD0]?<END>
+
+//どんな学校に 行こうか[NYA]…
+#FIXEDLENGTH(26,0)
+#JMP($403B1)
+What kind of school should I go to, [NYA]…<END>
+
+//[VAR2]子校って なんだか 気になる[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($404E8)
+I'm curious about [VAR2]-only schools, [NYA]…<END>
+
+//[VAR2]子校？
+#FIXEDLENGTH(9,0)
+#JMP($4050C)
+[VAR2]-only school?<END>
+
+//[WORD3]が 知ってる [VAR0]の人 おしえて〜
+#FIXEDLENGTH(35,0)
+#JMP($405AC)
+Tell me a [VAR0] person [WORD3] knows～<END>
+
+//[VAR0]子校って なんだか 気になる[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($40678)
+I'm curious about [VAR0]-only schools, [NYA]…<END>
+
+//[VAR0]子校？
+#FIXEDLENGTH(9,0)
+#JMP($4069C)
+[VAR0]-only school?<END>
+
+//[VAR0]子校って なんだか 気になる[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($407A8)
+I'm curious about [VAR0]-only schools, [NYA]…<END>
+
+//[VAR0]子校？
+#FIXEDLENGTH(9,0)
+#JMP($407CC)
+[VAR0]-only school?<END>
+
+//[WORD2]の 好きな人 って だぁれ？
+#FIXEDLENGTH(30,0)
+#JMP($4087D)
+Who does [WORD2] like?<END>
+
+//人間の学校には いろんな先生が いるんだよね〜
+#FIXEDLENGTH(44,0)
+#JMP($408F6)
+Human schools have all kinds of teachers～<END>
+
+//やっぱ 退学か[NYA]〜？
+#FIXEDLENGTH(20,0)
+#JMP($40AB7)
+Expelled, I guess, [NYA]～?<END>
+
+//[WORD1]されたら どうしよ〜？
+#FIXEDLENGTH(26,0)
+#JMP($40BFA)
+What if I got [WORD1]ed～?<END>
+
+//[WORD2]が 大好きで ハマってるモノ って なぁに？
+#FIXEDLENGTH(45,0)
+#JMP($40CE7)
+What are you crazy about, [WORD2]?<END>
+
+//「[VAR1]番長」が いるの[NYA]〜
+#FIXEDLENGTH(25,0)
+#JMP($40D58)
+There's a "[VAR1] Boss", [NYA]～<END>
+
+//[VAR1]番長？
+#FIXEDLENGTH(9,0)
+#JMP($40D73)
+[VAR1] Boss?<END>
+
+//修学旅行にも 行けるの[NYA]！
+#FIXEDLENGTH(26,0)
+#JMP($40E8E)
+I can go on school trips too, [NYA]!<END>
+
+//学校に 行く前に いっぱい 準備しなくっちゃ…
+#FIXEDLENGTH(43,0)
+#JMP($40FB7)
+I need lots of prep before school…<END>
+
+//学校に 行く前に いっぱい 準備 しなくっちゃ…
+#FIXEDLENGTH(44,0)
+#JMP($410B9)
+I need lots of prep before school…<END>
+
+//ランドセルに [WORD0] 入れるの！[LR]
+#FIXEDLENGTH(30,0)
+#JMP($41112)
+Put [WORD0] in my school bag![LR]<END>
+
+//学校に 行く前に いっぱい 練習 しとかなくっちゃ…
+#FIXEDLENGTH(48,0)
+#JMP($41212)
+I need to practice a lot before school…<END>
+
+//[WORD1]に [WORD2]を せまられたら どうしよ〜？
+#FIXEDLENGTH(41,0)
+#JMP($41365)
+What if [WORD1] pressed [WORD2] on me～?<END>
+
+//ろうかに 立たされちゃうの[NYA]〜
+#FIXEDLENGTH(30,0)
+#JMP($414B4)
+I'll be made to stand in the hallway, [NYA]～<END>
+
+//[WORD2]は どんな お洋服が 好き？
+#FIXEDLENGTH(30,0)
+#JMP($415E8)
+What clothes does [WORD2] like?<END>
+
+//お外で お弁当、いっしょに 食べたい[NYA]！
+#FIXEDLENGTH(39,0)
+#JMP($41A5E)
+I want to eat lunch outside together, [NYA]!<END>
+
+//お外で いっしょに [WORD2]したい[NYA]！
+#FIXEDLENGTH(34,0)
+#JMP($41B9C)
+I want to [WORD2] outside together, [NYA]!<END>
+
+//たまには お外で 思いっきり [WORD2]しないと…[LR]
+#FIXEDLENGTH(43,0)
+#JMP($41C33)
+I need to [WORD2] outside sometimes…[LR]<END>
+
+//ふらっと [WORD2]まで 旅行に 行きたい[NYA]！
+#FIXEDLENGTH(39,0)
+#JMP($41D11)
+I want to casually travel to [WORD2], [NYA]!<END>
+
+//じゃあ いそがしく なくなったら [WORD2] 行こうね…[LR]
+#FIXEDLENGTH(48,0)
+#JMP($41E4E)
+Then when we're less busy, let's go to [WORD2]…[LR]<END>
+
+//[WORD2]に 似合いそうな お洋服って なにか[NYA]？
+#FIXEDLENGTH(43,0)
+#JMP($41EBA)
+What clothes would suit [WORD2], [NYA]?<END>
+
+//[WORD2]、入学式 見に来てね〜
+#FIXEDLENGTH(26,0)
+#JMP($41F4E)
+[WORD2], come see my entrance ceremony～<END>
+
+//[WORD2]に 似合いそうな お洋服って なにか[NYA]？
+#FIXEDLENGTH(43,0)
+#JMP($42038)
+What clothes would suit [WORD2], [NYA]?<END>
+
+//[WORD4]に 行こうね！
+#FIXEDLENGTH(18,0)
+#JMP($42149)
+Let's go to [WORD4]!<END>
+
+//[WORD2]の 好きな人 って だぁれ？
+#FIXEDLENGTH(30,0)
+#JMP($421DF)
+Who does [WORD2] like?<END>
+
+//学校がえりに [WORD4]によって お茶したい[NYA]〜
+#FIXEDLENGTH(42,0)
+#JMP($42298)
+After school I'll stop at [WORD4] for tea, [NYA]～<END>
+
+//[WORD0]は 持ってっても イイ？
+#FIXEDLENGTH(27,0)
+#JMP($42427)
+Can I bring [WORD0]?<END>
+
+//海にむかって 叫んでみたい[NYA]…
+#FIXEDLENGTH(30,0)
+#JMP($4253B)
+I want to try shouting at the sea, [NYA]…<END>
+
+//「伝説の木」があるんだって〜
+#FIXEDLENGTH(28,0)
+#JMP($426FE)
+There's a "legendary tree", they say～<END>
+
+//不運と 不幸は 別なの[NYA]〜
+#FIXEDLENGTH(25,0)
+#JMP($428A5)
+Bad luck and misfortune are different, [NYA]～<END>
+
+//[WORD2]の 好きな 食べモノ おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($429A4)
+Tell me [WORD2]'s favorite food～<END>
+
+//手作りの [WORD1]を みんなに 配りたい[NYA]〜
+#FIXEDLENGTH(39,0)
+#JMP($42A0E)
+I want to hand out homemade [WORD1] to everyone, [NYA]～<END>
+
+//星型とか ハート型とか いろんな [WORD1] 作るの〜[LR]
+#FIXEDLENGTH(46,0)
+#JMP($42A4D)
+Make all kinds of [WORD1], like stars and hearts～[LR]<END>
+
+//[WORD1]の [WORD0]のボタン、取れかかってない？
+#FIXEDLENGTH(41,0)
+#JMP($42AEF)
+Is [WORD1]'s [WORD0] button coming off?<END>
+
+//[WORD2]の 身近にいる 好きな人 って だぁれ？
+#FIXEDLENGTH(41,0)
+#JMP($42C53)
+Who is someone close to [WORD2] that they like?<END>
+
+//人間に なったら 逆に どんどん 甘えちゃって下さい[NYA]！
+#FIXEDLENGTH(53,0)
+#JMP($42CEE)
+If I become human, please spoil me all the more, [NYA]!<END>
+
+//[WORD0]して？
+#FIXEDLENGTH(11,0)
+#JMP($42E97)
+[WORD0], and?<END>
+
+//[WORD1]して？
+#FIXEDLENGTH(11,0)
+#JMP($42EA4)
+[WORD1], and?<END>
+
+//「日本[VAR1]館」を [WORD1]で満員にするの[NYA]！[LR]
+#FIXEDLENGTH(41,0)
+#JMP($42FB6)
+I'll pack the "Japan [VAR1] Hall" with [WORD1], [NYA]![LR]<END>
+
+//[WORD2]の 大好きな人 おしえて〜
+#FIXEDLENGTH(29,0)
+#JMP($430A9)
+Tell me who [WORD2] loves～<END>
+
+//みんなと ふつうに [WORD0]できるか[NYA]…？
+#FIXEDLENGTH(38,0)
+#JMP($4325C)
+Can I [WORD0] normally with everyone, [NYA]…?<END>
+
+//[WORD1]の買い食い してみたい[NYA]〜
+#FIXEDLENGTH(31,0)
+#JMP($4338F)
+I want to try snacking on [WORD1] on the way, [NYA]～<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($433B4)
+[WORD1]?<END>
+
+//とか 悩んでみたい[NYA]！
+#FIXEDLENGTH(22,0)
+#JMP($4343B)
+I want to worry about stuff like that, [NYA]!<END>
+
+//[WORD4]といっしょに [WORD1]の買い食い したい[NYA]〜
+#FIXEDLENGTH(45,0)
+#JMP($43556)
+I want to snack on [WORD1] with [WORD4], [NYA]～<END>
+
+//[WORD1]の？
+#FIXEDLENGTH(9,0)
+#JMP($43589)
+[WORD1]'s?<END>
+
+//[WORD2]を [WORD3]で ふいてあげます[NYA]！
+#FIXEDLENGTH(35,0)
+#JMP($435EB)
+I'll wipe [WORD2] with [WORD3], [NYA]!<END>
+
+//そうやって [WORD1] 食べるのが マナーじゃないの[NYA]…[LR]
+#FIXEDLENGTH(50,0)
+#JMP($437FC)
+Isn't that the manners for eating [WORD1], [NYA]…[LR]<END>
+
+//って やぶいて 包帯がわりに するの！
+#FIXEDLENGTH(35,0)
+#JMP($43933)
+Tear it and use it as a bandage!<END>
+
+//[WORD2]に 似合う服 って どんな服か[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($43A68)
+What clothes suit [WORD2], [NYA]?<END>
+
+//いっぱい [WORD1]を そろえたい[NYA]！
+#FIXEDLENGTH(32,0)
+#JMP($43AE7)
+I want to collect lots of [WORD1], [NYA]!<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($43B09)
+[WORD1]?<END>
+
+//高級な [WORD4]を 食べるにはね…
+#FIXEDLENGTH(29,0)
+#JMP($43D9F)
+To eat fancy [WORD4]…<END>
+
+//どっちに 乗りたい？
+#FIXEDLENGTH(19,0)
+#JMP($43EE4)
+Which one do you want to ride?<END>
+
+//ぺたぺた [WORD0]型を つけたくなるの[NYA]〜
+#FIXEDLENGTH(38,0)
+#JMP($43FDD)
+I want to stamp [WORD0] shapes everywhere, [NYA]～<END>
+
+//柱に キズをつけて 記録を残すんだ[NYA]！
+#FIXEDLENGTH(37,0)
+#JMP($44143)
+Notch the pillar to record how tall I am, [NYA]!<END>
+
+//[WORD0]の？
+#FIXEDLENGTH(9,0)
+#JMP($4416A)
+[WORD0]'s?<END>
+
+//人間に なったら どれぐらい 大きくなったか 調べよっか[NYA]〜
+#FIXEDLENGTH(57,0)
+#JMP($441C1)
+When I become human, let's check how big I've grown, [NYA]～<END>
+
+//[WORD0]かぁ
+#FIXEDLENGTH(9,0)
+#JMP($441FC)
+[WORD0], huh<END>
+
+//[WORD1]に変身しちゃう [WORD0]が いるんだって〜
+#FIXEDLENGTH(42,0)
+#JMP($4429C)
+There's a [WORD0] that turns into [WORD1], they say～<END>
+
+//[WORD1]に？
+#FIXEDLENGTH(9,0)
+#JMP($442C8)
+Into [WORD1]?<END>
+
+//変身する [WORD0]？
+#FIXEDLENGTH(16,0)
+#JMP($442D3)
+A [WORD0] that transforms?<END>
+
+//「お姫さまだっこ」って知ってる？
+#FIXEDLENGTH(32,0)
+#JMP($444A3)
+Do you know "princess carry"?<END>
+
+//なの[NYA]
+#FIXEDLENGTH(7,0)
+#JMP($444E7)
+Right, [NYA]<END>
+
+//白馬に乗った [WORD0]に 出会えるんだって〜
+#FIXEDLENGTH(39,0)
+#JMP($445AE)
+You can meet a [WORD0] riding a white horse, they say～<END>
+
+//白い [WORD0]に乗った 馬に会えるんだっけ[NYA]…[LR]
+#FIXEDLENGTH(43,0)
+#JMP($4460F)
+You meet a horse carrying a white [WORD0], right, [NYA]…[LR]<END>
+
+//[WORD2]の 好きな 食べモノって なぁに？
+#FIXEDLENGTH(36,0)
+#JMP($44656)
+What's [WORD2]'s favorite food?<END>
+
+//[WORD1]で できた おうちに 住んでみたい[NYA]〜
+#FIXEDLENGTH(41,0)
+#JMP($446D5)
+I want to live in a house made of [WORD1], [NYA]～<END>
+
+//[WORD1]の家？
+#FIXEDLENGTH(11,0)
+#JMP($44700)
+A house of [WORD1]?<END>
+
+//[WORD2]の 好きな人 って だぁれ？
+#FIXEDLENGTH(30,0)
+#JMP($447CC)
+Who does [WORD2] like?<END>
+
+//[WORD4]のキスは イヤなんだ[NYA]…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($4493C)
+I don't like [WORD4] kisses, [NYA]…[LR]<END>
+
+//あいあいガサ しながら [WORD3]と [WORD1]を おさんぽしたい[NYA]〜
+#FIXEDLENGTH(57,0)
+#JMP($449EE)
+I want to stroll [WORD1] with [WORD3] under one umbrella～<END>
+
+//あいあい[WORD2]も したい[NYA]！[LR]
+#FIXEDLENGTH(28,0)
+#JMP($44A5B)
+I want to share [WORD2] together too, [NYA]![LR]<END>
+
+//世界中 いろんな所へ 行きたい[NYA]〜
+#FIXEDLENGTH(33,0)
+#JMP($44B3E)
+I want to go to all kinds of places around the world, [NYA]～<END>
+
+//[WORD2]は どんな 職業の人が 好き？
+#FIXEDLENGTH(32,0)
+#JMP($44C18)
+What job do you like in a person, [WORD2]?<END>
+
+//いろんな国の [WORD1]に会いたい[NYA]！
+#FIXEDLENGTH(33,0)
+#JMP($44CCF)
+I want to meet [WORD1] from all kinds of countries, [NYA]!<END>
+
+//海外の[WORD1]？
+#FIXEDLENGTH(13,0)
+#JMP($44CF2)
+[WORD1] from abroad?<END>
+
+//[WORD2]って 呼ばれる [WORD0]が いるんだって〜
+#FIXEDLENGTH(41,0)
+#JMP($44E04)
+There's a [WORD0] called [WORD2], they say～<END>
+
+//ヤな [WORD0]だな
+#FIXEDLENGTH(14,0)
+#JMP($44E36)
+What a nasty [WORD0]<END>
+
+//「出世[VAR0]」って 言うんだ[NYA]！[LR]
+#FIXEDLENGTH(30,0)
+#JMP($44E4F)
+They call it "Success [VAR0]", [NYA]![LR]<END>
+
+//[WORD2]は 川を さかのぼって [WORD1]に帰るんだって〜
+#FIXEDLENGTH(47,0)
+#JMP($44F38)
+[WORD2] swims upstream and returns to [WORD1], they say～<END>
+
+//ヤな [WORD2]だな
+#FIXEDLENGTH(14,0)
+#JMP($44F6D)
+What a nasty [WORD2]<END>

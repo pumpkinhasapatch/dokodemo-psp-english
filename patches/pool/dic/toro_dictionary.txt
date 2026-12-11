@@ -1,0 +1,1184 @@
+// Toro's built-in word list (NEKO.DIC): English names for the words that fill [WORDn] slots.
+// Applied by scripts/pool_build.py only (not by build.sh/build.cmd). Both the display form and the kana reading are replaced, like the abs entry in toro_dictionary.txt.
+// Draft machine translation, unreviewed. Words that do not fit the original slot size are left in Japanese.
+
+#SETTARGETFILE("insert/NEKO.DIC")
+#VAR(Table, TABLE)
+#ADDTBL("shiftjis.tbl", Table)
+#ACTIVETBL(Table)
+
+//ネコ / ねこ
+#FIXEDLENGTH(4,0)
+#JMP($2DC)
+Cat<END>
+#FIXEDLENGTH(4,0)
+#JMP($2E1)
+Cat<END>
+
+//マンガ家 / まんがか
+#FIXEDLENGTH(8,0)
+#JMP($336)
+Mangaka<END>
+#FIXEDLENGTH(8,0)
+#JMP($33F)
+Mangaka<END>
+
+//学校のセンセイ / がっこうのせんせい
+#FIXEDLENGTH(14,0)
+#JMP($398)
+Teacher<END>
+#FIXEDLENGTH(18,0)
+#JMP($3A7)
+Teacher<END>
+
+//スパイ / すぱい
+#FIXEDLENGTH(6,0)
+#JMP($40A)
+Spy<END>
+#FIXEDLENGTH(6,0)
+#JMP($411)
+Spy<END>
+
+//スシ職人 / すししょくにん
+#FIXEDLENGTH(8,0)
+#JMP($468)
+Itamae<END>
+#FIXEDLENGTH(14,0)
+#JMP($471)
+Itamae<END>
+
+//ギャンブラー / ぎゃんぶらー
+#FIXEDLENGTH(12,0)
+#JMP($4D0)
+Gambler<END>
+#FIXEDLENGTH(12,0)
+#JMP($4DD)
+Gambler<END>
+
+//グラビアアイドル / ぐらびああいどる
+#FIXEDLENGTH(16,0)
+#JMP($53A)
+Pin-up idol<END>
+#FIXEDLENGTH(16,0)
+#JMP($54B)
+Pin-up idol<END>
+
+//モデル / もでる
+#FIXEDLENGTH(6,0)
+#JMP($5AC)
+Model<END>
+#FIXEDLENGTH(6,0)
+#JMP($5B3)
+Model<END>
+
+//パイロット / ぱいろっと
+#FIXEDLENGTH(10,0)
+#JMP($60A)
+Pilot<END>
+#FIXEDLENGTH(10,0)
+#JMP($615)
+Pilot<END>
+
+//まけいぬ / まけいぬ
+#FIXEDLENGTH(8,0)
+#JMP($670)
+Loser<END>
+#FIXEDLENGTH(8,0)
+#JMP($679)
+Loser<END>
+
+//オニよめ / おによめ
+#FIXEDLENGTH(8,0)
+#JMP($6D2)
+Shrew<END>
+#FIXEDLENGTH(8,0)
+#JMP($6DB)
+Shrew<END>
+
+//オタク / おたく
+#FIXEDLENGTH(6,0)
+#JMP($734)
+Otaku<END>
+#FIXEDLENGTH(6,0)
+#JMP($73B)
+Otaku<END>
+
+//カメラこぞう / かめらこぞう
+#FIXEDLENGTH(12,0)
+#JMP($792)
+Camera kid<END>
+#FIXEDLENGTH(12,0)
+#JMP($79F)
+Camera kid<END>
+
+//よっぱらい / よっぱらい
+#FIXEDLENGTH(10,0)
+#JMP($7FC)
+Drunkard<END>
+#FIXEDLENGTH(10,0)
+#JMP($807)
+Drunkard<END>
+
+//かぶとむし / かぶとむし
+#FIXEDLENGTH(10,0)
+#JMP($862)
+Beetle<END>
+#FIXEDLENGTH(10,0)
+#JMP($86D)
+Beetle<END>
+
+//かたつむり / かたつむり
+#FIXEDLENGTH(10,0)
+#JMP($8C8)
+Snail<END>
+#FIXEDLENGTH(10,0)
+#JMP($8D3)
+Snail<END>
+
+//クジラ / くじら
+#FIXEDLENGTH(6,0)
+#JMP($92E)
+Whale<END>
+#FIXEDLENGTH(6,0)
+#JMP($935)
+Whale<END>
+
+//ライオン / らいおん
+#FIXEDLENGTH(8,0)
+#JMP($98C)
+Lion<END>
+#FIXEDLENGTH(8,0)
+#JMP($995)
+Lion<END>
+
+//うちゅう人 / うちゅうじん
+#FIXEDLENGTH(10,0)
+#JMP($9EE)
+Alien<END>
+#FIXEDLENGTH(12,0)
+#JMP($9F9)
+Alien<END>
+
+//ミジンコ / みじんこ
+#FIXEDLENGTH(8,0)
+#JMP($A56)
+Daphnia<END>
+#FIXEDLENGTH(8,0)
+#JMP($A5F)
+Daphnia<END>
+
+//ゴキブリ / ごきぶり
+#FIXEDLENGTH(8,0)
+#JMP($AB8)
+Roach<END>
+#FIXEDLENGTH(8,0)
+#JMP($AC1)
+Roach<END>
+
+//シロアリ / しろあり
+#FIXEDLENGTH(8,0)
+#JMP($B1A)
+Termite<END>
+#FIXEDLENGTH(8,0)
+#JMP($B23)
+Termite<END>
+
+//しゃこ / しゃこ
+#FIXEDLENGTH(6,0)
+#JMP($B7C)
+Shrimp<END>
+#FIXEDLENGTH(6,0)
+#JMP($B83)
+Shrimp<END>
+
+//中トロ / ちゅうとろ
+#FIXEDLENGTH(6,0)
+#JMP($C34)
+Tuna<END>
+#FIXEDLENGTH(10,0)
+#JMP($C3B)
+Tuna<END>
+
+//ウニ / うに
+#FIXEDLENGTH(4,0)
+#JMP($C96)
+Uni<END>
+#FIXEDLENGTH(4,0)
+#JMP($C9B)
+Uni<END>
+
+//イクラ / いくら
+#FIXEDLENGTH(6,0)
+#JMP($CF0)
+Ikura<END>
+#FIXEDLENGTH(6,0)
+#JMP($CF7)
+Ikura<END>
+
+//チョコパフェ / ちょこぱふぇ
+#FIXEDLENGTH(12,0)
+#JMP($D4E)
+Parfait<END>
+#FIXEDLENGTH(12,0)
+#JMP($D5B)
+Parfait<END>
+
+//なっとうまき / なっとうまき
+#FIXEDLENGTH(12,0)
+#JMP($DB8)
+Natto roll<END>
+#FIXEDLENGTH(12,0)
+#JMP($DC5)
+Natto roll<END>
+
+//プリン / ぷりん
+#FIXEDLENGTH(6,0)
+#JMP($E22)
+Flan<END>
+#FIXEDLENGTH(6,0)
+#JMP($E29)
+Flan<END>
+
+//カツオのタタキ / かつおのたたき
+#FIXEDLENGTH(14,0)
+#JMP($E80)
+Seared bonito<END>
+#FIXEDLENGTH(14,0)
+#JMP($E8F)
+Seared bonito<END>
+
+//マヨネーズ / まよねーず
+#FIXEDLENGTH(10,0)
+#JMP($EEE)
+Mayonnaise<END>
+#FIXEDLENGTH(10,0)
+#JMP($EF9)
+Mayonnaise<END>
+
+//ワサビ / わさび
+#FIXEDLENGTH(6,0)
+#JMP($F54)
+Wasabi<END>
+#FIXEDLENGTH(6,0)
+#JMP($F5B)
+Wasabi<END>
+
+//タマネギ / たまねぎ
+#FIXEDLENGTH(8,0)
+#JMP($FB2)
+Onion<END>
+#FIXEDLENGTH(8,0)
+#JMP($FBB)
+Onion<END>
+
+//ミカンの皮 / みかんのかわ
+#FIXEDLENGTH(10,0)
+#JMP($1014)
+Peel<END>
+#FIXEDLENGTH(12,0)
+#JMP($101F)
+Peel<END>
+
+//ニンニク / にんにく
+#FIXEDLENGTH(8,0)
+#JMP($107C)
+Garlic<END>
+#FIXEDLENGTH(8,0)
+#JMP($1085)
+Garlic<END>
+
+//べにしょうが / べにしょうが
+#FIXEDLENGTH(12,0)
+#JMP($10DE)
+Red ginger<END>
+#FIXEDLENGTH(12,0)
+#JMP($10EB)
+Red ginger<END>
+
+//らっきょう / らっきょう
+#FIXEDLENGTH(10,0)
+#JMP($1148)
+Rakkyo<END>
+#FIXEDLENGTH(10,0)
+#JMP($1153)
+Rakkyo<END>
+
+//めんたいこ / めんたいこ
+#FIXEDLENGTH(10,0)
+#JMP($11AE)
+Mentaiko<END>
+#FIXEDLENGTH(10,0)
+#JMP($11B9)
+Mentaiko<END>
+
+//ねりガラシ / ねりがらし
+#FIXEDLENGTH(10,0)
+#JMP($1214)
+Mustard<END>
+#FIXEDLENGTH(10,0)
+#JMP($121F)
+Mustard<END>
+
+//とうがらし / とうがらし
+#FIXEDLENGTH(10,0)
+#JMP($127A)
+Chili<END>
+#FIXEDLENGTH(10,0)
+#JMP($1285)
+Chili<END>
+
+//ところてん / ところてん
+#FIXEDLENGTH(10,0)
+#JMP($12E0)
+Tokoroten<END>
+#FIXEDLENGTH(10,0)
+#JMP($12EB)
+Tokoroten<END>
+
+//みそ汁 / みそしる
+#FIXEDLENGTH(6,0)
+#JMP($1346)
+Miso<END>
+#FIXEDLENGTH(8,0)
+#JMP($134D)
+Miso<END>
+
+//むぎ茶 / むぎちゃ
+#FIXEDLENGTH(6,0)
+#JMP($13A6)
+Tea<END>
+#FIXEDLENGTH(8,0)
+#JMP($13AD)
+Tea<END>
+
+//オレンジジュース / おれんじじゅーす
+#FIXEDLENGTH(16,0)
+#JMP($1406)
+Orange juice<END>
+#FIXEDLENGTH(16,0)
+#JMP($1417)
+Orange juice<END>
+
+//ホットミルク / ほっとみるく
+#FIXEDLENGTH(12,0)
+#JMP($1478)
+Hot milk<END>
+#FIXEDLENGTH(12,0)
+#JMP($1485)
+Hot milk<END>
+
+//コーラ / こーら
+#FIXEDLENGTH(6,0)
+#JMP($14E2)
+Cola<END>
+#FIXEDLENGTH(6,0)
+#JMP($14E9)
+Cola<END>
+
+//ウーロン茶 / うーろんちゃ
+#FIXEDLENGTH(10,0)
+#JMP($1540)
+Oolong<END>
+#FIXEDLENGTH(12,0)
+#JMP($154B)
+Oolong<END>
+
+//しょうゆ / しょうゆ
+#FIXEDLENGTH(8,0)
+#JMP($15A8)
+Shoyu<END>
+#FIXEDLENGTH(8,0)
+#JMP($15B1)
+Shoyu<END>
+
+//ソース / そーす
+#FIXEDLENGTH(6,0)
+#JMP($160A)
+Sauce<END>
+#FIXEDLENGTH(6,0)
+#JMP($1611)
+Sauce<END>
+
+//しんかんせん / しんかんせん
+#FIXEDLENGTH(12,0)
+#JMP($1668)
+Bullet train<END>
+#FIXEDLENGTH(12,0)
+#JMP($1675)
+Bullet train<END>
+
+//さんりんしゃ / さんりんしゃ
+#FIXEDLENGTH(12,0)
+#JMP($16D2)
+Tricycle<END>
+#FIXEDLENGTH(12,0)
+#JMP($16DF)
+Tricycle<END>
+
+//かんらんしゃ / かんらんしゃ
+#FIXEDLENGTH(12,0)
+#JMP($173C)
+Ferris wheel<END>
+#FIXEDLENGTH(12,0)
+#JMP($1749)
+Ferris wheel<END>
+
+//メリーゴーランド / めりーごーらんど
+#FIXEDLENGTH(16,0)
+#JMP($17A6)
+Merry-go-round<END>
+#FIXEDLENGTH(16,0)
+#JMP($17B7)
+Merry-go-round<END>
+
+//パトカー / ぱとかー
+#FIXEDLENGTH(8,0)
+#JMP($1818)
+Cruiser<END>
+#FIXEDLENGTH(8,0)
+#JMP($1821)
+Cruiser<END>
+
+//きゅうきゅう車 / きゅうきゅうしゃ
+#FIXEDLENGTH(14,0)
+#JMP($187A)
+Ambulance<END>
+#FIXEDLENGTH(16,0)
+#JMP($1889)
+Ambulance<END>
+
+//ダンプカー / だんぷかー
+#FIXEDLENGTH(10,0)
+#JMP($18EA)
+Dump truck<END>
+#FIXEDLENGTH(10,0)
+#JMP($18F5)
+Dump truck<END>
+
+//バキュームカー / ばきゅーむかー
+#FIXEDLENGTH(14,0)
+#JMP($1950)
+Vacuum truck<END>
+#FIXEDLENGTH(14,0)
+#JMP($195F)
+Vacuum truck<END>
+
+//うばぐるま / うばぐるま
+#FIXEDLENGTH(10,0)
+#JMP($19BE)
+Stroller<END>
+#FIXEDLENGTH(10,0)
+#JMP($19C9)
+Stroller<END>
+
+//ホクロ / ほくろ
+#FIXEDLENGTH(6,0)
+#JMP($1AD2)
+Mole<END>
+#FIXEDLENGTH(6,0)
+#JMP($1AD9)
+Mole<END>
+
+//しっぽ / しっぽ
+#FIXEDLENGTH(6,0)
+#JMP($1B30)
+Tail<END>
+#FIXEDLENGTH(6,0)
+#JMP($1B37)
+Tail<END>
+
+//さこつ / さこつ
+#FIXEDLENGTH(6,0)
+#JMP($1B8E)
+Collar<END>
+#FIXEDLENGTH(6,0)
+#JMP($1B95)
+Collar<END>
+
+//せなか / せなか
+#FIXEDLENGTH(6,0)
+#JMP($1BEC)
+Back<END>
+#FIXEDLENGTH(6,0)
+#JMP($1BF3)
+Back<END>
+
+//こし / こし
+#FIXEDLENGTH(4,0)
+#JMP($1CAC)
+Hips<END>
+#FIXEDLENGTH(4,0)
+#JMP($1CB1)
+Hips<END>
+
+//おヘソ / おへそ
+#FIXEDLENGTH(6,0)
+#JMP($1D06)
+Navel<END>
+#FIXEDLENGTH(6,0)
+#JMP($1D0D)
+Navel<END>
+
+//足くび / あしくび
+#FIXEDLENGTH(6,0)
+#JMP($1D64)
+Ankle<END>
+#FIXEDLENGTH(8,0)
+#JMP($1D6B)
+Ankle<END>
+
+//おなかイタ〜イ / おなかいたーい
+#FIXEDLENGTH(14,0)
+#JMP($1E22)
+Tummy ache<END>
+#FIXEDLENGTH(14,0)
+#JMP($1E31)
+Tummy ache<END>
+
+//花粉症 / かふんしょう
+#FIXEDLENGTH(6,0)
+#JMP($1E90)
+Pollen<END>
+#FIXEDLENGTH(12,0)
+#JMP($1E97)
+Pollen<END>
+
+//二日酔い / ふつかよい
+#FIXEDLENGTH(8,0)
+#JMP($1EF4)
+Hangover<END>
+#FIXEDLENGTH(10,0)
+#JMP($1EFD)
+Hangover<END>
+
+//恋わずらい / こいわずらい
+#FIXEDLENGTH(10,0)
+#JMP($1F58)
+Lovesick<END>
+#FIXEDLENGTH(12,0)
+#JMP($1F63)
+Lovesick<END>
+
+//こんにちは / こんにちは
+#FIXEDLENGTH(10,0)
+#JMP($1FC0)
+Hello<END>
+#FIXEDLENGTH(10,0)
+#JMP($1FCB)
+Hello<END>
+
+//さんぽ / さんぽ
+#FIXEDLENGTH(6,0)
+#JMP($2088)
+Walk<END>
+#FIXEDLENGTH(6,0)
+#JMP($208F)
+Walk<END>
+
+//ひなたぼっこ / ひなたぼっこ
+#FIXEDLENGTH(12,0)
+#JMP($20E6)
+Sunbathing<END>
+#FIXEDLENGTH(12,0)
+#JMP($20F3)
+Sunbathing<END>
+
+//かいすいよく / かいすいよく
+#FIXEDLENGTH(12,0)
+#JMP($2150)
+Swimming<END>
+#FIXEDLENGTH(12,0)
+#JMP($215D)
+Swimming<END>
+
+//おひるね / おひるね
+#FIXEDLENGTH(8,0)
+#JMP($21BA)
+Nap<END>
+#FIXEDLENGTH(8,0)
+#JMP($21C3)
+Nap<END>
+
+//ハッスル / はっする
+#FIXEDLENGTH(8,0)
+#JMP($221C)
+Hustle<END>
+#FIXEDLENGTH(8,0)
+#JMP($2225)
+Hustle<END>
+
+//トランプうらない / とらんぷうらない
+#FIXEDLENGTH(16,0)
+#JMP($227E)
+Card fortune<END>
+#FIXEDLENGTH(16,0)
+#JMP($228F)
+Card fortune<END>
+
+//ゲートボール / げーとぼーる
+#FIXEDLENGTH(12,0)
+#JMP($22F0)
+Gateball<END>
+#FIXEDLENGTH(12,0)
+#JMP($22FD)
+Gateball<END>
+
+//スケボー / すけぼー
+#FIXEDLENGTH(8,0)
+#JMP($235A)
+Skating<END>
+#FIXEDLENGTH(8,0)
+#JMP($2363)
+Skating<END>
+
+//カラオケ / からおけ
+#FIXEDLENGTH(8,0)
+#JMP($23BC)
+Karaoke<END>
+#FIXEDLENGTH(8,0)
+#JMP($23C5)
+Karaoke<END>
+
+//ゲーム / げーむ
+#FIXEDLENGTH(6,0)
+#JMP($241E)
+Games<END>
+#FIXEDLENGTH(6,0)
+#JMP($2425)
+Games<END>
+
+//マージャン / まーじゃん
+#FIXEDLENGTH(10,0)
+#JMP($247C)
+Mahjong<END>
+#FIXEDLENGTH(10,0)
+#JMP($2487)
+Mahjong<END>
+
+//恋愛 / れんあい
+#FIXEDLENGTH(4,0)
+#JMP($24E2)
+Love<END>
+#FIXEDLENGTH(8,0)
+#JMP($24E7)
+Love<END>
+
+//こうかん日記 / こうかんにっき
+#FIXEDLENGTH(12,0)
+#JMP($2540)
+Swap diary<END>
+#FIXEDLENGTH(14,0)
+#JMP($254D)
+Swap diary<END>
+
+//デート / でーと
+#FIXEDLENGTH(6,0)
+#JMP($2604)
+Date<END>
+#FIXEDLENGTH(6,0)
+#JMP($260B)
+Date<END>
+
+//おまじない / おまじない
+#FIXEDLENGTH(10,0)
+#JMP($2662)
+Charm<END>
+#FIXEDLENGTH(10,0)
+#JMP($266D)
+Charm<END>
+
+//やくそく / やくそく
+#FIXEDLENGTH(8,0)
+#JMP($26C8)
+Promise<END>
+#FIXEDLENGTH(8,0)
+#JMP($26D1)
+Promise<END>
+
+//マクラ投げ / まくらなげ
+#FIXEDLENGTH(10,0)
+#JMP($272A)
+Pillow war<END>
+#FIXEDLENGTH(10,0)
+#JMP($2735)
+Pillow war<END>
+
+//プロレス / ぷろれす
+#FIXEDLENGTH(8,0)
+#JMP($2790)
+Wrestle<END>
+#FIXEDLENGTH(8,0)
+#JMP($2799)
+Wrestle<END>
+
+//わすれモノ / わすれもの
+#FIXEDLENGTH(10,0)
+#JMP($2852)
+Lost item<END>
+#FIXEDLENGTH(10,0)
+#JMP($285D)
+Lost item<END>
+
+//やきゅう / やきゅう
+#FIXEDLENGTH(8,0)
+#JMP($28B8)
+Baseball<END>
+#FIXEDLENGTH(8,0)
+#JMP($28C1)
+Baseball<END>
+
+//どりょく / どりょく
+#FIXEDLENGTH(8,0)
+#JMP($291A)
+Effort<END>
+#FIXEDLENGTH(8,0)
+#JMP($2923)
+Effort<END>
+
+//仕事 / しごと
+#FIXEDLENGTH(4,0)
+#JMP($297C)
+Work<END>
+#FIXEDLENGTH(6,0)
+#JMP($2981)
+Work<END>
+
+//ケンカ / けんか
+#FIXEDLENGTH(6,0)
+#JMP($2A36)
+Fight<END>
+#FIXEDLENGTH(6,0)
+#JMP($2A3D)
+Fight<END>
+
+//部屋そうじ / へやそうじ
+#FIXEDLENGTH(10,0)
+#JMP($2A94)
+Room clean<END>
+#FIXEDLENGTH(10,0)
+#JMP($2A9F)
+Room clean<END>
+
+//トイレそうじ / といれそうじ
+#FIXEDLENGTH(12,0)
+#JMP($2AFA)
+Toilet clean<END>
+#FIXEDLENGTH(12,0)
+#JMP($2B07)
+Toilet clean<END>
+
+//おせんたく / おせんたく
+#FIXEDLENGTH(10,0)
+#JMP($2B64)
+Laundry<END>
+#FIXEDLENGTH(10,0)
+#JMP($2B6F)
+Laundry<END>
+
+//はやおき / はやおき
+#FIXEDLENGTH(8,0)
+#JMP($2BCA)
+Wake up<END>
+#FIXEDLENGTH(8,0)
+#JMP($2BD3)
+Wake up<END>
+
+//ながでんわ / ながでんわ
+#FIXEDLENGTH(10,0)
+#JMP($2C2C)
+Long call<END>
+#FIXEDLENGTH(10,0)
+#JMP($2C37)
+Long call<END>
+
+//こくはく / こくはく
+#FIXEDLENGTH(8,0)
+#JMP($2C92)
+Confess<END>
+#FIXEDLENGTH(8,0)
+#JMP($2C9B)
+Confess<END>
+
+//プレゼント / ぷれぜんと
+#FIXEDLENGTH(10,0)
+#JMP($2D4C)
+Present<END>
+#FIXEDLENGTH(10,0)
+#JMP($2D57)
+Present<END>
+
+//かたおもい / かたおもい
+#FIXEDLENGTH(10,0)
+#JMP($2DB2)
+Crush<END>
+#FIXEDLENGTH(10,0)
+#JMP($2DBD)
+Crush<END>
+
+//マッサージ / まっさーじ
+#FIXEDLENGTH(10,0)
+#JMP($2E18)
+Massage<END>
+#FIXEDLENGTH(10,0)
+#JMP($2E23)
+Massage<END>
+
+//アタマなでなで / あたまなでなで
+#FIXEDLENGTH(14,0)
+#JMP($2E7E)
+Head pats<END>
+#FIXEDLENGTH(14,0)
+#JMP($2E8D)
+Head pats<END>
+
+//キス / きす
+#FIXEDLENGTH(4,0)
+#JMP($2EEC)
+Kiss<END>
+#FIXEDLENGTH(4,0)
+#JMP($2EF1)
+Kiss<END>
+
+//肩たたき / かたたたき
+#FIXEDLENGTH(8,0)
+#JMP($2F46)
+Shoulder<END>
+#FIXEDLENGTH(10,0)
+#JMP($2F4F)
+Shoulder<END>
+
+//エステ / えすて
+#FIXEDLENGTH(6,0)
+#JMP($2FAA)
+Spa<END>
+#FIXEDLENGTH(6,0)
+#JMP($2FB1)
+Spa<END>
+
+//ウワサ / うわさ
+#FIXEDLENGTH(6,0)
+#JMP($3008)
+Rumor<END>
+#FIXEDLENGTH(6,0)
+#JMP($300F)
+Rumor<END>
+
+//うわき / うわき
+#FIXEDLENGTH(6,0)
+#JMP($3066)
+Affair<END>
+#FIXEDLENGTH(6,0)
+#JMP($306D)
+Affair<END>
+
+//しっと / しっと
+#FIXEDLENGTH(6,0)
+#JMP($30C4)
+Envy<END>
+#FIXEDLENGTH(6,0)
+#JMP($30CB)
+Envy<END>
+
+//うしのこくまいり / うしのこくまいり
+#FIXEDLENGTH(16,0)
+#JMP($3122)
+Curse ritual<END>
+#FIXEDLENGTH(16,0)
+#JMP($3133)
+Curse ritual<END>
+
+//でこピン / でこぴん
+#FIXEDLENGTH(8,0)
+#JMP($3194)
+Flick<END>
+#FIXEDLENGTH(8,0)
+#JMP($319D)
+Flick<END>
+
+//イタズラ / いたずら
+#FIXEDLENGTH(8,0)
+#JMP($31F6)
+Prank<END>
+#FIXEDLENGTH(8,0)
+#JMP($31FF)
+Prank<END>
+
+//コドモ あつかい / こどもあつかい
+#FIXEDLENGTH(15,0)
+#JMP($3258)
+Like a kid<END>
+#FIXEDLENGTH(14,0)
+#JMP($3268)
+Like a kid<END>
+
+//よぼう注射 / よぼうちゅうしゃ
+#FIXEDLENGTH(10,0)
+#JMP($32C7)
+Vaccine<END>
+#FIXEDLENGTH(16,0)
+#JMP($32D2)
+Vaccine<END>
+
+//コンビニ / こんびに
+#FIXEDLENGTH(8,0)
+#JMP($3333)
+Konbini<END>
+#FIXEDLENGTH(8,0)
+#JMP($333C)
+Konbini<END>
+
+//おスシ屋さん / おすしやさん
+#FIXEDLENGTH(12,0)
+#JMP($3395)
+Sushi shop<END>
+#FIXEDLENGTH(12,0)
+#JMP($33A2)
+Sushi shop<END>
+
+//カラオケボックス / からおけぼっくす
+#FIXEDLENGTH(16,0)
+#JMP($33FF)
+Karaoke box<END>
+#FIXEDLENGTH(16,0)
+#JMP($3410)
+Karaoke box<END>
+
+//図書館 / としょかん
+#FIXEDLENGTH(6,0)
+#JMP($34CF)
+Books<END>
+#FIXEDLENGTH(10,0)
+#JMP($34D6)
+Books<END>
+
+//しょうぼうしょ / しょうぼうしょ
+#FIXEDLENGTH(14,0)
+#JMP($3531)
+Fire station<END>
+#FIXEDLENGTH(14,0)
+#JMP($3540)
+Fire station<END>
+
+//ケイサツしょ / けいさつしょ
+#FIXEDLENGTH(12,0)
+#JMP($359F)
+Police stn<END>
+#FIXEDLENGTH(12,0)
+#JMP($35AC)
+Police stn<END>
+
+//じんじゃ / じんじゃ
+#FIXEDLENGTH(8,0)
+#JMP($3609)
+Shrine<END>
+#FIXEDLENGTH(8,0)
+#JMP($3612)
+Shrine<END>
+
+//すなば / すなば
+#FIXEDLENGTH(6,0)
+#JMP($366B)
+Sand<END>
+#FIXEDLENGTH(6,0)
+#JMP($3672)
+Sand<END>
+
+//カプセルホテル / かぷせるほてる
+#FIXEDLENGTH(14,0)
+#JMP($3845)
+Capsule hotel<END>
+#FIXEDLENGTH(14,0)
+#JMP($3854)
+Capsule hotel<END>
+
+//とうきょうタワー / とうきょうたわー
+#FIXEDLENGTH(16,0)
+#JMP($38B3)
+Tokyo Tower<END>
+#FIXEDLENGTH(16,0)
+#JMP($38C4)
+Tokyo Tower<END>
+
+//ねぶた祭り / ねぶたまつり
+#FIXEDLENGTH(10,0)
+#JMP($3925)
+Nebuta<END>
+#FIXEDLENGTH(12,0)
+#JMP($3930)
+Nebuta<END>
+
+//ハワイ / はわい
+#FIXEDLENGTH(6,0)
+#JMP($398D)
+Hawaii<END>
+#FIXEDLENGTH(6,0)
+#JMP($3994)
+Hawaii<END>
+
+//アニメソング / あにめそんぐ
+#FIXEDLENGTH(12,0)
+#JMP($39EB)
+Anime song<END>
+#FIXEDLENGTH(12,0)
+#JMP($39F8)
+Anime song<END>
+
+//えんか / えんか
+#FIXEDLENGTH(6,0)
+#JMP($3A55)
+Enka<END>
+#FIXEDLENGTH(6,0)
+#JMP($3A5C)
+Enka<END>
+
+//ヨーデル / よーでる
+#FIXEDLENGTH(8,0)
+#JMP($3AB3)
+Yodel<END>
+#FIXEDLENGTH(8,0)
+#JMP($3ABC)
+Yodel<END>
+
+//ヘビメタ / へびめた
+#FIXEDLENGTH(8,0)
+#JMP($3B15)
+Metal<END>
+#FIXEDLENGTH(8,0)
+#JMP($3B1E)
+Metal<END>
+
+//フライパン / ふらいぱん
+#FIXEDLENGTH(10,0)
+#JMP($3B77)
+Frying pan<END>
+#FIXEDLENGTH(10,0)
+#JMP($3B82)
+Frying pan<END>
+
+//バスタオル / ばすたおる
+#FIXEDLENGTH(10,0)
+#JMP($3BDD)
+Bath towel<END>
+#FIXEDLENGTH(10,0)
+#JMP($3BE8)
+Bath towel<END>
+
+//マクラ / まくら
+#FIXEDLENGTH(6,0)
+#JMP($3C43)
+Pillow<END>
+#FIXEDLENGTH(6,0)
+#JMP($3C4A)
+Pillow<END>
+
+//ガムテープ / がむてーぷ
+#FIXEDLENGTH(10,0)
+#JMP($3CA1)
+Duct tape<END>
+#FIXEDLENGTH(10,0)
+#JMP($3CAC)
+Duct tape<END>
+
+//マスク / ますく
+#FIXEDLENGTH(6,0)
+#JMP($3D07)
+Mask<END>
+#FIXEDLENGTH(6,0)
+#JMP($3D0E)
+Mask<END>
+
+//スリッパ / すりっぱ
+#FIXEDLENGTH(8,0)
+#JMP($3D65)
+Slippers<END>
+#FIXEDLENGTH(8,0)
+#JMP($3D6E)
+Slippers<END>
+
+//イブニングドレス / いぶにんぐどれす
+#FIXEDLENGTH(16,0)
+#JMP($3DC7)
+Evening gown<END>
+#FIXEDLENGTH(16,0)
+#JMP($3DD8)
+Evening gown<END>
+
+//ビデオ / びでお
+#FIXEDLENGTH(6,0)
+#JMP($3E39)
+Video<END>
+#FIXEDLENGTH(6,0)
+#JMP($3E40)
+Video<END>
+
+//電子レンジ / でんしれんじ
+#FIXEDLENGTH(10,0)
+#JMP($3E97)
+Microwave<END>
+#FIXEDLENGTH(12,0)
+#JMP($3EA2)
+Microwave<END>
+
+//ハブラシ / はぶらし
+#FIXEDLENGTH(8,0)
+#JMP($3EFF)
+Brush<END>
+#FIXEDLENGTH(8,0)
+#JMP($3F08)
+Brush<END>
+
+//シャワーキャップ / しゃわーきゃっぷ
+#FIXEDLENGTH(16,0)
+#JMP($3F61)
+Shower cap<END>
+#FIXEDLENGTH(16,0)
+#JMP($3F72)
+Shower cap<END>
+
+//リップクリーム / りっぷくりーむ
+#FIXEDLENGTH(14,0)
+#JMP($3FD3)
+Lip balm<END>
+#FIXEDLENGTH(14,0)
+#JMP($3FE2)
+Lip balm<END>
+
+//ダンボール / だんぼーる
+#FIXEDLENGTH(10,0)
+#JMP($4041)
+Cardboard<END>
+#FIXEDLENGTH(10,0)
+#JMP($404C)
+Cardboard<END>
+
+//パソコン / ぱそこん
+#FIXEDLENGTH(8,0)
+#JMP($40A7)
+Computer<END>
+#FIXEDLENGTH(8,0)
+#JMP($40B0)
+Computer<END>
+
+//目ざまし時計 / めざましどけい
+#FIXEDLENGTH(12,0)
+#JMP($4109)
+Alarm clock<END>
+#FIXEDLENGTH(14,0)
+#JMP($4116)
+Alarm clock<END>
+
+//せんたくばさみ / せんたくばさみ
+#FIXEDLENGTH(14,0)
+#JMP($4175)
+Clothespin<END>
+#FIXEDLENGTH(14,0)
+#JMP($4184)
+Clothespin<END>
+
+//そろばん / そろばん
+#FIXEDLENGTH(8,0)
+#JMP($41E3)
+Abacus<END>
+#FIXEDLENGTH(8,0)
+#JMP($41EC)
+Abacus<END>

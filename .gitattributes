@@ -5,6 +5,7 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 patches/*.txt text eol=crlf
+patches/**/*.txt text eol=crlf
 *.cfg text eol=crlf
 
 # Fix build.cmd getting stuck when using Atlas v1.11 or older, caused by LF endings in shiftjis.tbl

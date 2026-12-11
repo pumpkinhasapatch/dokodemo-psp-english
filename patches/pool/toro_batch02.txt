@@ -1,0 +1,752 @@
+// Batch 2 of lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//[VAR0]の人に してもらいたい コトって どんなコト？
+#FIXEDLENGTH(46,0)
+#JMP($1720F)
+What do you want a [VAR0] person to do for you?<END>
+
+//[VAR0]の人に してもらいたいコト おしえて〜
+#FIXEDLENGTH(39,0)
+#JMP($17258)
+Tell me what you want a [VAR0] person to do～<END>
+
+//恋人に するなら [WORD3]が 上手な人の方がイイ
+#FIXEDLENGTH(42,0)
+#JMP($1737B)
+For a sweetheart, someone good at [WORD3] is better<END>
+
+//次の お休みの日に なんか する予定ある？
+#FIXEDLENGTH(39,0)
+#JMP($173C5)
+Do you have plans for your next day off?<END>
+
+//何をする予定？
+#FIXEDLENGTH(14,0)
+#JMP($17407)
+What are you planning to do?<END>
+
+//おなかが すいたら [WORD2]食べて〜[LR]
+#FIXEDLENGTH(32,0)
+#JMP($17572)
+When you get hungry, eat [WORD2]～[LR]<END>
+
+//[WORD2]が よく読んでる本 おしえて〜
+#FIXEDLENGTH(33,0)
+#JMP($17638)
+Tell me a book [WORD2] often reads～<END>
+
+//エッチっぽい コトバ おしえて〜？
+#FIXEDLENGTH(32,0)
+#JMP($176AD)
+Tell me a naughty word～?<END>
+
+//エッチっぽい コトバ おしえて〜？
+#FIXEDLENGTH(32,0)
+#JMP($176E8)
+Tell me a naughty word～?<END>
+
+//エッチな人って どんな人のコト？
+#FIXEDLENGTH(31,0)
+#JMP($17835)
+What kind of person is naughty?<END>
+
+//エッチな人 おしえて〜？
+#FIXEDLENGTH(23,0)
+#JMP($17867)
+Tell me a naughty person～?<END>
+
+//[WORD2]の エッチなところは キライじゃない
+#FIXEDLENGTH(39,0)
+#JMP($178BA)
+I don't mind [WORD2]'s naughty side<END>
+
+//[WORD2]は エッチだから 好きじゃない
+#FIXEDLENGTH(33,0)
+#JMP($178EC)
+I don't like [WORD2], who is naughty<END>
+
+//今度 [WORD2]に 会ってみたら たしかめてみよっと！
+#FIXEDLENGTH(46,0)
+#JMP($1793A)
+Next time I meet [WORD2], I'll find out!<END>
+
+//[WORD2]は どんな人が 好きなの？
+#FIXEDLENGTH(29,0)
+#JMP($179E0)
+What kind of person does [WORD2] like?<END>
+
+//どんなのか[NYA]？
+#FIXEDLENGTH(15,0)
+#JMP($17A56)
+What are they like, [NYA]?<END>
+
+//カワイイ お洋服って どんなのが あるの？
+#FIXEDLENGTH(39,0)
+#JMP($17A80)
+What kinds of cute clothes are there?<END>
+
+//[WORD2]に [WORD5] 似合うか[NYA]？
+#FIXEDLENGTH(27,0)
+#JMP($17ACA)
+Would [WORD5] suit [WORD2], [NYA]?<END>
+
+//[WORD1]には [WORD5] 似合うか[NYA]？
+#FIXEDLENGTH(29,0)
+#JMP($17B33)
+Would [WORD5] suit [WORD1], [NYA]?<END>
+
+//[WORD1]には [WORD5]が 似合うと思う
+#FIXEDLENGTH(30,0)
+#JMP($17B76)
+I think [WORD5] suits [WORD1]<END>
+
+//どんな お洋服を 着てみたい？
+#FIXEDLENGTH(28,0)
+#JMP($17C20)
+What clothes do you want to try on?<END>
+
+//たぶん [WORD5] 似合うと思う[NYA]！
+#FIXEDLENGTH(30,0)
+#JMP($17CD3)
+I think [WORD5] would suit you, [NYA]!<END>
+
+//[WORD4]で おシャレ 禁止[NYA]！
+#FIXEDLENGTH(26,0)
+#JMP($17D8C)
+No dressing up in [WORD4], [NYA]!<END>
+
+//他には どんな人たちが いるか[NYA]？
+#FIXEDLENGTH(33,0)
+#JMP($17E7F)
+What other kinds of people are there, [NYA]?<END>
+
+//ほめコトバ みたいなの なにか おしえて〜？
+#FIXEDLENGTH(41,0)
+#JMP($18081)
+Tell me some praising words～?<END>
+
+//なにか おしえて〜？
+#FIXEDLENGTH(19,0)
+#JMP($181F5)
+Tell me something～?<END>
+
+//[WORD4]も ひょっとして…[LR][WORD2]？
+#FIXEDLENGTH(30,0)
+#JMP($1827A)
+Is [WORD4] maybe…[LR][WORD2] too?<END>
+
+//[WORD2]だな
+#FIXEDLENGTH(9,0)
+#JMP($1829A)
+It's [WORD2], then<END>
+
+//[WORD2]は どんな人が好き？
+#FIXEDLENGTH(24,0)
+#JMP($183A4)
+What kind of person does [WORD2] like?<END>
+
+//してると キモチよく なっちゃうコト って なぁに？
+#FIXEDLENGTH(48,0)
+#JMP($183F7)
+What feels good when you do it?<END>
+
+//キモチよくなるコトって なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($18442)
+What makes you feel good?<END>
+
+//[WORD5]されたら キモチよく なってしまう
+#FIXEDLENGTH(37,0)
+#JMP($18527)
+It feels good to be [WORD5]ed<END>
+
+//[WORD5]すると すごく キモチよくなれる
+#FIXEDLENGTH(35,0)
+#JMP($185ED)
+It feels great when I [WORD5]<END>
+
+//最近 流行ってるモノって なぁに？
+#FIXEDLENGTH(32,0)
+#JMP($18630)
+What's trendy lately?<END>
+
+//今の世の中って…[LR]何に ムカつく？
+#FIXEDLENGTH(32,0)
+#JMP($18790)
+These days…[LR]what makes you angry?<END>
+
+//今までで [WORD3]が 感動したモノって なぁに？
+#FIXEDLENGTH(42,0)
+#JMP($1891D)
+What has moved [WORD3] the most so far?<END>
+
+//[WORD2]で 感動して 泣いちゃった？
+#FIXEDLENGTH(31,0)
+#JMP($189AB)
+Did [WORD2] move you to tears?<END>
+
+//[WORD2]で感動して 大泣きした
+#FIXEDLENGTH(26,0)
+#JMP($18A5B)
+[WORD2] moved me to tears<END>
+
+//[WORD2]で感動した
+#FIXEDLENGTH(15,0)
+#JMP($18AE5)
+I was moved by [WORD2]<END>
+
+//行きたい地名を おしえて〜
+#FIXEDLENGTH(25,0)
+#JMP($18B44)
+Tell me a place you want to go～<END>
+
+//海外旅行に 行くとしたら…[LR]どこの国が おすすめ？
+#FIXEDLENGTH(47,0)
+#JMP($18C69)
+Which country abroad do you recommend?<END>
+
+//海外旅行に 行くなら どこの国？
+#FIXEDLENGTH(30,0)
+#JMP($18CB3)
+Which country for a trip abroad?<END>
+
+//[WORD2]の [WORD4]って [WORD3] 大きいんだって〜
+#FIXEDLENGTH(40,0)
+#JMP($18D3A)
+[WORD2]'s [WORD4] is [WORD3] big, I hear～<END>
+
+//[WORD4]が？
+#FIXEDLENGTH(9,0)
+#JMP($18D64)
+[WORD4]?<END>
+
+//おでかけする時に 持ち歩いてるモノって なんかある？
+#FIXEDLENGTH(50,0)
+#JMP($18E40)
+Is there anything you carry when you go out?<END>
+
+//[WORD4]に 盗られたり しないように 気をつけて[NYA]〜
+#FIXEDLENGTH(47,0)
+#JMP($18F34)
+Watch out so [WORD4] doesn't steal it, [NYA]～<END>
+
+//[WORD4]が 好きな テレビ番組って なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($18FE7)
+What TV show does [WORD4] like?<END>
+
+//好きなテレビ番組って なぁに？
+#FIXEDLENGTH(29,0)
+#JMP($19028)
+What's your favorite TV show?<END>
+
+//いつ やってるの？
+#FIXEDLENGTH(17,0)
+#JMP($1907E)
+When is it on?<END>
+
+//毎週 [VAR3]曜日の番組「[VAR2]」がお気に入りで よく見てる
+#FIXEDLENGTH(50,0)
+#JMP($191F3)
+I love the show "[VAR2]" on [VAR3] and watch it a lot<END>
+
+//読んでおいた方が イイ本って どんな本か[NYA]？
+#FIXEDLENGTH(43,0)
+#JMP($19262)
+What kind of book should I read, [NYA]?<END>
+
+//「[VAR2]」は人として 読んでおかないと ダメだと思う
+#FIXEDLENGTH(47,0)
+#JMP($1939C)
+"[VAR2]" is a must-read for a person, I think<END>
+
+//どんな 映画が おすすめ？
+#FIXEDLENGTH(24,0)
+#JMP($1940E)
+What movie do you recommend?<END>
+
+//どこの チケット売り場にも 書いてないよね…
+#FIXEDLENGTH(42,0)
+#JMP($194E8)
+It isn't written at any ticket booth, huh…<END>
+
+//テレビに よく出てる 有名人って だぁれ？
+#FIXEDLENGTH(39,0)
+#JMP($195AD)
+Which celebrity is often on TV?<END>
+
+//テレビに よく出てる 有名人って だぁれ？
+#FIXEDLENGTH(39,0)
+#JMP($195EF)
+Which celebrity is often on TV?<END>
+
+//テレビで [WORD3]してる人？
+#FIXEDLENGTH(24,0)
+#JMP($1969B)
+Someone who [WORD3] on TV?<END>
+
+//[WORD3]の 好きな 有名人…[LR]おしえて〜？
+#FIXEDLENGTH(36,0)
+#JMP($1978B)
+[WORD3]'s favorite celebrity…[LR]tell me～?<END>
+
+//[WORD3]の 好きな 有名人 おしえて？
+#FIXEDLENGTH(32,0)
+#JMP($197D2)
+Tell me [WORD3]'s favorite celebrity?<END>
+
+//お部屋に かざりたい[NYA]！
+#FIXEDLENGTH(24,0)
+#JMP($19876)
+I want to decorate my room with it, [NYA]!<END>
+
+//ツライけど…[LR]やらなきゃ ならないコト って、ある？
+#FIXEDLENGTH(49,0)
+#JMP($198AC)
+Tough, but is there something you must do?<END>
+
+//[WORD2] やらなかったせいで…[LR]怒られたコトって ある？
+#FIXEDLENGTH(50,0)
+#JMP($19986)
+Have you been scolded for not [WORD2]?<END>
+
+//[WORD2]をサボって 怒られた
+#FIXEDLENGTH(24,0)
+#JMP($199EA)
+I skipped [WORD2] and got scolded<END>
+
+//有名な会社って どこか[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($19AA2)
+Which companies are famous, [NYA]?<END>
+
+//有名な会社って どこか[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($19AD7)
+Which companies are famous, [NYA]?<END>
+
+//[WORD3]を 作ってる会社？
+#FIXEDLENGTH(22,0)
+#JMP($19B78)
+A company that makes [WORD3]?<END>
+
+//[WORD2]製の [WORD3]って…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($19C13)
+A [WORD3] made by [WORD2]…[LR]<END>
+
+//何をすれば イイのか[NYA]？
+#FIXEDLENGTH(24,0)
+#JMP($19C83)
+What should I do, [NYA]?<END>
+
+//オトナに なるためには 何をすれば イイのか[NYA]？
+#FIXEDLENGTH(46,0)
+#JMP($19CB6)
+What should I do to become an adult, [NYA]?<END>
+
+//[WORD3]が オトナっぽく なりそう[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($19D97)
+[WORD3] might make me look grown-up, [NYA]…<END>
+
+//どこに いるの？
+#FIXEDLENGTH(15,0)
+#JMP($19EDB)
+Where are they?<END>
+
+//[VAR1]の [WORD3]は 過ごしやすくて ステキな所だと思う
+#FIXEDLENGTH(47,0)
+#JMP($19FC7)
+[WORD3] in [VAR1] seems like a nice, comfortable place<END>
+
+//してほしいコトって なぁに？
+#FIXEDLENGTH(27,0)
+#JMP($1A0B7)
+What do you want them to do?<END>
+
+//[WORD5]の お友達
+#FIXEDLENGTH(14,0)
+#JMP($1A150)
+[WORD5]'s friend<END>
+
+//もし 疲れてる [WORD3]が いっぱい いたら〜
+#FIXEDLENGTH(39,0)
+#JMP($1A188)
+If there are lots of tired [WORD3]～<END>
+
+//[WORD3]が？
+#FIXEDLENGTH(9,0)
+#JMP($1A1B1)
+[WORD3]?<END>
+
+//[WORD2] してあげたい[NYA]！
+#FIXEDLENGTH(23,0)
+#JMP($1A1DA)
+I want to [WORD2] for them, [NYA]!<END>
+
+//そんな するコトって なんかある？
+#FIXEDLENGTH(32,0)
+#JMP($1A329)
+Is there anything you do like that?<END>
+
+//[WORD2]って 体に悪いコト？
+#FIXEDLENGTH(24,0)
+#JMP($1A3BA)
+Is [WORD2] bad for your body?<END>
+
+//[WORD2]を ガマンする方法 おしえてあげる[NYA]！
+#FIXEDLENGTH(42,0)
+#JMP($1A4E5)
+I'll teach you how to hold back [WORD2], [NYA]!<END>
+
+//どんなのか[NYA]？
+#FIXEDLENGTH(15,0)
+#JMP($1A672)
+What are they like, [NYA]?<END>
+
+//色っぽい お仕事って なぁに？
+#FIXEDLENGTH(28,0)
+#JMP($1A694)
+What's a sexy job?<END>
+
+//[WORD2]のマネ？
+#FIXEDLENGTH(13,0)
+#JMP($1A71E)
+Imitating [WORD2]?<END>
+
+//[WORD3]の知ってる [VAR0]の人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($1A7CE)
+Tell me a [VAR0] person [WORD3] knows～<END>
+
+//行くと ドキドキ しちゃう場所って どんな場所？
+#FIXEDLENGTH(45,0)
+#JMP($1A82B)
+What kind of place makes your heart race?<END>
+
+//ドキドキ しちゃう場所って どこ？
+#FIXEDLENGTH(32,0)
+#JMP($1A873)
+Where makes your heart race?<END>
+
+//それを 恋と かんちがい しちゃうんだって〜
+#FIXEDLENGTH(41,0)
+#JMP($1A8D0)
+They say people mistake that for love～<END>
+
+//どんな お洋服 着たら イイか[NYA]？
+#FIXEDLENGTH(32,0)
+#JMP($1A9CE)
+What clothes should I wear, [NYA]?<END>
+
+//どんな [WORD2]が イイか[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($1AAB2)
+What kind of [WORD2] is good, [NYA]?<END>
+
+//人間に なったら 今より [WORD3]とか 大きくなるし[NYA]…[LR]
+#FIXEDLENGTH(51,0)
+#JMP($1AB26)
+If I become human, my [WORD3] will get bigger, [NYA]…[LR]<END>
+
+//あ、でも…[LR]すぐに [WORD3] 大きくなるから 平気か[NYA]…[LR]
+#FIXEDLENGTH(51,0)
+#JMP($1ABB6)
+Oh, but…[LR]my [WORD3] will grow soon, so it's fine, [NYA]…[LR]<END>
+
+//どんな服を着たらイイか[NYA]？
+#FIXEDLENGTH(27,0)
+#JMP($1ADEB)
+What should I wear, [NYA]?<END>
+
+//どんな イベントか[NYA]？
+#FIXEDLENGTH(22,0)
+#JMP($1AF72)
+What kind of event, [NYA]?<END>
+
+//人が いっぱい 集まるような イベントって どんな イベント？
+#FIXEDLENGTH(57,0)
+#JMP($1AFA3)
+What kind of event draws a lot of people?<END>
+
+//住んでみたい 地名を おしえて〜？
+#FIXEDLENGTH(32,0)
+#JMP($1B115)
+Tell me a place you'd like to live～?<END>
+
+//セクシーな お洋服って どんな服か[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($1B25E)
+What are sexy clothes like, [NYA]?<END>
+
+//セクシーな お洋服って どんな服？
+#FIXEDLENGTH(32,0)
+#JMP($1B29E)
+What are sexy clothes like?<END>
+
+//[WORD3]の知ってる [VAR0]の人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($1B382)
+Tell me a [VAR0] person [WORD3] knows～<END>
+
+//体のどこを チェックすれば イイか[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($1B3FC)
+What part of the body should I check, [NYA]?<END>
+
+//[VAR0]の人の体は どこを チェックすれば イイ？
+#FIXEDLENGTH(42,0)
+#JMP($1B434)
+What should I check on a [VAR0] person's body?<END>
+
+//[VAR0]の人を見る時は まず最初に [WORD6]をチェックする
+#FIXEDLENGTH(48,0)
+#JMP($1B473)
+When I see a [VAR0] person, I check [WORD6] first<END>
+
+//キライな 食べモノとか 飲みモノって なぁに？
+#FIXEDLENGTH(43,0)
+#JMP($1B56D)
+What foods or drinks do you hate?<END>
+
+//キライな 食べモノって なぁに？
+#FIXEDLENGTH(30,0)
+#JMP($1B5B6)
+What foods do you hate?<END>
+
+//リッパな 人間に なれないんだって…
+#FIXEDLENGTH(34,0)
+#JMP($1B692)
+They say I can't become a fine human…<END>
+
+//[WORD3]が 好きなのは どんな人？
+#FIXEDLENGTH(29,0)
+#JMP($1B781)
+What kind of person does [WORD3] like?<END>
+
+//世の中のために がんばってる人で…[LR][WORD3]が 好きな人 おしえて？
+#FIXEDLENGTH(61,0)
+#JMP($1B7C1)
+Someone working hard for the world…[LR]tell me who [WORD3] likes?<END>
+
+//[WORD3]が キライな 悪い人って どんな人のコト？
+#FIXEDLENGTH(44,0)
+#JMP($1B8FC)
+What kind of bad person does [WORD3] hate?<END>
+
+//[WORD3]が キライな 悪い人って どんな人のコト？
+#FIXEDLENGTH(44,0)
+#JMP($1B94B)
+What kind of bad person does [WORD3] hate?<END>
+
+//町で 会ったら [WORD5]に かみついて やりたいね！
+#FIXEDLENGTH(45,0)
+#JMP($1BA1C)
+If we meet [WORD5] in town, let's bite them!<END>
+
+//何を食べたり 飲んだりすれば イイのか[NYA]？
+#FIXEDLENGTH(41,0)
+#JMP($1BB2A)
+What should I eat or drink, [NYA]?<END>
+
+//カゼひいた時のゴハンって 何がイイの？
+#FIXEDLENGTH(37,0)
+#JMP($1BB6E)
+What's good to eat when I have a cold?<END>
+
+//ラブラブな 「こんにちは」の あいさつって どんなの？
+#FIXEDLENGTH(51,0)
+#JMP($1BC74)
+What's a lovey-dovey "hello" like?<END>
+
+//ラブラブな 「さようなら」の あいさつって どんなの？
+#FIXEDLENGTH(51,0)
+#JMP($1BE14)
+What's a lovey-dovey "goodbye" like?<END>
+
+//「[VAR2]」って ささやくんだ[NYA]…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($1BEDD)
+You whisper "[VAR2]", [NYA]…[LR]<END>
+
+//飲みモノでも イイよ？
+#FIXEDLENGTH(21,0)
+#JMP($1BFB9)
+A drink is fine too?<END>
+
+//昨日は 何を 食べたの[NYA]？
+#FIXEDLENGTH(25,0)
+#JMP($1C108)
+What did you eat yesterday, [NYA]?<END>
+
+//この前、晩メシに [WORD2]を食べた
+#FIXEDLENGTH(30,0)
+#JMP($1C20D)
+I ate [WORD2] for dinner the other day<END>
+
+//[WORD3]が 大切に 使ってる 愛用品って なんかある？
+#FIXEDLENGTH(47,0)
+#JMP($1C253)
+What treasured item does [WORD3] use with care?<END>
+
+//[WORD3]の 愛用品って なぁに？
+#FIXEDLENGTH(27,0)
+#JMP($1C2A5)
+What's [WORD3]'s favorite item?<END>
+
+//[WORD2]って お値段 高い？
+#FIXEDLENGTH(23,0)
+#JMP($1C2E4)
+Is [WORD2] expensive?<END>
+
+//[WORD2]は 大切に している
+#FIXEDLENGTH(23,0)
+#JMP($1C3DD)
+I take good care of [WORD2]<END>
+
+//買って 失敗した〜！[LR]ってモノ なんかある？
+#FIXEDLENGTH(41,0)
+#JMP($1C44B)
+Anything you bought and regretted?<END>
+
+//お買い物 むずかしいよね〜
+#FIXEDLENGTH(25,0)
+#JMP($1C4EC)
+Shopping is hard～<END>
+
+//[WORD2]を 買ってしまって 後悔している
+#FIXEDLENGTH(35,0)
+#JMP($1C638)
+I bought [WORD2] and regret it<END>
+
+//[WORD3]が よく 読む雑誌って どんな雑誌？
+#FIXEDLENGTH(38,0)
+#JMP($1C683)
+What magazines does [WORD3] often read?<END>
+
+//[WORD3]が よく 読む雑誌 おしえて？
+#FIXEDLENGTH(32,0)
+#JMP($1C6CC)
+Tell me a magazine [WORD3] often reads?<END>
+
+//[WORD5]っぽいね
+#FIXEDLENGTH(13,0)
+#JMP($1C7A9)
+Sounds like [WORD5]<END>
+
+//[WORD5]が よく 買い物する お店って 何て お店？
+#FIXEDLENGTH(44,0)
+#JMP($1C922)
+What's the shop [WORD5] often shops at called?<END>
+
+//[WORD5]が よく 買い物する お店って 何て お店？
+#FIXEDLENGTH(44,0)
+#JMP($1C971)
+What's the shop [WORD5] often shops at called?<END>
+
+//[WORD2]で 最近 買ったモノって なぁに？
+#FIXEDLENGTH(36,0)
+#JMP($1C9B8)
+What did you buy lately at [WORD2]?<END>
+
+//[WORD2]で 最近 買ったモノって なぁに？
+#FIXEDLENGTH(36,0)
+#JMP($1CA02)
+What did you buy lately at [WORD2]?<END>
+
+//[WORD4]は 半額に なったり するの？
+#FIXEDLENGTH(32,0)
+#JMP($1CA83)
+Does [WORD4] go half price?<END>
+
+//[WORD2]に 閉店ぎりぎりに 行って [WORD4]を 買ってる
+#FIXEDLENGTH(46,0)
+#JMP($1CB52)
+I go to [WORD2] near closing to buy [WORD4]<END>
+
+//[WORD2]で よく [WORD4]を 買ってる
+#FIXEDLENGTH(29,0)
+#JMP($1CC0E)
+I often buy [WORD4] at [WORD2]<END>
+
+//[WORD3]が愛してる [VAR0]の人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($1CC55)
+Tell me a [VAR0] person [WORD3] loves～<END>
+
+//[VAR0]の人は どんな服 着てる人が イイと思う？
+#FIXEDLENGTH(42,0)
+#JMP($1CCB2)
+What clothes should a [VAR0] person wear?<END>
+
+//[VAR0]の人は どんな服 着てる人が イイと思う？
+#FIXEDLENGTH(42,0)
+#JMP($1CCF7)
+What clothes should a [VAR0] person wear?<END>
+
+//[WORD2]のコト 好きなの？
+#FIXEDLENGTH(22,0)
+#JMP($1CD63)
+Do you like [WORD2]?<END>
+
+//[WORD6]は [WORD2]が 似合うから 好きに なった
+#FIXEDLENGTH(40,0)
+#JMP($1CDEB)
+I liked [WORD6] because [WORD2] suits them<END>
+
+//[WORD6]には [WORD2]が 似合うと 思うから 着て欲しい
+#FIXEDLENGTH(46,0)
+#JMP($1CE87)
+[WORD2] suits [WORD6], so I want them to wear it<END>
+
+//使いやすくって 便利なモノって なんか ある？
+#FIXEDLENGTH(43,0)
+#JMP($1CEFE)
+Is there something easy to use and handy?<END>
+
+//使いやすくって 便利なモノって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($1CF44)
+What's easy to use and handy?<END>
+
+//ネコでも [WORD4]でも 簡単に 使えると いい[NYA]〜
+#FIXEDLENGTH(44,0)
+#JMP($1CF9C)
+I hope cats and [WORD4] can use it easily, [NYA]～<END>
+
+//[WORD4]でも？
+#FIXEDLENGTH(11,0)
+#JMP($1CFCE)
+Even [WORD4]?<END>
+
+//[WORD2]は 使いやすくて とても 便利なので 皆に おすすめしたい
+#FIXEDLENGTH(58,0)
+#JMP($1D087)
+[WORD2] is easy to use and very handy, so I recommend it<END>
+
+//人が乗る 乗りモノとか ロボットって どんなのが 好き？
+#FIXEDLENGTH(52,0)
+#JMP($1D0E1)
+What vehicles or robots do you like to ride?<END>
+
+//好きな 乗りモノ おしえて？
+#FIXEDLENGTH(26,0)
+#JMP($1D130)
+Tell me a vehicle you like?<END>
+
+//[WORD2]って 世の中のために なってる？
+#FIXEDLENGTH(35,0)
+#JMP($1D17C)
+Is [WORD2] good for the world?<END>
+
+//おいしく 感じるモノって 何の味か[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($1D313)
+What flavor tastes good, [NYA]?<END>
+
+//オトナの味って なぁに？
+#FIXEDLENGTH(23,0)
+#JMP($1D353)
+What's a grown-up flavor?<END>

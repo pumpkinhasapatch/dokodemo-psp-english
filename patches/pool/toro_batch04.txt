@@ -1,0 +1,752 @@
+// Batch 4 of lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//そしたら [WORD3]が 大安売り してたの！
+#FIXEDLENGTH(36,0)
+#JMP($2588B)
+And then [WORD3] was on a big sale!<END>
+
+//なんと！[LR][VAR6]千円！
+#FIXEDLENGTH(18,0)
+#JMP($25905)
+Wow![LR][VAR6] thousand yen!<END>
+
+//[WORD1]を テレビ ショッピングで たのんじゃった〜
+#FIXEDLENGTH(46,0)
+#JMP($25AC3)
+I ordered [WORD1] from TV shopping～<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($25AF3)
+[WORD1]?<END>
+
+//[WORD1]を 通販で たのんじゃった〜
+#FIXEDLENGTH(31,0)
+#JMP($25C1E)
+I ordered [WORD1] online～<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($25C3F)
+[WORD1]?<END>
+
+//手作り [WORD1]なの[NYA]！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($25C79)
+Handmade [WORD1], [NYA]![LR]<END>
+
+//世界で ひとつしか ないんだって〜
+#FIXEDLENGTH(32,0)
+#JMP($25C9A)
+There's only one in the world, they say～<END>
+
+//毎週じゃ おこづかい 足りなく なっちゃうか[NYA]…
+#FIXEDLENGTH(46,0)
+#JMP($25DDB)
+Will my allowance run short if it's every week, [NYA]…<END>
+
+//これから 毎週 [VAR0]よう日が 楽しみに なる[NYA]〜[LR]
+#FIXEDLENGTH(45,0)
+#JMP($25E38)
+I'll look forward to [VAR0]day every week, [NYA]～[LR]<END>
+
+//さっき 道で [WORD1] ひろっちゃった！
+#FIXEDLENGTH(34,0)
+#JMP($25F10)
+I picked up [WORD1] on the road just now!<END>
+
+//[WORD3] 食べるのがね〜
+#FIXEDLENGTH(20,0)
+#JMP($260C0)
+It's about eating [WORD3]～<END>
+
+//急に [WORD0] したくなっちゃって〜
+#FIXEDLENGTH(31,0)
+#JMP($26199)
+I suddenly wanted to [WORD0]～<END>
+
+//[WORD2]、はやおきして [WORD1] しちゃった！
+#FIXEDLENGTH(38,0)
+#JMP($262D9)
+[WORD2], I got up early and [WORD1]ed!<END>
+
+//朝 はやく [WORD1]するって キモチいいの[NYA]〜[LR]
+#FIXEDLENGTH(42,0)
+#JMP($26317)
+[WORD1]ing early in the morning feels good, [NYA]～[LR]<END>
+
+//[WORD3]も やってみて[NYA]？
+#FIXEDLENGTH(23,0)
+#JMP($26354)
+Try it too, [WORD3], [NYA]?<END>
+
+//[WORD4]、[WORD3] しちゃった〜
+#FIXEDLENGTH(25,0)
+#JMP($265B2)
+[WORD4], I [WORD3]ed～<END>
+
+//もしかして、[WORD1]よりも [WORD3]が 上手に なったかも！
+#FIXEDLENGTH(51,0)
+#JMP($26613)
+Maybe I'm better at [WORD3] than [WORD1] now!<END>
+
+//[WORD1]の [WORD3]って そんなに スゴイの〜？[LR]
+#FIXEDLENGTH(40,0)
+#JMP($266B3)
+Is [WORD1]'s [WORD3] really that amazing～?[LR]<END>
+
+//おフロあがりに [WORD1]を
+#FIXEDLENGTH(22,0)
+#JMP($26740)
+[WORD1] after a bath<END>
+
+//１日の 疲れが ふっとんじゃうって ホントか[NYA]？
+#FIXEDLENGTH(46,0)
+#JMP($2677C)
+Is it true it blows away a whole day's tiredness, [NYA]?<END>
+
+//[WORD0]に ニキビが できちゃった…
+#FIXEDLENGTH(31,0)
+#JMP($2694E)
+I got a pimple on my [WORD0]…<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($2696F)
+On your [WORD0]?<END>
+
+//[WORD1]とか 食べたくなるよね〜？
+#FIXEDLENGTH(30,0)
+#JMP($269D8)
+You want to eat things like [WORD1], right～?<END>
+
+//[WORD1]を するには [WORD3]が 重要だと 思ってる
+#FIXEDLENGTH(42,0)
+#JMP($26BC7)
+I think [WORD3] is important for [WORD1]<END>
+
+//ポストの 電話番号だと 思ってた〜
+#FIXEDLENGTH(32,0)
+#JMP($26CDB)
+I thought it was a phone number on a mailbox～<END>
+
+//[WORD3]本人かと 思っちゃった〜
+#FIXEDLENGTH(28,0)
+#JMP($26F11)
+I thought it was [WORD3] themself～<END>
+
+//みんな 見にきてたの[NYA]！
+#FIXEDLENGTH(24,0)
+#JMP($2733C)
+Everyone came to watch, [NYA]!<END>
+
+//[WORD2]が よく行く お店って、どこ？
+#FIXEDLENGTH(33,0)
+#JMP($2742F)
+Where's the shop [WORD2] often goes to?<END>
+
+//[WORD4]、[WORD1]へ お買い物に 行ったの！
+#FIXEDLENGTH(36,0)
+#JMP($2749F)
+[WORD4], I went shopping at [WORD1]!<END>
+
+//[WORD1]へ？
+#FIXEDLENGTH(9,0)
+#JMP($274C5)
+To [WORD1]?<END>
+
+//[WORD4]も [WORD1]で おシャレ しようと 思ったんだけど…
+#FIXEDLENGTH(50,0)
+#JMP($27608)
+I thought [WORD4] would dress up at [WORD1] too, but…<END>
+
+//[WORD1]で？
+#FIXEDLENGTH(9,0)
+#JMP($2763C)
+At [WORD1]?<END>
+
+//[WORD3]が [WORD1]してあげる[NYA]！
+#FIXEDLENGTH(28,0)
+#JMP($2782F)
+[WORD3] will [WORD1] for you, [NYA]!<END>
+
+//なんだか [WORD0]が 痛いの[NYA]…
+#FIXEDLENGTH(28,0)
+#JMP($27970)
+Somehow my [WORD0] hurts, [NYA]…<END>
+
+//さっき…[LR][WORD0]が [WORD1]って 痛かったの[NYA]…
+#FIXEDLENGTH(42,0)
+#JMP($27AEF)
+Earlier…[LR]my [WORD0] was [WORD1] and it hurt, [NYA]…<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($27B1B)
+Your [WORD0]?<END>
+
+//お外で [WORD1]しようか[NYA]〜
+#FIXEDLENGTH(25,0)
+#JMP($27C02)
+Shall we [WORD1] outside, [NYA]～?<END>
+
+//明日が 天気か どうか わかるんだって〜
+#FIXEDLENGTH(37,0)
+#JMP($27D63)
+They say you can tell if tomorrow will be nice～<END>
+
+//裏だったら 雨だ[NYA]！
+#FIXEDLENGTH(20,0)
+#JMP($27DD3)
+If it's tails, it'll rain, [NYA]!<END>
+
+//[WORD0]、投げちゃダメです！
+#FIXEDLENGTH(25,0)
+#JMP($27DF6)
+Don't throw [WORD0]!<END>
+
+//[WORD2]が 毎日してるコトって どんなコト？
+#FIXEDLENGTH(39,0)
+#JMP($27EFA)
+What does [WORD2] do every day?<END>
+
+//それとも 夜の [WORD1]の方が イイのか[NYA]？
+#FIXEDLENGTH(39,0)
+#JMP($27FC5)
+Or is [WORD1] at night better, [NYA]?<END>
+
+//[WORD1]を した日って 体は 疲れてても なんか キモチいいよね〜
+#FIXEDLENGTH(58,0)
+#JMP($28127)
+On days I [WORD1], my body's tired but it feels good～<END>
+
+//[WORD2]が 好きな 芸能人って だぁれ？
+#FIXEDLENGTH(34,0)
+#JMP($283CA)
+Which celebrity does [WORD2] like?<END>
+
+//ゴロゴロ するのって キモチいいよね〜
+#FIXEDLENGTH(36,0)
+#JMP($2843B)
+Lounging around feels good, right～<END>
+
+//[WORD1]と いっしょに ゴロゴロ しても キモチよくない？
+#FIXEDLENGTH(51,0)
+#JMP($28539)
+Doesn't lounging with [WORD1] feel good?<END>
+
+//最近、[WORD0]の 辺りが ちょっと 太っちゃった[NYA]…
+#FIXEDLENGTH(47,0)
+#JMP($287C5)
+Lately my [WORD0] area got a bit chubby, [NYA]…<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($287F6)
+Your [WORD0]?<END>
+
+//でも ダイエット方法を 覚えたの[NYA]！
+#FIXEDLENGTH(35,0)
+#JMP($2880E)
+But I learned a diet method, [NYA]!<END>
+
+//[WORD0]の 体操や [WORD1]の ストレッチを しないと ダメなの[NYA]！
+#FIXEDLENGTH(58,0)
+#JMP($28987)
+I have to do [WORD0] exercises and [WORD1] stretches, [NYA]!<END>
+
+//[WORD0]の体操？
+#FIXEDLENGTH(13,0)
+#JMP($289C3)
+[WORD0] exercises?<END>
+
+//[WORD1]のストレッチ？
+#FIXEDLENGTH(19,0)
+#JMP($289D2)
+[WORD1] stretches?<END>
+
+//[WORD2]が 好きな 音楽って なぁに？
+#FIXEDLENGTH(32,0)
+#JMP($28A6C)
+What music does [WORD2] like?<END>
+
+//[WORD2]、リズム感 ある？
+#FIXEDLENGTH(22,0)
+#JMP($28B15)
+Do you have rhythm, [WORD2]?<END>
+
+//[WORD2]が 大好きな するコトって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($28C67)
+What does [WORD2] love to do?<END>
+
+//[WORD2]の 好きな [WORD1]が 出来なく なっちゃうもん[NYA]！
+#FIXEDLENGTH(51,0)
+#JMP($28D1E)
+[WORD2] won't be able to do their favorite [WORD1], [NYA]!<END>
+
+//[WORD3]っぽい 飲み方なの[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($28E9C)
+It's a [WORD3]-style way of drinking, [NYA]～<END>
+
+//[WORD3]っぽい
+#FIXEDLENGTH(11,0)
+#JMP($28EBC)
+[WORD3]-style<END>
+
+//[WORD2]は どんな曲が 好き？
+#FIXEDLENGTH(25,0)
+#JMP($28F5E)
+What songs does [WORD2] like?<END>
+
+//「[VAR1]」を 歌っちゃう[NYA]〜
+#FIXEDLENGTH(25,0)
+#JMP($2900A)
+I'm going to sing "[VAR1]", [NYA]～<END>
+
+//♪お湯の中で [WORD4]〜
+#FIXEDLENGTH(20,0)
+#JMP($2907E)
+♪In the hot water, [WORD4]～<END>
+
+//[WORD2]は どんな 乗りモノが 好き？
+#FIXEDLENGTH(32,0)
+#JMP($29125)
+What vehicles does [WORD2] like?<END>
+
+//[WORD4]行きの [WORD1]で 旅行するの[NYA]〜
+#FIXEDLENGTH(35,0)
+#JMP($29203)
+I'm traveling on a [WORD1] bound for [WORD4], [NYA]～<END>
+
+//[WORD4]へ？
+#FIXEDLENGTH(9,0)
+#JMP($29228)
+To [WORD4]?<END>
+
+//[WORD2]は 電車に乗って どんなトコに 行ったコトがある？
+#FIXEDLENGTH(52,0)
+#JMP($29297)
+Where have you been by train, [WORD2]?<END>
+
+//[WORD1]に 行くために…
+#FIXEDLENGTH(20,0)
+#JMP($29338)
+To go to [WORD1]…<END>
+
+//[WORD1]へ？
+#FIXEDLENGTH(9,0)
+#JMP($29352)
+To [WORD1]?<END>
+
+//どの切符 買えば イイか わかんにゃかったよ？
+#FIXEDLENGTH(43,0)
+#JMP($293C5)
+I couldn't tell which ticket to buy?<END>
+
+//お店の [WORD0]とかの ニオイよりも いいニオイが するの[NYA]！
+#FIXEDLENGTH(56,0)
+#JMP($2950C)
+It smells better than the [WORD0] at the shop, [NYA]!<END>
+
+//どんな お店の [WORD0]よりも おいしんだ[NYA]！[LR]
+#FIXEDLENGTH(42,0)
+#JMP($2958D)
+It's tastier than the [WORD0] from any shop, [NYA]![LR]<END>
+
+//[WORD2]が 得意なコトって なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($295D6)
+What is [WORD2] good at?<END>
+
+//すべって [WORD3]を ぶつけちゃった〜
+#FIXEDLENGTH(33,0)
+#JMP($2968C)
+I slipped and bumped my [WORD3]～<END>
+
+//[WORD2]が 得意なコトって なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($29747)
+What is [WORD2] good at?<END>
+
+//[WORD2]も 気をつけてね〜
+#FIXEDLENGTH(22,0)
+#JMP($297EF)
+You be careful too, [WORD2]～<END>
+
+//ピンチ[NYA]〜
+#FIXEDLENGTH(11,0)
+#JMP($29ABD)
+I'm in trouble, [NYA]～<END>
+
+//[VAR1]00円 しかないの[NYA]…
+#FIXEDLENGTH(23,0)
+#JMP($29B3C)
+I only have [VAR1]00 yen, [NYA]…<END>
+
+//[WORD2]が よく行く所って どこ？
+#FIXEDLENGTH(29,0)
+#JMP($29C8C)
+Where does [WORD2] often go?<END>
+
+//ピンチ[NYA]〜
+#FIXEDLENGTH(11,0)
+#JMP($29CEF)
+I'm in trouble, [NYA]～<END>
+
+//どこかに [WORD3]を 落としちゃった…
+#FIXEDLENGTH(33,0)
+#JMP($29D58)
+I dropped [WORD3] somewhere…<END>
+
+//ピンチ[NYA]〜
+#FIXEDLENGTH(11,0)
+#JMP($29E3F)
+I'm in trouble, [NYA]～<END>
+
+//大事に しまっておいた [WORD0]に カビが生えた〜！
+#FIXEDLENGTH(46,0)
+#JMP($29E81)
+The [WORD0] I saved carefully got moldy～!<END>
+
+//ピンチだった[NYA]〜
+#FIXEDLENGTH(17,0)
+#JMP($29FAF)
+That was a close call, [NYA]～<END>
+
+//ドバー ドバーだよ〜!!
+#FIXEDLENGTH(21,0)
+#JMP($2A06B)
+Gush, gush～!!<END>
+
+//あ…[LR]あいたた[LR][WORD0]が ちょっと 痛い[NYA]…
+#FIXEDLENGTH(40,0)
+#JMP($2A188)
+Ah…[LR]Ow, ow[LR]my [WORD0] hurts a little, [NYA]…<END>
+
+//たぶん、[WORD0]の 筋肉痛だ[NYA]…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($2A1EF)
+Probably my [WORD0] muscles are sore, [NYA]…[LR]<END>
+
+//「幸せになれる [VAR1]」ってのが [WORD2]で 売ってた[NYA]〜
+#FIXEDLENGTH(50,0)
+#JMP($2A2FB)
+"Happiness-bringing [VAR1]" was on sale at [WORD2], [NYA]～<END>
+
+//[WORD2]が キライな人って どんな 感じの人たち？
+#FIXEDLENGTH(44,0)
+#JMP($2A426)
+What kind of people does [WORD2] dislike?<END>
+
+//[WORD2]が よく おでかけ する場所って、どこ？
+#FIXEDLENGTH(42,0)
+#JMP($2A48E)
+Where does [WORD2] often go out?<END>
+
+//[WORD2]も [WORD4]に 行く時は 気をつけてね〜
+#FIXEDLENGTH(39,0)
+#JMP($2A59A)
+You be careful when you go to [WORD4] too, [WORD2]～<END>
+
+//[WORD1]、知らない [WORD0]に 声かけられた[NYA]…
+#FIXEDLENGTH(41,0)
+#JMP($2A6E3)
+[WORD1], a stranger [WORD0] spoke to me, [NYA]…<END>
+
+//[WORD2]も [WORD1]で酔うの？
+#FIXEDLENGTH(23,0)
+#JMP($2A976)
+Does [WORD2] get sick from [WORD1] too?<END>
+
+//[WORD2]が 上手なコトって なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($2AAD2)
+What is [WORD2] good at?<END>
+
+//実は こっそりと [WORD1]の 特訓を してるの〜
+#FIXEDLENGTH(41,0)
+#JMP($2AB4C)
+Actually I'm secretly training for [WORD1]～<END>
+
+//[WORD1]の？
+#FIXEDLENGTH(9,0)
+#JMP($2AB77)
+For [WORD1]?<END>
+
+//[WORD2]が 上手なコトって なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($2ABFE)
+What is [WORD2] good at?<END>
+
+//最近、 [WORD1]の 特訓を してるの〜
+#FIXEDLENGTH(32,0)
+#JMP($2AC78)
+I've been training for [WORD1] lately～<END>
+
+//[WORD1]の？
+#FIXEDLENGTH(9,0)
+#JMP($2AC9A)
+For [WORD1]?<END>
+
+//[WORD2]は おやつに どんなのを 食べるの？
+#FIXEDLENGTH(38,0)
+#JMP($2B019)
+What does [WORD2] eat as a snack?<END>
+
+//簡単に出来る お料理を おぼえた[NYA]！
+#FIXEDLENGTH(35,0)
+#JMP($2B070)
+I learned an easy recipe, [NYA]!<END>
+
+//[WORD1]は 自分で お料理とか するの？
+#FIXEDLENGTH(34,0)
+#JMP($2B16D)
+Do you cook for yourself, [WORD1]?<END>
+
+//[WORD1] おいしくなる、秘伝中の 秘伝らしいの[NYA]…
+#FIXEDLENGTH(46,0)
+#JMP($2B3E6)
+It makes [WORD1] tasty, a top secret, I hear, [NYA]…<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($2B416)
+To [WORD0]?<END>
+
+//「[VAR1]」 見てみようか[NYA]〜
+#FIXEDLENGTH(25,0)
+#JMP($2B52D)
+Shall we look at "[VAR1]", [NYA]～?<END>
+
+//[WORD2]は、どんな 本を読んだコト あるの？
+#FIXEDLENGTH(39,0)
+#JMP($2B5F0)
+What books has [WORD2] read?<END>
+
+//[WORD2]は、どんな本が 好き？
+#FIXEDLENGTH(26,0)
+#JMP($2B724)
+What books does [WORD2] like?<END>
+
+//「[VAR1]」を 読んだりする？
+#FIXEDLENGTH(24,0)
+#JMP($2B79F)
+Do you read "[VAR1]" and such?<END>
+
+//トイレの中で 「[VAR1]」を 読んだりしてる
+#FIXEDLENGTH(37,0)
+#JMP($2B86F)
+I read "[VAR1]" in the bathroom<END>
+
+//いつも 読んでる途中で 眠っちゃうの[NYA]〜
+#FIXEDLENGTH(39,0)
+#JMP($2B9DD)
+I always fall asleep while reading, [NYA]～<END>
+
+//[WORD2]と 恋に落ちる所まで 読んだの[NYA]〜
+#FIXEDLENGTH(38,0)
+#JMP($2BA4B)
+I read up to where I fall in love with [WORD2], [NYA]～<END>
+
+//ぐでんぐでんに のぼせちゃった…
+#FIXEDLENGTH(31,0)
+#JMP($2BB88)
+I got totally overheated…<END>
+
+//[WORD1]で 遊ぼうと 思ったんだけど…
+#FIXEDLENGTH(33,0)
+#JMP($2BDEA)
+I wanted to play with [WORD1], but…<END>
+
+//シャンプーと リンスの ちがいが わかった[NYA]！
+#FIXEDLENGTH(44,0)
+#JMP($2BECA)
+I figured out shampoo versus conditioner, [NYA]!<END>
+
+//トリートメントは [WORD2]用なんだと 思うの[NYA]！
+#FIXEDLENGTH(44,0)
+#JMP($2BF5A)
+I think treatment is for [WORD2], [NYA]!<END>
+
+//もう [VAR1]日 たつよね〜
+#FIXEDLENGTH(21,0)
+#JMP($2C086)
+It's been [VAR1] days already～<END>
+
+//もう [VAR1]日かぁ
+#FIXEDLENGTH(14,0)
+#JMP($2C0A1)
+Already [VAR1] days, huh<END>
+
+//少しは 人間っぽく なってきたか[NYA]？
+#FIXEDLENGTH(35,0)
+#JMP($2C0D2)
+Am I starting to seem more human, [NYA]?<END>
+
+//もう [VAR2]日かぁ
+#FIXEDLENGTH(14,0)
+#JMP($2C2A4)
+Already [VAR2] days, huh<END>
+
+//そっか…
+#FIXEDLENGTH(8,0)
+#JMP($2C38A)
+I see…<END>
+
+//お気に入りの [WORD1]を なくしちゃった…
+#FIXEDLENGTH(37,0)
+#JMP($2C453)
+I lost my favorite [WORD1]…<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($2C47A)
+[WORD1]?<END>
+
+//うにゃ〜
+#FIXEDLENGTH(8,0)
+#JMP($2C4B7)
+Unyaa～<END>
+
+//さっき ハガキ出してきたの！
+#FIXEDLENGTH(27,0)
+#JMP($2C637)
+I just mailed a postcard!<END>
+
+//[WORD1]かぁ
+#FIXEDLENGTH(9,0)
+#JMP($2C657)
+[WORD1], huh<END>
+
+//[WORD0]を キュッと 引きしめたい[NYA]〜
+#FIXEDLENGTH(34,0)
+#JMP($2C6D3)
+I want to tighten up my [WORD0], [NYA]～<END>
+
+//[WORD0]を？
+#FIXEDLENGTH(9,0)
+#JMP($2C6F7)
+Your [WORD0]?<END>
+
+//あんまり 変わんにゃい…
+#FIXEDLENGTH(23,0)
+#JMP($2C761)
+It hardly changes…<END>
+
+//ウソだよね？[LR]ウソだよね？
+#FIXEDLENGTH(25,0)
+#JMP($2C838)
+That's a lie, right?[LR]That's a lie, right?<END>
+
+//[WORD0]を やりすぎると バカになるんだって〜？
+#FIXEDLENGTH(43,0)
+#JMP($2C9C7)
+They say too much [WORD0] makes you dumb～?<END>
+
+//トイレに [WORD0] 持って 入ったの[NYA]…
+#FIXEDLENGTH(35,0)
+#JMP($2CAFE)
+I took [WORD0] into the bathroom, [NYA]…<END>
+
+//トイレの中に [WORD0] 落っことしちゃった…
+#FIXEDLENGTH(39,0)
+#JMP($2CB4B)
+I dropped [WORD0] in the toilet…<END>
+
+//人間に なれた ネコが いたらしいの[NYA]！
+#FIXEDLENGTH(38,0)
+#JMP($2CCD8)
+I hear there was a cat who became human, [NYA]!<END>
+
+//ほしてる間に 無くなっちゃった〜
+#FIXEDLENGTH(31,0)
+#JMP($2CE00)
+It disappeared while I was drying it～<END>
+
+//[WORD0]が 汚れたの[NYA]〜
+#FIXEDLENGTH(21,0)
+#JMP($2CED0)
+My [WORD0] got dirty, [NYA]～<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($2CEE7)
+Your [WORD0]?<END>
+
+//せんたくきに 入れても 平気か[NYA]？
+#FIXEDLENGTH(33,0)
+#JMP($2CF2B)
+Is it okay to put it in the washing machine, [NYA]?<END>
+
+//[WORD1]を 見つけちゃった[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($2D0A5)
+I found [WORD1], [NYA]～<END>
+
+//[WORD3]の？
+#FIXEDLENGTH(9,0)
+#JMP($2D0CA)
+[WORD3]'s?<END>
+
+//ち、ちがう[NYA]〜！[LR]
+#FIXEDLENGTH(18,0)
+#JMP($2D0F6)
+N-no, [NYA]～![LR]<END>
+
+//ち、ちがう[NYA]！[LR]
+#FIXEDLENGTH(16,0)
+#JMP($2D132)
+N-no, [NYA]![LR]<END>
+
+//鼻血 出ちゃった〜
+#FIXEDLENGTH(17,0)
+#JMP($2D2A0)
+I got a nosebleed～<END>
+
+//エッチなコト 考えながら [WORD1]なんか してないよ！[LR]
+#FIXEDLENGTH(49,0)
+#JMP($2D354)
+I'm not [WORD1]ing while thinking naughty thoughts![LR]<END>
+
+//ハダカで [WORD2]したから カゼ引いたのか[NYA]〜
+#FIXEDLENGTH(42,0)
+#JMP($2D44E)
+Did I catch cold from [WORD2]ing naked, [NYA]～?<END>
+
+//[WORD2] すりむいて 血が出ちゃった…
+#FIXEDLENGTH(33,0)
+#JMP($2D592)
+I scraped my [WORD2] and it bled…<END>
+
+//[WORD2] 痛いのは 人間も 同じなんだよね？
+#FIXEDLENGTH(38,0)
+#JMP($2D672)
+It hurts humans in the [WORD2] too, right?<END>
+
+//[WORD0]の角なら 痛くないな…
+#FIXEDLENGTH(26,0)
+#JMP($2D69E)
+If it's the corner of [WORD0], it won't hurt…<END>
+
+//[WORD3] してもらっちゃった〜
+#FIXEDLENGTH(26,0)
+#JMP($2D821)
+I had someone [WORD3] for me～<END>
+
+//[WORD3]を ごちそうに なったの[NYA]！
+#FIXEDLENGTH(32,0)
+#JMP($2D9D1)
+I was treated to [WORD3], [NYA]!<END>
+
+//[WORD3]を プレゼント されちゃった[NYA]！
+#FIXEDLENGTH(36,0)
+#JMP($2DB3D)
+I was given [WORD3] as a present, [NYA]!<END>
+
+//あーあー、[LR]もったいない[NYA]！[LR]
+#FIXEDLENGTH(29,0)
+#JMP($2DBDE)
+Oh no,[LR]what a waste, [NYA]![LR]<END>

@@ -1419,7 +1419,7 @@ My dream is to become a human…[LR]<END>
 //おそわりたいの[NYA]…[LR]
 #JMP($C712)
 #FIXEDLENGTH(72,0)
-I want to learn various words from people so I can talk to humans, [NYA][LR]<END>
+I want to learn words from people to be human, [NYA][LR]<END>
 
 //[WORD0]、 何か おしえて～？[LR]
 #JMP($C765)
@@ -1857,7 +1857,7 @@ Ill do my best<END>
 //こんばんわ
 #FIXEDLENGTH(10,0)
 #JMP($9798D)
-Evening<END>
+Evening <END>
 
 //おはよう
 #FIXEDLENGTH(8,0)
@@ -1982,7 +1982,7 @@ Say again<END>
 #JMP($6CF9)
 [WORD0] huh,[LR]what's that?<END>
 
-#JMP($6E11)
+#JMP($6E10)
 [WORD0] eh…[LR]What's that?<END>
 
 #JMP($7069)

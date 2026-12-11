@@ -9,6 +9,18 @@ set "baseDir=%~dp0"
 :: Change to the directory where the batch file is stored
 cd /d "%baseDir%"
 
+:: Python 3 runs scripts\pool_build.py at the end of the build (long text, word limit, extra translations).
+:: Check for it now so the build does not fail at the very end.
+set "py="
+where python >nul 2>nul && set "py=python"
+if not defined py where py >nul 2>nul && set "py=py -3"
+if not defined py (
+    echo Python 3 was not found. It is needed for the last build step ^(scripts\pool_build.py^).
+    echo Install it from https://www.python.org/downloads and tick "Add python.exe to PATH", then run this script again.
+    pause
+    exit /b 1
+)
+
 :: Clear folder from previous builds
 if exist build rmdir /S /Q build
 mkdir build
@@ -212,6 +224,16 @@ cd ..
 :: Delete converted image files
 del /S /Q textures\*.GIM>nul 2>nul
 del /S /Q textures\*-fs8.png>nul 2>nul
+
+:: Long text pool, 16-character typed words and the extra Toro translations (Atlas cannot make lines longer)
+echo Applying long text and the typed-word limit...
+%py% scripts\pool_build.py
+if errorlevel 1 (
+    echo.
+    echo scripts\pool_build.py failed, see the message above. If PPSSPP is open, close it and run this script again.
+    pause
+    goto End
+)
 
 echo Patching finished. Have fun!
 :: If PPSSPP is installed in the default folder, try to start the game

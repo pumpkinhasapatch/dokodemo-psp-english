@@ -1,0 +1,352 @@
+// Prompts longer than the original (need the pool hook for command 0x8E, UNTESTED)
+// Toro's 'teach me a word' prompts and choices (script command 0x8E). Draft machine translation, unreviewed.
+
+//すごく好きな人
+#FIXEDLENGTH(14,0)
+#JMP($AE33)
+Someone I like a lot<END>
+
+//ちょっと好きな人
+#FIXEDLENGTH(16,0)
+#JMP($AE61)
+Someone I kinda like<END>
+
+//少しだけ好きな人
+#FIXEDLENGTH(16,0)
+#JMP($AE7C)
+Someone I like a bit<END>
+
+//愛してる人
+#FIXEDLENGTH(10,0)
+#JMP($AE97)
+Someone I love<END>
+
+//これで OK
+#FIXEDLENGTH(9,0)
+#JMP($D0A1)
+This is OK<END>
+
+//これで OK
+#FIXEDLENGTH(9,0)
+#JMP($D71A)
+This is OK<END>
+
+//恋人いますか？
+#FIXEDLENGTH(14,0)
+#JMP($F664)
+Got a sweetheart?<END>
+
+//今 なんか してもらいたいコト ある？
+#FIXEDLENGTH(35,0)
+#JMP($14A6B)
+Is there anything you want done now?<END>
+
+//体の一部 おしえて？
+#FIXEDLENGTH(19,0)
+#JMP($16AD5)
+Tell me a body part?<END>
+
+//体の中で 大事な部分って どこ？
+#FIXEDLENGTH(30,0)
+#JMP($16C08)
+What's the most important body part?<END>
+
+//今 何してるの？
+#FIXEDLENGTH(15,0)
+#JMP($17035)
+What are you doing now?<END>
+
+//次の お休みの日に するコト？
+#FIXEDLENGTH(28,0)
+#JMP($17428)
+What will you do on your next day off?<END>
+
+//着てみたい お洋服って なぁに？
+#FIXEDLENGTH(30,0)
+#JMP($17C4F)
+What clothes do you want to wear?<END>
+
+//世の中には どんな人たちが いるの？
+#FIXEDLENGTH(34,0)
+#JMP($17EBB)
+What kinds of people are out there?<END>
+
+//何に ムカつく？
+#FIXEDLENGTH(15,0)
+#JMP($187C3)
+What makes you mad?<END>
+
+//旅行に 行きたい 地名？
+#FIXEDLENGTH(22,0)
+#JMP($18B78)
+A place you'd like to travel?<END>
+
+//おすすめの本って なぁに？
+#FIXEDLENGTH(25,0)
+#JMP($192A8)
+What book do you recommend?<END>
+
+//どんな 映画が おすすめ？
+#FIXEDLENGTH(24,0)
+#JMP($19441)
+What movie do you recommend?<END>
+
+//今 食べたいモノ おしえて？
+#FIXEDLENGTH(26,0)
+#JMP($1BFE9)
+What do you want to eat now?<END>
+
+//昨日 食べたモノ おしえて？
+#FIXEDLENGTH(26,0)
+#JMP($1C134)
+What did you eat yesterday?<END>
+
+//されたくないコトって なぁに？
+#FIXEDLENGTH(29,0)
+#JMP($1DB6E)
+What don't you want done to you?<END>
+
+//昔、人に だまされて すごく苦労した
+#FIXEDLENGTH(34,0)
+#JMP($1E34F)
+Once tricked by someone, I suffered a lot<END>
+
+//愛する人に 裏切られたコトが ある
+#FIXEDLENGTH(32,0)
+#JMP($1F3F8)
+I was betrayed by someone I loved<END>
+
+//体のどこが 一番自信ある？
+#FIXEDLENGTH(25,0)
+#JMP($1FE41)
+Which body part are you proud of?<END>
+
+//今 何してるの？
+#FIXEDLENGTH(15,0)
+#JMP($24A7F)
+What are you doing now?<END>
+
+//今、何が食べたい？
+#FIXEDLENGTH(18,0)
+#JMP($25D4E)
+What do you want to eat now?<END>
+
+//昨日、何 食べた？
+#FIXEDLENGTH(17,0)
+#JMP($25ECE)
+What did you eat yesterday?<END>
+
+//今日は なんか 食べた？
+#FIXEDLENGTH(22,0)
+#JMP($28DA1)
+Did you eat anything today?<END>
+
+//自分で けっこう 料理している
+#FIXEDLENGTH(28,0)
+#JMP($2B276)
+I cook for myself quite a bit<END>
+
+//今 どんな服、着てるの？
+#FIXEDLENGTH(23,0)
+#JMP($2D3CA)
+What are you wearing now?<END>
+
+//体の中で きたえたい部分 って どこ？
+#FIXEDLENGTH(35,0)
+#JMP($39BB0)
+Which body part do you want to train?<END>
+
+//お洋服って どんなのが あるの？
+#FIXEDLENGTH(30,0)
+#JMP($3FEFF)
+What kinds of clothes are there?<END>
+
+//この近くの 地名、おしえて〜
+#FIXEDLENGTH(27,0)
+#JMP($40DD8)
+Tell me a place name nearby～<END>
+
+//今 なんか したいコト ある？
+#FIXEDLENGTH(27,0)
+#JMP($41B2F)
+Anything you want to do now?<END>
+
+//この辺の 地名って 何て言うの？
+#FIXEDLENGTH(30,0)
+#JMP($44E81)
+What are place names around here?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($46127)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($462E3)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($467DB)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($46B05)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($46C72)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($46F38)
+What kinds of people are there, [NYA]?<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($46F8F)
+Anything you want to do now?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($472A8)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4745A)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($47BAF)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($484D9)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($49E69)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4AA90)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4AD83)
+What kinds of people are there, [NYA]?<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($4B668)
+Anything you want to do now?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4C50B)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4E56D)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4E694)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4E82E)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4EAA9)
+What kinds of people are there, [NYA]?<END>
+
+//世の中には どんな人が いるの[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($4FB50)
+What kinds of people are there, [NYA]?<END>
+
+//強い人って、どんな人のコト？
+#FIXEDLENGTH(28,0)
+#JMP($507E0)
+What kind of person is strong?<END>
+
+//無いと 困っちゃう 大切なモノって なぁに？
+#FIXEDLENGTH(41,0)
+#JMP($50937)
+What important thing can't you do without?<END>
+
+//どんなパーティ？
+#FIXEDLENGTH(16,0)
+#JMP($58E6B)
+What kind of party?<END>
+
+//今 なんか したいコト ある？
+#FIXEDLENGTH(27,0)
+#JMP($5B521)
+Anything you want to do now?<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($6742D)
+Anything you want to do now?<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($67515)
+Anything you want to do now?<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($6760E)
+Anything you want to do now?<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($6772D)
+Anything you want to do now?<END>
+
+//おフロに 入ったら ドコから洗う？
+#FIXEDLENGTH(32,0)
+#JMP($6A34E)
+Where do you wash first in the bath?<END>
+
+//されたら イヤなコト おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($6F4B6)
+Tell me what you hate being done～<END>
+
+//今 なんか したいコトある？
+#FIXEDLENGTH(26,0)
+#JMP($730F7)
+Anything you want to do now?<END>
+
+//何か 買いたいモノ ある？
+#FIXEDLENGTH(24,0)
+#JMP($76866)
+Anything you want to buy?<END>
+
+//夏の暑さで？
+#FIXEDLENGTH(12,0)
+#JMP($80C43)
+From summer heat?<END>
+
+//また会ったよね
+#FIXEDLENGTH(14,0)
+#JMP($8BC16)
+We met again, huh<END>
