@@ -22,7 +22,7 @@ Details, addresses and test results: [../scripts/KSC_TEXT_POOL.md](../scripts/KS
 
 ## Line wrapping
 
-The game breaks lines by pixel width (about 124 px per bubble row, not at word boundaries) and a bubble holds about four rows. The pool engine does not re-wrap text; the patch files must already contain `[LR]` where lines should break.
+The game breaks lines by pixel width (about 124 px per bubble row, not at word boundaries) and a bubble holds about four rows. `scripts/fix_msgs.py` re-wraps bubble messages at spaces with `[LR]` and writes `patches/pool/toro_msgfix.txt`; rerun it after editing messages. It only touches `0x48` bubbles. Diary pages and inventory boxes have other widths ([KNOWN_ISSUES.md](KNOWN_ISSUES.md)).
 
 ## How it is run
 
