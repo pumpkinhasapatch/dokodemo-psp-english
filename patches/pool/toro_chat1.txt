@@ -1,0 +1,2251 @@
+// Toro chatter batch 1 (daily greetings, sleep, meals, seasons)
+
+//[WORD0]だね
+#FIXEDLENGTH(9,0)
+#JMP($82407)
+It's [WORD0]<END>
+
+//そういえば…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($8243A)
+By the way…[LR]<END>
+
+//昨日は よく 眠れた？
+#FIXEDLENGTH(20,0)
+#JMP($82452)
+Did you sleep[LR]well last night?<END>
+
+//そっか〜[LR]
+#FIXEDLENGTH(9,0)
+#JMP($82481)
+I see～[LR]<END>
+
+//[WORD0]が ツヤツヤ してるもん[NYA]！[LR]
+#FIXEDLENGTH(33,0)
+#JMP($82495)
+Your [WORD0] is so[LR]shiny, [NYA]![LR]<END>
+
+//あわわ〜[LR]
+#FIXEDLENGTH(9,0)
+#JMP($824EE)
+Ahhh～[LR]<END>
+
+//ぐっすり 眠らないと…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($824F9)
+If you don't[LR]sleep soundly…[LR]<END>
+
+//[WORD0]が カサカサに なったり〜[LR]
+#FIXEDLENGTH(30,0)
+#JMP($8251A)
+Your [WORD0] gets[LR]dry and[LR]rough～[LR]<END>
+
+//黒くなったり しちゃうんだって〜[LR]
+#FIXEDLENGTH(32,0)
+#JMP($8253A)
+or turns dark,[LR]they say～[LR]<END>
+
+//気をつけて[NYA]〜[LR]
+#FIXEDLENGTH(16,0)
+#JMP($82565)
+Be careful, [NYA]～[LR]<END>
+
+//そういえば…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($8259F)
+By the way…[LR]<END>
+
+//昨日は 寝てる間に なんか ユメ見た？
+#FIXEDLENGTH(35,0)
+#JMP($825B7)
+Did you dream[LR]of anything[LR]last night?<END>
+
+//そっかぁ〜[LR]いい[NYA]〜[LR]
+#FIXEDLENGTH(21,0)
+#JMP($825F5)
+I see～[LR]That's nice, [NYA]～[LR]<END>
+
+//[WORD0] したりする ユメとか…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($8261D)
+Dreams where[LR]you do [WORD0]…[LR]<END>
+
+//いつでも 自由に 見られれば 楽しいのにね〜[LR]
+#FIXEDLENGTH(42,0)
+#JMP($82644)
+It'd be fun if[LR]we could see[LR]them[LR]whenever～[LR]<END>
+
+//そういえば…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($82696)
+By the way…[LR]<END>
+
+//朝ゴハン もう 食べた？
+#FIXEDLENGTH(22,0)
+#JMP($826AE)
+Have you had[LR]breakfast[LR]yet?<END>
+
+//朝ゴハンって 大事なんだって〜[LR]
+#FIXEDLENGTH(30,0)
+#JMP($826DF)
+Breakfast is[LR]important～[LR]<END>
+
+//しっかり 食べとけば〜[LR]
+#FIXEDLENGTH(22,0)
+#JMP($82708)
+If you eat well[LR]now～[LR]<END>
+
+//今日も [WORD0] がんばれるの[NYA]！[LR]
+#FIXEDLENGTH(31,0)
+#JMP($82729)
+you can do[LR]your best at[LR][WORD0] today, [NYA]![LR]<END>
+
+//朝ゴハンは しっかり 食べないと…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($82757)
+If you don't[LR]eat a good[LR]breakfast…[LR]<END>
+
+//[WORD0]の 途中で…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($82783)
+In the middle[LR]of [WORD0]…[LR]<END>
+
+//ふらふら〜って 倒れちゃうかも[NYA]！[LR]
+#FIXEDLENGTH(35,0)
+#JMP($82796)
+you might[LR]wobble and fall[LR]over, [NYA]![LR]<END>
+
+//気をつけて[NYA]！[LR]
+#FIXEDLENGTH(16,0)
+#JMP($827C4)
+Be careful, [NYA]![LR]<END>
+
+//そういえば…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($8280F)
+By the way…[LR]<END>
+
+//今日も 朝から お仕事？
+#FIXEDLENGTH(22,0)
+#JMP($82839)
+Off to work[LR]this morning[LR]too?<END>
+
+//今日も 朝から 学校？
+#FIXEDLENGTH(20,0)
+#JMP($82878)
+Off to school[LR]this morning[LR]too?<END>
+
+//今日は 朝から 忙しい？
+#FIXEDLENGTH(22,0)
+#JMP($828A2)
+Busy this morning?<END>
+
+//たまには [WORD1]に 遊びに 行ったり…[LR]
+#FIXEDLENGTH(35,0)
+#JMP($828E1)
+Sometimes I[LR]want to play[LR]at [WORD1]…[LR]<END>
+
+//[WORD2]したり したいけど…[LR]
+#FIXEDLENGTH(25,0)
+#JMP($82906)
+or do some[LR][WORD2]…[LR]<END>
+
+//しょうが ないよね！[LR]
+#FIXEDLENGTH(20,0)
+#JMP($8292A)
+But it can't be[LR]helped![LR]<END>
+
+//今日も いちにち がんばって[NYA]〜[LR]
+#FIXEDLENGTH(32,0)
+#JMP($82949)
+Do your best[LR]today too, [NYA]～[LR]<END>
+
+//わーい！[LR]
+#FIXEDLENGTH(9,0)
+#JMP($82975)
+Yay![LR]<END>
+
+//じゃあ [WORD1]に 遊びに 行ったり〜[LR]
+#FIXEDLENGTH(33,0)
+#JMP($82980)
+Then we can[LR]go play at[LR][WORD1]～[LR]<END>
+
+//[WORD2]したり できるんだ[NYA]！[LR]
+#FIXEDLENGTH(28,0)
+#JMP($829A3)
+and do some[LR][WORD2], [NYA]![LR]<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82A16)
+Lately…[LR]<END>
+
+//ジメジメして 寝苦しいの[NYA]〜
+#FIXEDLENGTH(28,0)
+#JMP($82A23)
+It's so muggy[LR]that I can't[LR]sleep, [NYA]～<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82A64)
+Lately…[LR]<END>
+
+//朝 寒くて ぶるぶる[NYA]…
+#FIXEDLENGTH(23,0)
+#JMP($82A71)
+Mornings are[LR]so cold, brr, [NYA]…<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82AAD)
+Lately…[LR]<END>
+
+//朝 ぽかぽか 暖かくて キモチいいの[NYA]〜
+#FIXEDLENGTH(38,0)
+#JMP($82ABA)
+Mornings are[LR]warm and[LR]cozy, [NYA]～<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82B05)
+Lately…[LR]<END>
+
+//暑くて 暑くて〜[LR]
+#FIXEDLENGTH(16,0)
+#JMP($82B12)
+It's so hot～[LR]<END>
+
+//よく 眠れないの[NYA]…
+#FIXEDLENGTH(20,0)
+#JMP($82B24)
+I can't sleep[LR]well, [NYA]…<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82B4C)
+Lately…[LR]<END>
+
+//涼しくて 朝まで ぐっすり 眠れる[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($82B59)
+It's cool, so I[LR]sleep soundly[LR]till morning, [NYA]～<END>
+
+//[WORD1]だもんね
+#FIXEDLENGTH(13,0)
+#JMP($82B83)
+It's [WORD1], after all<END>
+
+//でも…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($82BA3)
+But…[LR]<END>
+
+//なんか [VAR1]！[LR]って 感じするね〜[LR]
+#FIXEDLENGTH(31,0)
+#JMP($82BB5)
+It really feels[LR]like [VAR1]![LR]doesn't it～[LR]<END>
+
+//そっかぁ…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82BE3)
+I see…[LR]<END>
+
+//これが [VAR1]なんだ[NYA]！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($82BF9)
+So this is[LR][VAR1], [NYA]![LR]<END>
+
+//今日は 何して 遊ぼうか[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($82C51)
+What shall we[LR]play today, [NYA]～<END>
+
+//今日は [WORD2]して 遊ぶ日なの[NYA]！[LR]
+#FIXEDLENGTH(33,0)
+#JMP($82CA7)
+Today is a day[LR]to play [WORD2], [NYA]![LR]<END>
+
+//ふにゃあ〜[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82CEE)
+Mmmya～[LR]<END>
+
+//もう ちょっと 寝てたいケド…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($82D04)
+I want to sleep[LR]a bit more,[LR]but…[LR]<END>
+
+//せっかく 起きたから〜[LR]
+#FIXEDLENGTH(22,0)
+#JMP($82D2C)
+Since I'm up[LR]now～[LR]<END>
+
+//のんびり [WORD0]でも してみよっか[NYA]！[LR]
+#FIXEDLENGTH(37,0)
+#JMP($82D4A)
+let's try some[LR]relaxed [WORD0],[LR][NYA]![LR]<END>
+
+//今日は なんか いいコト ありそうだ[NYA]〜
+#FIXEDLENGTH(38,0)
+#JMP($82DAA)
+Something[LR]good might[LR]happen today,[LR][NYA]～<END>
+
+//たとえば〜[LR]
+#FIXEDLENGTH(11,0)
+#JMP($82DE3)
+For example～[LR]<END>
+
+//でも なんか…[LR]
+#FIXEDLENGTH(14,0)
+#JMP($82E51)
+But somehow…[LR]<END>
+
+//[WORD0]が 遠くに 行っちゃって…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($82E6A)
+[WORD0] went far[LR]away…[LR]<END>
+
+//会えなくなる…[LR]
+#FIXEDLENGTH(15,0)
+#JMP($82E8A)
+and we can't[LR]meet again…[LR]<END>
+
+//そんな 悲しいユメを 見ちゃった 気がする[NYA]…[LR]
+#FIXEDLENGTH(45,0)
+#JMP($82EA4)
+I think I had a[LR]sad dream,[LR][NYA]…[LR]<END>
+
+//何だか 寝不足[NYA]…
+#FIXEDLENGTH(18,0)
+#JMP($82EF7)
+I'm sleepy, [NYA]…<END>
+
+//昨日…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($82F1F)
+Last night…[LR]<END>
+
+//夜中に 目が覚めて…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($82F28)
+I woke up in[LR]the night…[LR]<END>
+
+//つい [WORD0] しちゃったから[NYA]〜[LR]
+#FIXEDLENGTH(31,0)
+#JMP($82F47)
+and ended up[LR]doing [WORD0],[LR][NYA]～[LR]<END>
+
+//でも 昨日の夜…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($82FA1)
+But last[LR]night…[LR]<END>
+
+//なんか 変な音がして よく眠れなかった[NYA]…
+#FIXEDLENGTH(41,0)
+#JMP($82FBC)
+A strange[LR]noise kept me[LR]from sleeping,[LR][NYA]…<END>
+
+//んーっと…[LR]説明しにくいケド…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($82FF8)
+Umm…[LR]It's hard to[LR]explain, but…[LR]<END>
+
+//[WORD0]が こそこそ [WORD1]してるような…[LR]
+#FIXEDLENGTH(37,0)
+#JMP($83021)
+Like [WORD0] was[LR]sneakily doing[LR][WORD1]…[LR]<END>
+
+//そんな音[NYA]…[LR]
+#FIXEDLENGTH(14,0)
+#JMP($83051)
+A noise like[LR]that, [NYA]…[LR]<END>
+
+//目覚まし 時計より 早く起きると…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($83077)
+If I wake up[LR]before my[LR]alarm clock…[LR]<END>
+
+//なんか 勝った気が する[NYA]！[LR]
+#FIXEDLENGTH(28,0)
+#JMP($830A3)
+I feel like I[LR]won, [NYA]![LR]<END>
+
+//今日は どこに おでかけ しようか[NYA]〜[LR]
+#FIXEDLENGTH(37,0)
+#JMP($83101)
+Where shall we[LR]go today, [NYA]～[LR]<END>
+
+//[WORD2]かぁ〜[LR]
+#FIXEDLENGTH(12,0)
+#JMP($8313E)
+[WORD2], huh～[LR]<END>
+
+//行ってみたい[NYA]〜[LR]
+#FIXEDLENGTH(18,0)
+#JMP($83155)
+I want to go,[LR][NYA]～[LR]<END>
+
+//でも…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($8318D)
+But…[LR]<END>
+
+//まだ 眠くて アタマが ぽわぽわ する[NYA]…[LR]
+#FIXEDLENGTH(40,0)
+#JMP($83196)
+I'm still sleepy[LR]and my head is[LR]fuzzy, [NYA]…[LR]<END>
+
+//[WORD0]でも 洗って…[LR]
+#FIXEDLENGTH(19,0)
+#JMP($831C9)
+Wash [WORD0] or[LR]something…[LR]<END>
+
+//しゃっきり しなくっちゃ！[LR]
+#FIXEDLENGTH(26,0)
+#JMP($831E7)
+I have to wake[LR]up properly![LR]<END>
+
+//一晩 寝たら…[LR]
+#FIXEDLENGTH(14,0)
+#JMP($8322A)
+After a night[LR]of sleep…[LR]<END>
+
+//少し 人間に 近づいた気が する[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($8323A)
+I feel a bit[LR]closer to[LR]being human, [NYA]…<END>
+
+//やっぱり そう見える？[LR]
+#FIXEDLENGTH(22,0)
+#JMP($83277)
+You think so[LR]too?[LR]<END>
+
+//なんか [WORD0]の辺りが 人間ぽく なったか[NYA]〜？[LR]
+#FIXEDLENGTH(46,0)
+#JMP($83298)
+Does my [WORD0][LR]look more[LR]human, [NYA]～?[LR]<END>
+
+//って 気がしてたの[NYA]！[LR]
+#FIXEDLENGTH(23,0)
+#JMP($832D1)
+I had a feeling[LR]about it, [NYA]![LR]<END>
+
+//なんか [WORD0]の辺りが 人間ぽく なったか[NYA]〜？[LR]
+#FIXEDLENGTH(46,0)
+#JMP($832F7)
+Does my [WORD0][LR]look more[LR]human, [NYA]～?[LR]<END>
+
+//って 気がするの！[LR]
+#FIXEDLENGTH(18,0)
+#JMP($83330)
+I just have[LR]a feeling![LR]<END>
+
+//寝る子は 育つって…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($83350)
+They say[LR]sleeping kids[LR]grow…[LR]<END>
+
+//お昼ゴハンは もう 食べた？
+#FIXEDLENGTH(26,0)
+#JMP($833B0)
+Have you had[LR]lunch yet?<END>
+
+//そっか〜[LR]
+#FIXEDLENGTH(9,0)
+#JMP($833E5)
+I see～[LR]<END>
+
+//[WORD1]は 今日のお昼 何にしようか[NYA]…[LR]
+#FIXEDLENGTH(37,0)
+#JMP($833F8)
+What should[LR][WORD1] have for[LR]lunch today, [NYA]…[LR]<END>
+
+//毎日 何を食べるか 悩んじゃうよね〜[LR]
+#FIXEDLENGTH(35,0)
+#JMP($83429)
+Deciding what[LR]to eat each[LR]day is hard～[LR]<END>
+
+//今日は あっさりと…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($83465)
+Something[LR]light today…[LR]<END>
+
+//[WORD0]に しよっか[NYA]！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($83481)
+How about[LR][WORD0], [NYA]![LR]<END>
+
+//今日は [WORD0]で…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($834AD)
+Today, with[LR][WORD0]…[LR]<END>
+
+//スタミナ つけよっか[NYA]！[LR]
+#FIXEDLENGTH(25,0)
+#JMP($834C6)
+let's build up[LR]our stamina, [NYA]![LR]<END>
+
+//今日は リッチに…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($834F5)
+Let's go fancy[LR]today…[LR]<END>
+
+//[WORD0]に しよっか[NYA]！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($8350F)
+How about[LR][WORD0], [NYA]![LR]<END>
+
+//今日は 健康のコトを 考えて…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($8353B)
+Today let's[LR]think about[LR]our health…[LR]<END>
+
+//[WORD0]に しよっか[NYA]！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($83560)
+How about[LR][WORD0], [NYA]![LR]<END>
+
+//お昼ゴハンは もう 食べた？
+#FIXEDLENGTH(26,0)
+#JMP($83592)
+Have you had[LR]lunch yet?<END>
+
+//なにを 食べたの〜？
+#FIXEDLENGTH(19,0)
+#JMP($835CE)
+What did you eat～?<END>
+
+//ヒミツなの[NYA]…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($835FC)
+It's a secret,[LR][NYA]…[LR]<END>
+
+//[WORD4]も [WORD5]と 同じモノ 食べたかった[NYA]…[LR]
+#FIXEDLENGTH(43,0)
+#JMP($83627)
+[WORD4] wanted to[LR]eat the same[LR]as [WORD5], [NYA]…[LR]<END>
+
+//なにを 食べる予定？
+#FIXEDLENGTH(19,0)
+#JMP($83669)
+What are you[LR]going to eat?<END>
+
+//ダメだよ〜！[LR]
+#FIXEDLENGTH(13,0)
+#JMP($836AC)
+No way～![LR]<END>
+
+//ゴハン ちゃんと 食べないと！[LR]
+#FIXEDLENGTH(29,0)
+#JMP($836BB)
+You have to[LR]eat your[LR]meals![LR]<END>
+
+//[WORD1]とか ガリガリに なっちゃうよ〜[LR]
+#FIXEDLENGTH(36,0)
+#JMP($836E3)
+Your [WORD1] will[LR]get all skinny～[LR]<END>
+
+//明日から 気をつけなさい なの[NYA]！[LR]
+#FIXEDLENGTH(34,0)
+#JMP($83712)
+Be careful[LR]from[LR]tomorrow, [NYA]![LR]<END>
+
+//[WORD1]か〜[LR]
+#FIXEDLENGTH(10,0)
+#JMP($83775)
+[WORD1], huh～[LR]<END>
+
+//おいしかった？
+#FIXEDLENGTH(14,0)
+#JMP($83794)
+Was it tasty?<END>
+
+//ありゃあ…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($837C1)
+Oh dear…[LR]<END>
+
+//それは 残念だったの[NYA]…[LR]
+#FIXEDLENGTH(25,0)
+#JMP($837CE)
+That's too[LR]bad, [NYA]…[LR]<END>
+
+//元気出して〜[LR]
+#FIXEDLENGTH(13,0)
+#JMP($837F2)
+Cheer up～[LR]<END>
+
+//明日は きっと おいしい お昼ゴハンに 出会える[NYA]！[LR]
+#FIXEDLENGTH(50,0)
+#JMP($8380A)
+Tomorrow[LR]you'll surely[LR]find a tasty[LR]lunch, [NYA]![LR]<END>
+
+//その [WORD1]って…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($8384B)
+That [WORD1]…[LR]<END>
+
+//お値段 高い？
+#FIXEDLENGTH(13,0)
+#JMP($8385E)
+Is it expensive?<END>
+
+//ありゃあ…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($83886)
+Oh dear…[LR]<END>
+
+//それじゃあ [WORD4]には ムリか[NYA]…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($8389B)
+Then [WORD4][LR]can't have it,[LR][NYA]…[LR]<END>
+
+//もう少し おこづかい ためたら…[LR]
+#FIXEDLENGTH(31,0)
+#JMP($838C7)
+If you save a[LR]bit more[LR]allowance…[LR]<END>
+
+//[WORD1]に チャレンジ[NYA]！[LR]
+#FIXEDLENGTH(24,0)
+#JMP($838F1)
+try [WORD1],[LR][NYA]![LR]<END>
+
+//じゃあ [WORD4]も 今日の お昼は〜[LR]
+#FIXEDLENGTH(31,0)
+#JMP($8391F)
+Then today[LR]for [WORD4]'s[LR]lunch～[LR]<END>
+
+//[WORD1]に しようか[NYA]！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($83946)
+how about[LR][WORD1], [NYA]![LR]<END>
+
+//[WORD2]は 今 お昼休み？
+#FIXEDLENGTH(21,0)
+#JMP($83978)
+Is [WORD2] on[LR]lunch break[LR]now?<END>
+
+//そろそろ お昼休みに した方が イイの[NYA]！[LR]
+#FIXEDLENGTH(41,0)
+#JMP($83A29)
+You should[LR]take a lunch[LR]break soon, [NYA]![LR]<END>
+
+//[VAR1]は 体にドクなの[NYA]…[LR]
+#FIXEDLENGTH(24,0)
+#JMP($83A5D)
+[VAR1] is bad for[LR]your body, [NYA]…[LR]<END>
+
+//ちゃんと [WORD3]を 休めないと[NYA]！[LR]
+#FIXEDLENGTH(33,0)
+#JMP($83A80)
+You have to[LR]rest your [WORD3],[LR][NYA]![LR]<END>
+
+//わーい！[LR]お昼休み〜[LR]
+#FIXEDLENGTH(20,0)
+#JMP($83AAD)
+Yay![LR]Lunch break～[LR]<END>
+
+//のんびり [WORD3]を 休めて[NYA]〜[LR]
+#FIXEDLENGTH(29,0)
+#JMP($83ACC)
+Rest your [WORD3][LR]nice and slow,[LR][NYA]～[LR]<END>
+
+//そういう時は…[LR]
+#FIXEDLENGTH(15,0)
+#JMP($83B43)
+At times like[LR]that…[LR]<END>
+
+//おフロに 入って〜[LR]
+#FIXEDLENGTH(18,0)
+#JMP($83B5D)
+take a bath～[LR]<END>
+
+//[WORD0]を マッサージすると イイらしい[NYA]！[LR]
+#FIXEDLENGTH(41,0)
+#JMP($83B77)
+Massaging[LR]your [WORD0] is[LR]supposed to[LR]help, [NYA]![LR]<END>
+
+//でも あまり 夜おそくまで [WORD0]してちゃ ダメだよ〜[LR]
+#FIXEDLENGTH(50,0)
+#JMP($83BC1)
+But don't keep[LR]doing [WORD0] so[LR]late at night～[LR]<END>
+
+//明日 起きられなく なっちゃうから[NYA]！[LR]
+#FIXEDLENGTH(38,0)
+#JMP($83BFE)
+You won't be[LR]able to get up[LR]tomorrow, [NYA]![LR]<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($83C57)
+Lately…[LR]<END>
+
+//夜に なるの 早い気が する[NYA]…
+#FIXEDLENGTH(30,0)
+#JMP($83C64)
+Night seems to[LR]come early, [NYA]…<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($83CA7)
+Lately…[LR]<END>
+
+//夜に なっても 寒くないよね…
+#FIXEDLENGTH(28,0)
+#JMP($83CB4)
+It's not cold[LR]even when[LR]night comes…<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($83CF5)
+Lately…[LR]<END>
+
+//夜が 短くて…[LR]
+#FIXEDLENGTH(14,0)
+#JMP($83D02)
+Nights are[LR]short…[LR]<END>
+
+//昼が 長い気が する[NYA]…
+#FIXEDLENGTH(23,0)
+#JMP($83D12)
+and the days[LR]feel long, [NYA]…<END>
+
+//さいきん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($83D3D)
+Lately…[LR]<END>
+
+//夜に なると 涼しく なったよね〜
+#FIXEDLENGTH(31,0)
+#JMP($83D4A)
+It's gotten[LR]cool at night～<END>
+
+//[WORD1]だもんね
+#FIXEDLENGTH(13,0)
+#JMP($83D6F)
+It's [WORD1], after all<END>
+
+//なんか [VAR1]！[LR]って 感じするね〜[LR]
+#FIXEDLENGTH(31,0)
+#JMP($83D8F)
+It really feels[LR]like [VAR1]![LR]doesn't it～[LR]<END>
+
+//そっか…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($83DBA)
+I see…[LR]<END>
+
+//これが [VAR1] なんだ[NYA]！[LR]
+#FIXEDLENGTH(23,0)
+#JMP($83DC5)
+So this is[LR][VAR1], [NYA]![LR]<END>
+
+//今日も 一日が 終わったの[NYA]…
+#FIXEDLENGTH(29,0)
+#JMP($83E04)
+Another day[LR]is over, [NYA]…<END>
+
+//お月さま 見てると…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($83E3C)
+When I look at[LR]the moon…[LR]<END>
+
+//ちょっと 切なくなるケド…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($83E52)
+It makes me a[LR]bit wistful,[LR]but…[LR]<END>
+
+//また 明日…[LR]
+#FIXEDLENGTH(12,0)
+#JMP($83E77)
+See you[LR]tomorrow…[LR]<END>
+
+//お日さまが のぼれば〜[LR]
+#FIXEDLENGTH(22,0)
+#JMP($83E85)
+At sunrise～[LR]<END>
+
+//また…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($83EA6)
+Again…[LR]<END>
+
+//[WORD0] できるから 悲しくない[NYA]！[LR] 
+#FIXEDLENGTH(34,0)
+#JMP($83EAF)
+We can [WORD0][LR]then, so I'm[LR]not sad, [NYA]![LR]<END>
+
+//でも もう 夜だから…[LR]
+#FIXEDLENGTH(21,0)
+#JMP($83EE4)
+But it's night[LR]now…[LR]<END>
+
+//お外で [WORD0]とか 出来ないの[NYA]〜[LR]
+#FIXEDLENGTH(33,0)
+#JMP($83F04)
+so we can't do[LR][WORD0] outside,[LR][NYA]～[LR]<END>
+
+//もう 夜だけど…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($83F4B)
+It's night, but…[LR]<END>
+
+//今日は なんか おそくまで 起きていたい 気分[NYA]…
+#FIXEDLENGTH(47,0)
+#JMP($83F63)
+Tonight I feel[LR]like staying up[LR]late, [NYA]…<END>
+
+//うん うん！[LR]
+#FIXEDLENGTH(12,0)
+#JMP($83FAD)
+Uh-huh![LR]<END>
+
+//眠くなるまで…[LR]
+#FIXEDLENGTH(15,0)
+#JMP($83FC4)
+Until I get[LR]sleepy…[LR]<END>
+
+//そっか…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($84007)
+I see…[LR]<END>
+
+//じゃあ しょうが ない[NYA]…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($84012)
+Then it can't[LR]be helped, [NYA]…[LR]<END>
+
+//夜 おそくまで…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($84037)
+Until late at[LR]night…[LR]<END>
+
+//[WORD0]に ついて 熱く 語りあいたかったケド…[LR]
+#FIXEDLENGTH(43,0)
+#JMP($84049)
+I wanted to[LR]talk[LR]passionately[LR]about [WORD0]…[LR]<END>
+
+//ガマンしよっと…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($8407F)
+I'll hold back…[LR]<END>
+
+//なんか 今夜は…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($840A4)
+Somehow[LR]tonight…[LR]<END>
+
+//いっしょ〜[LR]いっしょ〜[LR]
+#FIXEDLENGTH(22,0)
+#JMP($84117)
+Same～[LR]Same～[LR]<END>
+
+//[WORD1]の [WORD0]に…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($8414E)
+On [WORD1]'s [WORD0]…[LR]<END>
+
+//昼間 [WORD0]の やりすぎで 疲れてるのかも[NYA]…[LR]
+#FIXEDLENGTH(44,0)
+#JMP($841A3)
+Maybe I'm[LR]tired from too[LR]much [WORD0], [NYA]…[LR]<END>
+
+//しょうがない[NYA]…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($841DA)
+It can't be[LR]helped, [NYA]…[LR]<END>
+
+//ガマンする[NYA]…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($841EE)
+I'll hold[LR]back, [NYA]…[LR]<END>
+
+//なんか 今夜は…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($8422B)
+Somehow[LR]tonight…[LR]<END>
+
+//ロマンチックだ[NYA]〜[LR]
+#FIXEDLENGTH(20,0)
+#JMP($842B1)
+It's romantic,[LR][NYA]～[LR]<END>
+
+//疲れたら そのまま 眠っちゃっても イイよね〜[LR]
+#FIXEDLENGTH(44,0)
+#JMP($842D0)
+If you get[LR]tired, it's fine[LR]to just fall[LR]asleep～[LR]<END>
+
+//イヤにゃの…？[LR]
+#FIXEDLENGTH(15,0)
+#JMP($84308)
+You don't like[LR]it, meow…?[LR]<END>
+
+//夜中に ひとりで [WORD0]するのは…[LR]
+#FIXEDLENGTH(32,0)
+#JMP($84322)
+Doing [WORD0][LR]alone in the[LR]middle of the[LR]night…[LR]<END>
+
+//ちょっと イヤだ[NYA]…[LR]
+#FIXEDLENGTH(21,0)
+#JMP($8434D)
+is a little[LR]scary, [NYA]…[LR]<END>
+
+//なんか 今夜は…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($843A1)
+Somehow[LR]tonight…[LR]<END>
+
+//こっそり 抜け出して…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($84439)
+Sneaking out…[LR]<END>
+
+//[WORD1]に 会いに 行ったりしないで[NYA]〜[LR]
+#FIXEDLENGTH(37,0)
+#JMP($84451)
+Don't go see[LR][WORD1], [NYA]～[LR]<END>
+
+//こんな 夜おそくに 用事〜？[LR]
+#FIXEDLENGTH(27,0)
+#JMP($84486)
+An errand this[LR]late at night～?[LR]<END>
+
+//何だろ 何だろ？[LR]
+#FIXEDLENGTH(16,0)
+#JMP($844A3)
+What could it[LR]be?[LR]<END>
+
+//もしかして…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($844BE)
+Could it be…[LR]<END>
+
+//深夜に こっそり…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($844D6)
+Sneaking out[LR]late at night…[LR]<END>
+
+//[WORD1]と 会う 約束してるのかも…[LR]
+#FIXEDLENGTH(32,0)
+#JMP($844EA)
+You might[LR]have a date[LR]with [WORD1]…[LR]<END>
+
+//そんにゃあ…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($84515)
+Noooo…[LR]<END>
+
+//今夜は…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($8453A)
+Tonight…[LR]<END>
+
+//いっしょ〜！[LR]いっしょ〜！[LR]
+#FIXEDLENGTH(26,0)
+#JMP($8459D)
+Same～![LR]Same～![LR]<END>
+
+//あ、 寝る前に…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($845C2)
+Oh, before[LR]bed…[LR]<END>
+
+//[WORD0]を キレイに 洗っとかないと〜[LR]
+#FIXEDLENGTH(34,0)
+#JMP($845D4)
+I have to wash[LR][WORD0] nice and[LR]clean～[LR]<END>
+
+//[WORD0]が 汚れたままじゃ…[LR]
+#FIXEDLENGTH(25,0)
+#JMP($84601)
+If [WORD0] stays[LR]dirty…[LR]<END>
+
+//失礼だもん[NYA]〜[LR]
+#FIXEDLENGTH(16,0)
+#JMP($84622)
+that'd be[LR]rude, [NYA]～[LR]<END>
+
+//ダメにゃの…？[LR]
+#FIXEDLENGTH(15,0)
+#JMP($84656)
+Not allowed,[LR]meow…?[LR]<END>
+
+//やっぱ いっしょに 寝るのは…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($84670)
+Sleeping[LR]together after[LR]all…[LR]<END>
+
+//ネコより…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($84698)
+Rather than a[LR]cat…[LR]<END>
+
+//[WORD0]の方が イイよね…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($846A5)
+[WORD0] is[LR]better, huh…[LR]<END>
+
+//人間は「こんにちは」って ごあいさつ するの[NYA]！[LR]
+#FIXEDLENGTH(48,0)
+#JMP($846D4)
+Humans say[LR]"Hello" as a[LR]greeting, [NYA]![LR]<END>
+
+//ちゃんと 人間のルール 覚えたの[NYA]〜
+#FIXEDLENGTH(35,0)
+#JMP($8470F)
+I learned the[LR]human rules[LR]properly, [NYA]～<END>
+
+//でも もっと…[LR]
+#FIXEDLENGTH(14,0)
+#JMP($84745)
+But even[LR]more…[LR]<END>
+
+//なかよしな ごあいさつって どんなの？
+#FIXEDLENGTH(36,0)
+#JMP($84793)
+What's a[LR]friendly[LR]greeting like?<END>
+
+//なかよし同士の 「こんにちは」の ごあいさつ おしえて？
+#FIXEDLENGTH(53,0)
+#JMP($847D2)
+Teach me a[LR]"hello"[LR]greeting that[LR]close friends[LR]use?<END>
+
+//「[VAR1]」[LR]
+#FIXEDLENGTH(8,0)
+#JMP($8481F)
+"[VAR1]"[LR]<END>
+
+//大きな声で 「[VAR1]」って ごあいさつすると…[LR]
+#FIXEDLENGTH(42,0)
+#JMP($84832)
+If you greet[LR]with a loud[LR]"[VAR1]"…[LR]<END>
+
+//なんだか すっごく 人間に 近づいた気がする[NYA]〜[LR]
+#FIXEDLENGTH(47,0)
+#JMP($84884)
+I feel like I got[LR]so much closer[LR]to being[LR]human, [NYA]～[LR]<END>
+
+//いっぱい 「こんにちは」を 覚えてないと…[LR]
+#FIXEDLENGTH(41,0)
+#JMP($848BF)
+If I don't learn[LR]lots of[LR]"hello"s…[LR]<END>
+
+//人間に なった時 恥ずかしい[NYA]…[LR]
+#FIXEDLENGTH(32,0)
+#JMP($848EA)
+I'll be[LR]embarrassed[LR]when I become[LR]human, [NYA]…[LR]<END>
+
+//人間は おわかれ する時に…[LR]
+#FIXEDLENGTH(27,0)
+#JMP($84922)
+When humans[LR]part ways…[LR]<END>
+
+//「さようなら」って ごあいさつ するの[NYA]！[LR]
+#FIXEDLENGTH(42,0)
+#JMP($8493F)
+they say[LR]"goodbye", [NYA]![LR]<END>
+
+//言わない人は れいぎ知らずなの[NYA]！
+#FIXEDLENGTH(34,0)
+#JMP($84974)
+People who[LR]don't are[LR]rude, [NYA]!<END>
+
+//でもね でもね…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($849A9)
+But, but…[LR]<END>
+
+//もっと なかよしさんが 使うような…[LR]
+#FIXEDLENGTH(35,0)
+#JMP($849BB)
+Something[LR]closer friends[LR]use…[LR]<END>
+
+//そんな 「さようなら」の代わりの ごあいさつって なぁに？
+#FIXEDLENGTH(55,0)
+#JMP($849E9)
+What's the[LR]greeting that[LR]replaces[LR]"goodbye"?<END>
+
+//ラブラブな 「さようなら」の ごあいさつ おしえて？
+#FIXEDLENGTH(49,0)
+#JMP($84A3B)
+Teach me a[LR]lovey-dovey[LR]"goodbye"?<END>
+
+//わーい！[LR]「[VAR1]」[LR]
+#FIXEDLENGTH(17,0)
+#JMP($84A99)
+Yay![LR]"[VAR1]"[LR]<END>
+
+//いっしょに [WORD2]したあとに…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($84AB5)
+After doing[LR][WORD2] together…[LR]<END>
+
+//「[VAR1]」って おわかれすると…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($84AD4)
+if you part[LR]with "[VAR1]"…[LR]<END>
+
+//「さようなら」を 覚えてないと…[LR]
+#FIXEDLENGTH(32,0)
+#JMP($84B34)
+If I don't learn[LR]"goodbye"…[LR]<END>
+
+//リッパな 人間に なれない[NYA]…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($84B56)
+I can't become[LR]a proper[LR]human, [NYA]…[LR]<END>
+
+//いっしょに おでかけ〜[LR]
+#FIXEDLENGTH(22,0)
+#JMP($84C7B)
+Going out[LR]together～[LR]<END>
+
+//あ、何を持ってけば イイか[NYA]〜[LR]
+#FIXEDLENGTH(31,0)
+#JMP($84C9C)
+Oh, what[LR]should we[LR]bring, [NYA]～[LR]<END>
+
+//[WORD1]か[NYA]？[LR][WORD2]か[NYA]？[LR]
+#FIXEDLENGTH(26,0)
+#JMP($84CC3)
+[WORD1], [NYA]?[LR][WORD2], [NYA]?[LR]<END>
+
+//ふんふん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($84DFE)
+Uh-huh…[LR]<END>
+
+//ふんふん…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($84E21)
+Uh-huh…[LR]<END>
+
+//あのね…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($84E37)
+You see…[LR]<END>
+
+//[WORD4]に キラわれたくないから…[LR]
+#FIXEDLENGTH(31,0)
+#JMP($84E4A)
+I don't want[LR][WORD4] to dislike[LR]me…[LR]<END>
+
+//えっと それじゃあ…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($84EF2)
+Um, then…[LR]<END>
+
+//なるほど そっか〜[LR]
+#FIXEDLENGTH(18,0)
+#JMP($84F1C)
+I see, got it～[LR]<END>
+
+//いっぱい 勉強しちゃった[NYA]！[LR]
+#FIXEDLENGTH(29,0)
+#JMP($84F39)
+I studied a lot,[LR][NYA]![LR]<END>
+
+//やっぱ おでかけは…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($85041)
+Going out[LR]after all…[LR]<END>
+
+//たくさん コトバ おぼえてから[NYA]！[LR]
+#FIXEDLENGTH(34,0)
+#JMP($85060)
+after I learn[LR]lots of words,[LR][NYA]![LR]<END>
+
+//でも でも〜[LR]
+#FIXEDLENGTH(12,0)
+#JMP($8516C)
+But, but～[LR]<END>
+
+//[WORD0]の オバケが 出たりするかも[NYA]〜[LR]
+#FIXEDLENGTH(37,0)
+#JMP($85183)
+A [WORD0] ghost[LR]might show up,[LR][NYA]～[LR]<END>
+
+//だから…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($851B3)
+So…[LR]<END>
+
+//ひとりぐらし はじめてから 知り合った人間って…[LR]
+#FIXEDLENGTH(47,0)
+#JMP($852C9)
+The humans I[LR]met since I[LR]started living[LR]alone…[LR]<END>
+
+//えっと…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($85325)
+Um…[LR]<END>
+
+//なかよく してくれる？
+#FIXEDLENGTH(21,0)
+#JMP($85330)
+Will you be[LR]nice to me?<END>
+
+//わーい！ わーい！[LR]
+#FIXEDLENGTH(18,0)
+#JMP($85360)
+Yay! Yay![LR]<END>
+
+//だって おトモダチだもん[NYA]！[LR]
+#FIXEDLENGTH(29,0)
+#JMP($8539F)
+Because we're[LR]friends, [NYA]![LR]<END>
+
+//うわーん！ うわーん！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($853CC)
+Waaah! Waaah![LR]<END>
+
+//いっしょに [WORD0]とか したかったのに〜[LR]
+#FIXEDLENGTH(38,0)
+#JMP($853EA)
+I wanted to do[LR][WORD0] together～[LR]<END>
+
+//この先 ひとりで やってく自信が なくなった[NYA]…[LR]
+#FIXEDLENGTH(47,0)
+#JMP($8541B)
+I lost[LR]confidence[LR]that I can go[LR]on alone, [NYA]…[LR]<END>
+
+//[WORD2]のね…[LR]
+#FIXEDLENGTH(12,0)
+#JMP($85494)
+[WORD2]'s…[LR]<END>
+
+//おトモダチとか[LR]知り合いとか…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($854A2)
+friends and[LR]acquaintances…[LR]<END>
+
+//好きな人とか〜[LR]
+#FIXEDLENGTH(15,0)
+#JMP($854C8)
+and people[LR]you like～[LR]<END>
+
+//キョーミあるの[NYA]〜[LR]
+#FIXEDLENGTH(20,0)
+#JMP($854E2)
+I'm curious,[LR][NYA]～[LR]<END>
+
+//今度、[WORD2]を ご紹介して[NYA]？
+#FIXEDLENGTH(29,0)
+#JMP($85509)
+Introduce me[LR]to [WORD2][LR]sometime, [NYA]?<END>
+
+//[WORD2]の おトモダチって どんな人か[NYA]〜？[LR]
+#FIXEDLENGTH(41,0)
+#JMP($85547)
+What are[LR][WORD2]'s friends[LR]like, [NYA]～?[LR]<END>
+
+//[WORD0]とか いるか[NYA]？[LR]
+#FIXEDLENGTH(22,0)
+#JMP($8557B)
+Is there a[LR][WORD0], [NYA]?[LR]<END>
+
+//[WORD1]とか いるか[NYA]？[LR]
+#FIXEDLENGTH(22,0)
+#JMP($85599)
+Is there a[LR][WORD1], [NYA]?[LR]<END>
+
+//うわーん！ うわーん！[LR]
+#FIXEDLENGTH(22,0)
+#JMP($855DD)
+Waaah! Waaah![LR]<END>
+
+//やっぱり ネコだから？[LR]
+#FIXEDLENGTH(22,0)
+#JMP($855FB)
+Is it because[LR]I'm a cat?[LR]<END>
+
+//ご紹介するの 恥ずかしい？[LR]
+#FIXEDLENGTH(26,0)
+#JMP($85613)
+Embarrassed[LR]to introduce[LR]me?[LR]<END>
+
+//[WORD2]の おトモダチ…[LR]
+#FIXEDLENGTH(21,0)
+#JMP($85640)
+[WORD2]'s friends…[LR]<END>
+
+//[WORD0]とか [WORD1]とか 会ってみたいの[NYA]…[LR]
+#FIXEDLENGTH(40,0)
+#JMP($85657)
+I'd like to meet[LR][WORD0] and [WORD1],[LR][NYA]…[LR]<END>
+
+//あたらしいお部屋って…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($856AC)
+A new room…[LR]<END>
+
+//思わず [WORD0]したく なるような 胸キュンな ニオイ[NYA]〜
+#FIXEDLENGTH(52,0)
+#JMP($8570D)
+A[LR]heart-fluttering[LR]smell that[LR]makes you[LR]want to [WORD0], [NYA]～<END>
+
+//きっと このニオイは…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($8575C)
+This smell is[LR]surely…[LR]<END>
+
+//ユメと 希望の ニオイなんだ[NYA]〜[LR]
+#FIXEDLENGTH(32,0)
+#JMP($8577D)
+the smell of[LR]dreams and[LR]hope, [NYA]～[LR]<END>
+
+//え？ え？[LR][WORD0] したくならない？[LR]
+#FIXEDLENGTH(33,0)
+#JMP($857AC)
+Huh? Huh?[LR]Don't you feel[LR]like doing[LR][WORD0]?[LR]<END>
+
+//ユメと 希望のニオイ…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($857D8)
+The smell of[LR]dreams and[LR]hope…[LR]<END>
+
+//だと 思ったのに[NYA]〜[LR]
+#FIXEDLENGTH(21,0)
+#JMP($857F0)
+That's what I[LR]thought, [NYA]～[LR]<END>
+
+//人間に なるために いっぱい いっぱい[LR]
+#FIXEDLENGTH(36,0)
+#JMP($85854)
+To become[LR]human, I have[LR]to study lots[LR]and lots[LR]<END>
+
+//[WORD2] 勉強しなきゃ いけないらしいの[NYA]！
+#FIXEDLENGTH(40,0)
+#JMP($8587A)
+of [WORD2], it[LR]seems, [NYA]!<END>
+
+//[WORD0]のコトとか…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($858B5)
+Things like[LR][WORD0]…[LR]<END>
+
+//[WORD1]のコトとか…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($858C9)
+Things like[LR][WORD1]…[LR]<END>
+
+//まだ よく わかんないケド…[LR]
+#FIXEDLENGTH(27,0)
+#JMP($858E6)
+I don't really[LR]get it yet,[LR]but…[LR]<END>
+
+//いっぱい 勉強するの[NYA]！[LR]
+#FIXEDLENGTH(25,0)
+#JMP($85903)
+I'll study[LR]a lot, [NYA]![LR]<END>
+
+//だから [WORD3]にも 手伝って欲しい[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($8592F)
+So I want [WORD3][LR]to help me, [NYA]～<END>
+
+//[WORD3]は [WORD4]の 先生なんだ[NYA]！[LR]
+#FIXEDLENGTH(32,0)
+#JMP($8597C)
+[WORD3] is[LR][WORD4]'s teacher,[LR][NYA]![LR]<END>
+
+//がんばらなくっちゃ！[LR]
+#FIXEDLENGTH(21,0)
+#JMP($859A7)
+I have to do[LR]my best![LR]<END>
+
+//そうだ[NYA]…[LR]
+#FIXEDLENGTH(12,0)
+#JMP($859CF)
+That's right,[LR][NYA]…[LR]<END>
+
+//ユメを かなえるには…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($859E6)
+To make my[LR]dream come[LR]true…[LR]<END>
+
+//人に たよっちゃ ダメなんだ[NYA]…[LR]
+#FIXEDLENGTH(32,0)
+#JMP($859FE)
+I can't depend[LR]on others, [NYA]…[LR]<END>
+
+//くじけそう[NYA]…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($85A29)
+I'm about to[LR]give up, [NYA]…[LR]<END>
+
+//ひとりぐらし 始めたばっかり だから…[LR]
+#FIXEDLENGTH(37,0)
+#JMP($85A51)
+I just started[LR]living alone,[LR]so…[LR]<END>
+
+//お部屋に 何にも ないの[NYA]…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($85A78)
+There's[LR]nothing in my[LR]room, [NYA]…[LR]<END>
+
+//まずは 何が ひとりぐらしに 必要か[NYA]？
+#FIXEDLENGTH(38,0)
+#JMP($85A9F)
+First, what do[LR]I need for[LR]living alone, [NYA]?<END>
+
+//ひとりぐらしに 必要なモノって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($85AE0)
+What do I need[LR]for living[LR]alone?<END>
+
+//[WORD1]か〜[LR]
+#FIXEDLENGTH(10,0)
+#JMP($85B36)
+[WORD1], huh～[LR]<END>
+
+//どこで 手に入れれば イイのか[NYA]〜？[LR]
+#FIXEDLENGTH(36,0)
+#JMP($85B4B)
+Where can I[LR]get one, [NYA]～?[LR]<END>
+
+//[WORD2]とか 行かないと ダメか[NYA]〜？[LR]
+#FIXEDLENGTH(35,0)
+#JMP($85B7A)
+Do I have to[LR]go to [WORD2], [NYA]～?[LR]<END>
+
+//そのうち おでかけ した時に…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($85BA8)
+Next time we[LR]go out…[LR]<END>
+
+//[WORD1] 探さなくちゃ[NYA]！[LR]
+#FIXEDLENGTH(24,0)
+#JMP($85BCD)
+I have to look[LR]for [WORD1], [NYA]![LR]<END>
+
+//なんでも イイから…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($85C43)
+Anything is[LR]fine…[LR]<END>
+
+//[WORD3]の 大好きなモノ おしえて〜？
+#FIXEDLENGTH(33,0)
+#JMP($85C61)
+Tell me what[LR][WORD3] loves[LR]most～?<END>
+
+//なんでも イイから [WORD3]の 大好きなモノ おしえて？
+#FIXEDLENGTH(49,0)
+#JMP($85CA5)
+Anything is[LR]fine, tell me[LR]what [WORD3][LR]loves most?<END>
+
+//[WORD3]は [WORD1]が 大好き…[LR]
+#FIXEDLENGTH(25,0)
+#JMP($85CF9)
+[WORD3] loves[LR][WORD1]…[LR]<END>
+
+//[WORD1]が 大好き…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($85D1A)
+Loves [WORD1]…[LR]<END>
+
+//忘れないように しなくちゃ[NYA]〜[LR]
+#FIXEDLENGTH(31,0)
+#JMP($85D36)
+I mustn't[LR]forget, [NYA]～[LR]<END>
+
+//[WORD2]に 「[VAR1]」って メモしとけば 忘れないかも！[LR]
+#FIXEDLENGTH(48,0)
+#JMP($85D70)
+If I note "[VAR1]"[LR]on [WORD2], I might[LR]not forget![LR]<END>
+
+//好きな人とは いつも いっしょに いたいよね〜
+#FIXEDLENGTH(43,0)
+#JMP($85DDB)
+You always[LR]want to be[LR]with someone[LR]you like～<END>
+
+//そういうのが 恋なんだ[NYA]〜[LR]
+#FIXEDLENGTH(27,0)
+#JMP($85E62)
+That's what[LR]love is, [NYA]～[LR]<END>
+
+//恋だよね〜[LR]
+#FIXEDLENGTH(11,0)
+#JMP($85E98)
+It's love～[LR]<END>
+
+//恋なの[NYA]！[LR]
+#FIXEDLENGTH(12,0)
+#JMP($85EDD)
+It's love, [NYA]![LR]<END>
+
+//誰が なんて 言ったって 恋なの[NYA]！[LR]
+#FIXEDLENGTH(35,0)
+#JMP($85EEB)
+No matter[LR]what anyone[LR]says, it's love,[LR][NYA]![LR]<END>
+
+//あれれ？[LR]だって 好きなんだよ？[LR]
+#FIXEDLENGTH(31,0)
+#JMP($85F1D)
+Huh? But you[LR]like them?[LR]<END>
+
+//[WORD0] する時も…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($85F47)
+Even when[LR]you do [WORD0]…[LR]<END>
+
+//[WORD1] する時も…[LR]
+#FIXEDLENGTH(17,0)
+#JMP($85F5A)
+Even when[LR]you do [WORD1]…[LR]<END>
+
+//いっしょに いたいって 思うのは…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($85F76)
+Wanting to be[LR]together…[LR]<END>
+
+//変なのか[NYA]…？
+#FIXEDLENGTH(15,0)
+#JMP($85F99)
+Is it strange, [NYA]…?<END>
+
+//にゃんだ…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($85FC3)
+What the…[LR]<END>
+
+//じゃあ いいや…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($85FD9)
+Well, never[LR]mind…[LR]<END>
+
+//人間の恋は…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($85FF8)
+Human love…[LR]<END>
+
+//まだ [WORD2]には むずかしそう[NYA]…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($8600F)
+seems too[LR]hard for [WORD2][LR]yet, [NYA]…[LR]<END>
+
+//[WORD2]の 好きな歌って なんて歌？
+#FIXEDLENGTH(31,0)
+#JMP($86053)
+What's [WORD2]'s[LR]favorite song?<END>
+
+//[WORD2]が 人間に なったら…
+#FIXEDLENGTH(25,0)
+#JMP($860D9)
+When [WORD2][LR]becomes[LR]human…<END>
+
+//[WORD2]が？
+#FIXEDLENGTH(9,0)
+#JMP($860FC)
+[WORD2]?<END>
+
+//[WORD2]が さみしい時には…[LR]
+#FIXEDLENGTH(25,0)
+#JMP($8611C)
+When [WORD2]'s[LR]lonely…[LR]<END>
+
+//[WORD2]が いっしょに [WORD3]してあげる[NYA]！[LR]
+#FIXEDLENGTH(40,0)
+#JMP($8613F)
+[WORD2] will do[LR][WORD3] with you,[LR][NYA]![LR]<END>
+
+//[WORD2]が ツライ時には…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($8617A)
+When [WORD2]'s[LR]having a hard[LR]time…[LR]<END>
+
+//[WORD2]が [WORD4]して なぐさめてあげる[NYA]！[LR]
+#FIXEDLENGTH(40,0)
+#JMP($8619B)
+[WORD2] will [WORD4] to[LR]comfort you, [NYA]![LR]<END>
+
+//泣きたい夜には いっしょに…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($861CE)
+On nights you[LR]want to cry,[LR]together…[LR]<END>
+
+//人間に してくれる人に 会いに 行く時は…[LR]
+#FIXEDLENGTH(40,0)
+#JMP($8623C)
+When going to[LR]meet the[LR]person who'll[LR]make me[LR]human…[LR]<END>
+
+//やっぱ 手ぶらじゃ ダメだよね…[LR]
+#FIXEDLENGTH(31,0)
+#JMP($8626C)
+Showing up[LR]empty-[LR]handed won't[LR]do…[LR]<END>
+
+//[WORD0]とか 持ってかないと ダメか[NYA]〜[LR]
+#FIXEDLENGTH(37,0)
+#JMP($86296)
+Gotta bring[LR][WORD0] or[LR]something, [NYA]～[LR]<END>
+
+//[WORD1]の方が イイか[NYA]〜？
+#FIXEDLENGTH(25,0)
+#JMP($862C3)
+Is [WORD1] better,[LR][NYA]～?<END>
+
+//[WORD0]の方が
+#FIXEDLENGTH(11,0)
+#JMP($862DE)
+[WORD0] is better<END>
+
+//[WORD1]の方が
+#FIXEDLENGTH(11,0)
+#JMP($862EB)
+[WORD1] is better<END>
+
+//そっか！[LR]じゃあ [WORD2] 用意しなくっちゃ[NYA]〜[LR]
+#FIXEDLENGTH(44,0)
+#JMP($8631B)
+I see! Then I'd[LR]better get [WORD2][LR]ready, [NYA]～[LR]<END>
+
+//失礼の ないように しないと[NYA]！[LR]
+#FIXEDLENGTH(32,0)
+#JMP($86352)
+I must not be[LR]rude, [NYA]![LR]<END>
+
+//[WORD2]の キライな人って どんな人？
+#FIXEDLENGTH(33,0)
+#JMP($86391)
+What kind of[LR]person does[LR][WORD2] dislike?<END>
+
+//一度 人間に なったら…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($863E3)
+Once I become[LR]human…[LR]<END>
+
+//ネコに もどれないのか[NYA]…？
+#FIXEDLENGTH(28,0)
+#JMP($86402)
+can't I go[LR]back to a cat,[LR][NYA]…?<END>
+
+//もし [WORD1]みたいな人に なっちゃったら…[LR]
+#FIXEDLENGTH(40,0)
+#JMP($86439)
+If I turned into[LR]someone like[LR][WORD1]…[LR]<END>
+
+//ちょっとイヤ…[LR]
+#FIXEDLENGTH(15,0)
+#JMP($86469)
+That'd be a[LR]bit[LR]unpleasant…[LR]<END>
+
+//やっぱり…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($86483)
+After all…[LR]<END>
+
+//もう一度 やり直せないと 困る[NYA]〜[LR]
+#FIXEDLENGTH(34,0)
+#JMP($86499)
+I'd be in[LR]trouble if I[LR]couldn't redo[LR]it, [NYA]～[LR]<END>
+
+//もし [WORD1]みたいな人に なっちゃったら…[LR]
+#FIXEDLENGTH(40,0)
+#JMP($864C7)
+If I turned into[LR]someone like[LR][WORD1]…[LR]<END>
+
+//どうしよう〜[LR]
+#FIXEDLENGTH(13,0)
+#JMP($864F7)
+What would I[LR]do～[LR]<END>
+
+//よーく 考えて 人間に ならないと 危険だ[NYA]〜[LR]
+#FIXEDLENGTH(44,0)
+#JMP($8650F)
+I should think[LR]carefully[LR]before[LR]becoming[LR]human, it's[LR]dangerous, [NYA]～[LR]<END>
+
+//もし…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($865B8)
+What if…[LR]<END>
+
+//急に 人間に なったら…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($865C1)
+I suddenly[LR]became[LR]human…[LR]<END>
+
+//[WORD2]は [WORD3]に 気が付かないか[NYA]…
+#FIXEDLENGTH(35,0)
+#JMP($865F3)
+Wouldn't [WORD2][LR]notice [WORD3], [NYA]…<END>
+
+//あ、そうだ！[LR]
+#FIXEDLENGTH(13,0)
+#JMP($86631)
+Oh, I know![LR]<END>
+
+//目印を 決めておくの[NYA]！[LR]
+#FIXEDLENGTH(25,0)
+#JMP($86649)
+Let's decide[LR]on a sign, [NYA]![LR]<END>
+
+//[WORD2]、 人間に なったら〜[LR]
+#FIXEDLENGTH(26,0)
+#JMP($86675)
+When [WORD2][LR]becomes[LR]human～[LR]<END>
+
+//黄色い [WORD1]を 身に付ける[NYA]！[LR]
+#FIXEDLENGTH(31,0)
+#JMP($86691)
+Wear a yellow[LR][WORD1], [NYA]![LR]<END>
+
+//覚えておいてね〜[LR]
+#FIXEDLENGTH(17,0)
+#JMP($866BB)
+Remember[LR]that～[LR]<END>
+
+//[WORD2]のコト、信じる[NYA]！[LR]
+#FIXEDLENGTH(25,0)
+#JMP($866F6)
+I'll believe in[LR][WORD2], [NYA]![LR]<END>
+
+//[WORD2]が [WORD1]を 身に付けて 全然 今とちがう 格好してても…[LR]
+#FIXEDLENGTH(58,0)
+#JMP($86722)
+Even if [WORD2][LR]wears [WORD1] and[LR]looks totally[LR]different…[LR]<END>
+
+//[WORD2]なら 気が付いて くれるよね！[LR]
+#FIXEDLENGTH(34,0)
+#JMP($8676C)
+[WORD2] will still[LR]notice me,[LR]right![LR]<END>
+
+//[WORD2]を イジメたりする イヤな人とか いる？
+#FIXEDLENGTH(42,0)
+#JMP($867AA)
+Are there[LR]mean people[LR]who bully [WORD2]?<END>
+
+//[WORD2]が 人間に なったら…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($86863)
+When [WORD2][LR]becomes[LR]human…[LR]<END>
+
+//[WORD2]の ピンチには かけつけて あげるね！
+#FIXEDLENGTH(40,0)
+#JMP($86887)
+I'll rush to help[LR]when [WORD2]'s in[LR]trouble!<END>
+
+//まかせて[NYA]！[LR]
+#FIXEDLENGTH(14,0)
+#JMP($868CA)
+Leave it to[LR]me, [NYA]![LR]<END>
+
+//どんな…？[LR]
+#FIXEDLENGTH(11,0)
+#JMP($868E4)
+What kind…?[LR]<END>
+
+//えっと、どんなだろう…？[LR]
+#FIXEDLENGTH(25,0)
+#JMP($868FA)
+Um, what kind[LR]could it be…?[LR]<END>
+
+//えーっと…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($8691E)
+Umm…[LR]<END>
+
+//もしも [WORD1]に イジメられたり〜[LR]
+#FIXEDLENGTH(32,0)
+#JMP($86934)
+If [WORD1] bullies[LR]you or[LR]something～[LR]<END>
+
+//もしも [WORD4]が 食べられなかったり〜[LR]
+#FIXEDLENGTH(36,0)
+#JMP($8695F)
+If you can't[LR]eat [WORD4] or[LR]something～[LR]<END>
+
+//そんな ピンチは [WORD2]に おまかせ[NYA]！[LR]
+#FIXEDLENGTH(38,0)
+#JMP($86996)
+Leave those[LR]troubles to[LR][WORD2], [NYA]![LR]<END>
+
+//人間に なった時の ために…[LR]
+#FIXEDLENGTH(27,0)
+#JMP($869FA)
+For when I[LR]become[LR]human…[LR]<END>
+
+//今の 思い出を タイムカプセルに 入れて 残しておくの[NYA]！
+#FIXEDLENGTH(55,0)
+#JMP($86A20)
+I'll put our[LR]current[LR]memories in a[LR]time capsule, [NYA]!<END>
+
+//お気に入りの [WORD0]と…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($86A6A)
+Your favorite[LR][WORD0] and…[LR]<END>
+
+//おいしかった [WORD1]を…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($86A83)
+that tasty[LR][WORD1]…[LR]<END>
+
+//10年後の 自分に とどけるの[NYA]！[LR]
+#FIXEDLENGTH(32,0)
+#JMP($86AA5)
+and send them[LR]to myself in 10[LR]years, [NYA]![LR]<END>
+
+//人間に なる時って…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($86B4D)
+When I become[LR]human…[LR]<END>
+
+//美容室みたいに こんな顔に して下さい！[LR]
+#FIXEDLENGTH(39,0)
+#JMP($86B6C)
+Can I order[LR]like at a salon,[LR]"Give me this[LR]face, please!"[LR]<END>
+
+//って 注文できるのか[NYA]〜？
+#FIXEDLENGTH(26,0)
+#JMP($86B9B)
+I wonder,[LR][NYA]～?<END>
+
+//[WORD1]みたいな顔が イイか[NYA]〜[LR]
+#FIXEDLENGTH(30,0)
+#JMP($86BC8)
+A face like[LR][WORD1] would be[LR]good, [NYA]～[LR]<END>
+
+//それとも [WORD3]が イイか[NYA]〜[LR]
+#FIXEDLENGTH(29,0)
+#JMP($86BF1)
+Or [WORD3] would[LR]be good, [NYA]～[LR]<END>
+
+//[WORD1]の方がイイな
+#FIXEDLENGTH(17,0)
+#JMP($86C10)
+[WORD1] is better<END>
+
+//[WORD3]の方がイイな
+#FIXEDLENGTH(17,0)
+#JMP($86C23)
+[WORD3] is better<END>
+
+//うーんと…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($86C3F)
+Hmm…[LR]<END>
+
+//やっぱり…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($86C4C)
+After all…[LR]<END>
+
+//そしたら ふたりで [VAR4]に 見えるかも[NYA]！[LR]
+#FIXEDLENGTH(40,0)
+#JMP($86C96)
+Then the two[LR]of us might[LR]look like [VAR4], [NYA]![LR]<END>
+
+//人間に なったあと…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($86D68)
+After I[LR]become[LR]human…[LR]<END>
+
+//[WORD7]に 会いに 戻ってくる時の ために…[LR]
+#FIXEDLENGTH(39,0)
+#JMP($86D8F)
+In case I come[LR]back to see[LR][WORD7]…[LR]<END>
+
+//合い言葉を かんがえた[NYA]！
+#FIXEDLENGTH(26,0)
+#JMP($86DBE)
+I thought up a[LR]password, [NYA]!<END>
+
+//[WORD7]が…[LR]「[VAR5]」って言ったら〜[LR]
+#FIXEDLENGTH(32,0)
+#JMP($86DF3)
+When [WORD7]…[LR]says "[VAR5]"～[LR]<END>
+
+//[WORD7]は…[LR]「[VAR6]」って答えて[NYA]！
+#FIXEDLENGTH(32,0)
+#JMP($86E23)
+[WORD7] answers…[LR]"[VAR6]", [NYA]!<END>
+
+//それじゃ ちょっと 練習しておく[NYA]！[LR]
+#FIXEDLENGTH(36,0)
+#JMP($86E63)
+Then let's[LR]practice a bit,[LR][NYA]![LR]<END>
+
+//「[VAR5]」！
+#FIXEDLENGTH(9,0)
+#JMP($86E92)
+"[VAR5]"!<END>
+
+//これなら いつ人間に なっても 心配ない[NYA]〜[LR]
+#FIXEDLENGTH(43,0)
+#JMP($86ED7)
+With this I[LR]won't worry[LR]whenever I[LR]become[LR]human, [NYA]～[LR]<END>
+
+//ほひゃあ!?[LR]
+#FIXEDLENGTH(11,0)
+#JMP($86F0E)
+Whoa!?[LR]<END>
+
+//もー ちがう[NYA]！[LR]
+#FIXEDLENGTH(17,0)
+#JMP($86F24)
+No, that's[LR]wrong, [NYA]![LR]<END>
+
+//これじゃ 心配で 人間に なれないの[NYA]！[LR]
+#FIXEDLENGTH(39,0)
+#JMP($86F40)
+I'd worry too[LR]much to[LR]become[LR]human, [NYA]![LR]<END>
+
+//人間に なりに 行く時って…[LR]
+#FIXEDLENGTH(27,0)
+#JMP($86FAD)
+When I go to[LR]become[LR]human…[LR]<END>
+
+//日帰りなのか[NYA]？[LR]それとも お泊りするのか[NYA]？
+#FIXEDLENGTH(46,0)
+#JMP($86FD3)
+Is it a day[LR]trip, [NYA]? Or do I[LR]stay over, [NYA]?<END>
+
+//え〜 それじゃあ…[LR]
+#FIXEDLENGTH(18,0)
+#JMP($87014)
+Ehh, then…[LR]<END>
+
+//何を 用意してけば イイのか[NYA]〜？[LR]
+#FIXEDLENGTH(34,0)
+#JMP($87031)
+What should I[LR]get ready, [NYA]～?[LR]<END>
+
+//[WORD0]は 無いと困るよ[NYA]…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($8705E)
+I can't do[LR]without [WORD0], [NYA]…[LR]<END>
+
+//[WORD1]は 借りれるのか[NYA]…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($8707A)
+Can I borrow[LR][WORD1], [NYA]…[LR]<END>
+
+//うにゃ〜[LR]心配だ[NYA]〜[LR]
+#FIXEDLENGTH(21,0)
+#JMP($8709F)
+Mmya～[LR]I'm worried,[LR][NYA]～[LR]<END>
+
+//忘れ物して 人間に なれなかったりしたら…[LR]
+#FIXEDLENGTH(41,0)
+#JMP($870BF)
+If I forget[LR]something and[LR]can't become[LR]human…[LR]<END>
+
+//どうしよ〜！
+#FIXEDLENGTH(12,0)
+#JMP($870F0)
+What do I do～!<END>
+
+//うん…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($87117)
+Yeah…[LR]<END>
+
+//とりあえず [WORD0]も [WORD1]も 全部 持ってってみる[NYA]…[LR]
+#FIXEDLENGTH(52,0)
+#JMP($87129)
+For now, I'll[LR]bring [WORD0] and[LR][WORD1],[LR]everything, [NYA]…[LR]<END>
+
+//そっか…[LR]
+#FIXEDLENGTH(9,0)
+#JMP($87169)
+I see…[LR]<END>
+
+//そうだよね！[LR]人間は みんな ハダカで 生まれるんだもん[NYA]！[LR]
+#FIXEDLENGTH(58,0)
+#JMP($8717D)
+Right! Humans[LR]are all born[LR]naked, [NYA]![LR]<END>
+
+//人間に なるのは ユメなんだけど…[LR]
+#FIXEDLENGTH(33,0)
+#JMP($871DD)
+Becoming[LR]human is my[LR]dream, but…[LR]<END>
+
+//やっぱり 少し 不安なの[NYA]…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($87209)
+I'm still a bit[LR]anxious, [NYA]…[LR]<END>
+
+//このまま 時間が止まれば…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($87230)
+If time just[LR]stopped like[LR]this…[LR]<END>
+
+//って思う時も ある[NYA]…
+#FIXEDLENGTH(22,0)
+#JMP($87252)
+I sometimes[LR]think that, [NYA]…<END>
+
+//そしたら ずーっと [WORD1]と いっしょだけど…[LR]
+#FIXEDLENGTH(43,0)
+#JMP($8728B)
+Then I'd be[LR]with [WORD1][LR]forever, but…[LR]<END>
+
+//ずーっと いっしょに [WORD0]とか できるけど…[LR]
+#FIXEDLENGTH(43,0)
+#JMP($872C1)
+We could[LR][WORD0] together[LR]forever, but…[LR]<END>
+
+//やっぱ そんなの ダメだよね…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($872F7)
+That wouldn't[LR]do after all…[LR]<END>
+
+//[WORD1]、 ダメなネコに なっちゃう[NYA]…[LR]
+#FIXEDLENGTH(37,0)
+#JMP($8731E)
+[WORD1] would[LR]become a[LR]useless cat, [NYA]…[LR]<END>
+
+//そうだよね…[LR]
+#FIXEDLENGTH(13,0)
+#JMP($8734F)
+That's right…[LR]<END>
+
+//ずーっと [WORD1]と いっしょに…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($8736F)
+Forever with[LR][WORD1]…[LR]<END>
+
+//ずーっと いっしょに [WORD0]とか できたら いいケド…[LR]
+#FIXEDLENGTH(50,0)
+#JMP($87395)
+It'd be nice to[LR][WORD0] together[LR]forever, but…[LR]<END>
+
+//そんなの ダメだよね…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($873D2)
+That wouldn't[LR]do…[LR]<END>
+
+//やっぱ なんか ちがうの[NYA]…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($873EA)
+It's just not[LR]right, [NYA]…[LR]<END>
+
+//がんばらなくっちゃ！[LR]
+#FIXEDLENGTH(21,0)
+#JMP($87411)
+I have to try[LR]harder![LR]<END>
+
+//人間に してくれる人に 会いに 行く前には…[LR]
+#FIXEDLENGTH(42,0)
+#JMP($8744F)
+Before[LR]meeting the[LR]person who'll[LR]make me[LR]human…[LR]<END>
+
+//[WORD0]とか よく洗っとかないと[NYA]！
+#FIXEDLENGTH(33,0)
+#JMP($87481)
+I should wash[LR][WORD0] well, [NYA]!<END>
+
+//よごれた [WORD0]のまま 人間に なったら…[LR]
+#FIXEDLENGTH(39,0)
+#JMP($874B5)
+If I became[LR]human with[LR]dirty [WORD0]…[LR]<END>
+
+//[WORD3]と 出会ってから…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($87547)
+Since I met[LR][WORD3]…[LR]<END>
+
+//もう [VAR0]日ぐらい たつの[NYA]…
+#FIXEDLENGTH(28,0)
+#JMP($87566)
+It's been[LR]about [VAR0] days, [NYA]…<END>
+
+//もう [VAR0]日か…
+#FIXEDLENGTH(14,0)
+#JMP($87588)
+It's already[LR][VAR0] days…<END>
+
+//どうかな？[LR]どうかな？[LR]
+#FIXEDLENGTH(22,0)
+#JMP($875A1)
+How about[LR]now? How[LR]about now?[LR]<END>
+
+//[WORD3]、 少しは人間に なれそう？
+#FIXEDLENGTH(31,0)
+#JMP($875C7)
+[WORD3], do I seem[LR]more human[LR]now?<END>
+
+//もう ひとりで…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($87601)
+I can already…[LR]by myself…[LR]<END>
+
+//[WORD1]も [WORD2]も できるもん[NYA]！[LR]
+#FIXEDLENGTH(32,0)
+#JMP($87619)
+do [WORD1] and[LR][WORD2], [NYA]![LR]<END>
+
+//もー[LR][WORD3]の イジワルは…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($87650)
+Hey, [WORD3]'s[LR]teasing again…[LR]<END>
+
+//[VAR0]日 たっても 変わらない[NYA]！[LR]
+#FIXEDLENGTH(31,0)
+#JMP($87672)
+Even after [VAR0][LR]days nothing[LR]changes, [NYA]![LR]<END>
+
+//もう ひとりで…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($8769C)
+I can already…[LR]by myself…[LR]<END>
+
+//[WORD1]も [WORD2]も できるんだからね！[LR]
+#FIXEDLENGTH(35,0)
+#JMP($876AE)
+do [WORD1] and[LR][WORD2] too![LR]<END>
+
+//これも みんな [WORD3]の おかげ[NYA]！[LR]
+#FIXEDLENGTH(34,0)
+#JMP($876E4)
+It's all thanks[LR]to [WORD3], [NYA]![LR]<END>
+
+//忘れっぽい [WORD5]でも…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($877B2)
+Even a[LR]forgetful [WORD5]…[LR]<END>
+
+//[WORD5]との 思い出は 忘れないの[NYA]
+#FIXEDLENGTH(32,0)
+#JMP($877D3)
+won't forget[LR]memories with[LR][WORD5], [NYA]<END>
+
+//[WORD1]も…[LR]
+#FIXEDLENGTH(10,0)
+#JMP($87806)
+[WORD1] too…[LR]<END>
+
+//[WORD3]も…[LR]
+#FIXEDLENGTH(10,0)
+#JMP($87812)
+[WORD3] too…[LR]<END>
+
+//[WORD5]に おそわった コトバは…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($8782F)
+The words [WORD5][LR]taught me…[LR]<END>
+
+//もう [WORD1]と会って [VAR0]日も たつから…[LR]
+#FIXEDLENGTH(38,0)
+#JMP($878CE)
+It's been [VAR0] days[LR]since I met[LR][WORD1], so…[LR]<END>
+
+//泣き虫は 卒業しようと 思ったのに…[LR]
+#FIXEDLENGTH(35,0)
+#JMP($878F6)
+I thought I'd[LR]graduated[LR]from being a[LR]crybaby…[LR]<END>
+
+//お空を見上げてると…[LR]
+#FIXEDLENGTH(21,0)
+#JMP($87924)
+When I look up[LR]at the sky…[LR]<END>
+
+//ナミダが 出てきちゃうの[NYA]〜
+#FIXEDLENGTH(28,0)
+#JMP($8793B)
+tears come[LR]out, [NYA]～<END>
+
+//こんなんじゃ お空の パパと ママにも 笑われちゃう[NYA]…
+#FIXEDLENGTH(53,0)
+#JMP($87962)
+At this rate[LR]even Mom and[LR]Dad in the sky[LR]will laugh, [NYA]…<END>
+
+//ありがと[NYA][LR]
+#FIXEDLENGTH(12,0)
+#JMP($879A8)
+Thanks, [NYA][LR]<END>
+
+//元気 出さなくっちゃ[NYA]！[LR]
+#FIXEDLENGTH(25,0)
+#JMP($879BF)
+I have to[LR]cheer up, [NYA]![LR]<END>
+
+//もう [WORD1]に 心配 かけられないもん[NYA]！[LR]
+#FIXEDLENGTH(40,0)
+#JMP($879E2)
+I can't worry[LR][WORD1] anymore, [NYA]![LR]<END>
+
+//そうだね、こんなんじゃ ダメだよね…[LR]
+#FIXEDLENGTH(36,0)
+#JMP($87A16)
+You're right, I[LR]can't stay like[LR]this…[LR]<END>
+
+//もう [WORD1]に 甘えるコトも 出来ないもん[NYA]…[LR]
+#FIXEDLENGTH(44,0)
+#JMP($87A4D)
+I can't lean on[LR][WORD1] anymore,[LR][NYA]…[LR]<END>
+
+//がんばる[NYA]！[LR]
+#FIXEDLENGTH(14,0)
+#JMP($87A84)
+I'll do my best,[LR][NYA]![LR]<END>
+
+//さっき お空を見てたらね〜[LR]
+#FIXEDLENGTH(26,0)
+#JMP($87AD0)
+I was looking[LR]at the sky[LR]just now～[LR]<END>
+
+//[WORD0]の形した雲が あった[NYA]！
+#FIXEDLENGTH(29,0)
+#JMP($87AF5)
+There was a[LR]cloud shaped[LR]like [WORD0], [NYA]!<END>
+
+//[WORD0]の形？
+#FIXEDLENGTH(11,0)
+#JMP($87B14)
+Shaped like [WORD0]?<END>
+
+//[WORD1]の形した雲も 見た[NYA]！
+#FIXEDLENGTH(27,0)
+#JMP($87B2E)
+I saw a cloud[LR]shaped like[LR][WORD1] too, [NYA]!<END>
+
+//[WORD1]の形？
+#FIXEDLENGTH(11,0)
+#JMP($87B4B)
+Shaped like [WORD1]?<END>
+
+//空は広いから…[LR]
+#FIXEDLENGTH(15,0)
+#JMP($87B65)
+The sky is[LR]wide…[LR]<END>
+
+//探せば [WORD2]の顔に 見える雲とか〜[LR]
+#FIXEDLENGTH(34,0)
+#JMP($87B87)
+If you look,[LR]you might find[LR]clouds like[LR][WORD2]'s face～[LR]<END>
+
+//[WORD2]、 ソックリの 雲とか どこかに あるかも[NYA]！
+#FIXEDLENGTH(48,0)
+#JMP($87BB3)
+There might[LR]be a cloud[LR]that looks[LR]just like [WORD2][LR]somewhere, [NYA]!<END>
+
+//どんなに遠く はなれても…[LR]
+#FIXEDLENGTH(26,0)
+#JMP($87BF6)
+No matter how[LR]far apart we[LR]are…[LR]<END>
+
+//ふたりで 同じ雲を 見れるよね！[LR]
+#FIXEDLENGTH(31,0)
+#JMP($87C12)
+We can look at[LR]the same[LR]clouds, right![LR]<END>
+
+//空は つながってるから…[LR]
+#FIXEDLENGTH(24,0)
+#JMP($87C3C)
+The sky is[LR]connected…[LR]<END>
+
+//どこでも いっしょだよね！[LR]
+#FIXEDLENGTH(26,0)
+#JMP($87C5C)
+We're[LR]together[LR]everywhere,[LR]right![LR]<END>
+
+//[WORD2]、元気？
+#FIXEDLENGTH(13,0)
+#JMP($87CBC)
+[WORD2], are you OK?<END>
+
+//ホッ、安心[NYA][LR]
+#FIXEDLENGTH(14,0)
+#JMP($87CE4)
+Phew, what a[LR]relief, [NYA][LR]<END>

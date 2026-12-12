@@ -1,0 +1,1167 @@
+// Batch 15: prompts and fragments missed by earlier scans
+// Draft machine translation, unreviewed.
+
+//好きな 有名人の お名前 おしえて〜？
+#FIXEDLENGTH(35,0)
+#JMP($17BC2)
+Name a celebrity you like～?<END>
+
+//誰に たのめば イイのか[NYA]〜[LR]
+#FIXEDLENGTH(29,0)
+#JMP($184CA)
+Who should I ask, [NYA]～[LR]<END>
+
+//また 明日 [WORD3]しましょ�@[LR]
+#FIXEDLENGTH(26,0)
+#JMP($1BF06)
+Let's [WORD3] again tomorrow～[LR]<END>
+
+//誰か 好きな有名人 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($1F6D1)
+Tell me a celebrity you like～<END>
+
+//人が いっぱい 集まったら どんなコト するの？
+#FIXEDLENGTH(44,0)
+#JMP($202E4)
+What do people do when lots of them gather?<END>
+
+//テレビに よく出てる ゆうめい人って だぁれ？
+#FIXEDLENGTH(43,0)
+#JMP($20E69)
+Who's a celebrity who's on TV a lot?<END>
+
+//「人間らしい」するコトって なぁに？
+#FIXEDLENGTH(35,0)
+#JMP($21E2E)
+What does "human-like" stuff mean?<END>
+
+//燃えないゴミって どんなゴミを 捨てるの？
+#FIXEDLENGTH(40,0)
+#JMP($22913)
+What kind of trash goes in non-burnables?<END>
+
+//オトナっぽい 食べモノとか 飲みモノって、どんなのが あるの？
+#FIXEDLENGTH(59,0)
+#JMP($231CB)
+What are some grown-up foods and drinks?<END>
+
+//キライな人って どんな人のコト？
+#FIXEDLENGTH(31,0)
+#JMP($2371A)
+What kind of person do you dislike?<END>
+
+//キライな人って どんな人のコト？
+#FIXEDLENGTH(31,0)
+#JMP($4DED0)
+What kind of person do you dislike?<END>
+
+//オトナっぽい体って、どの辺の 体のコト？
+#FIXEDLENGTH(39,0)
+#JMP($23B2B)
+Which part of the body is grown-up?<END>
+
+//人間は どんな病気に かかるの？
+#FIXEDLENGTH(30,0)
+#JMP($23CDC)
+What illnesses do humans get?<END>
+
+//って 感じがした[NYA]�@
+#FIXEDLENGTH(20,0)
+#JMP($242F1)
+It felt like that, [NYA]～<END>
+
+//100万円 あったら、何が買いたい？
+#FIXEDLENGTH(32,0)
+#JMP($2452B)
+What would you buy with a million yen?<END>
+
+//思い出、というか 切ない感じが しちゃうモノって なぁに？
+#FIXEDLENGTH(55,0)
+#JMP($24624)
+What's something that feels nostalgic and bittersweet?<END>
+
+//テレビに よく出てる 有名人って だぁれ？
+#FIXEDLENGTH(39,0)
+#JMP($247AB)
+Who's a celebrity on TV a lot?<END>
+
+//さっき [WORD1] しちゃった�@
+#FIXEDLENGTH(25,0)
+#JMP($249E0)
+I just [WORD1]ed a moment ago～<END>
+
+//好きで 好きで、疲れるまで しちゃうコトって なんかある？
+#FIXEDLENGTH(55,0)
+#JMP($2508F)
+What do you do until you're worn out because you love it?<END>
+
+//テレビは どんな番組を よく見るの？
+#FIXEDLENGTH(34,0)
+#JMP($252DD)
+What TV shows do you watch a lot?<END>
+
+//オトナっぽい お仕事って、なにか[NYA]？
+#FIXEDLENGTH(36,0)
+#JMP($26DA0)
+What's a grown-up job, [NYA]?<END>
+
+//デートで するコトって、なんか[NYA]？
+#FIXEDLENGTH(34,0)
+#JMP($26FC0)
+What do you do on a date, [NYA]?<END>
+
+//オトナに なったら するコトって、なんか[NYA]？
+#FIXEDLENGTH(43,0)
+#JMP($27196)
+What do you do when you're grown up, [NYA]?<END>
+
+//人間が着る お洋服、って どんなのが あるの？
+#FIXEDLENGTH(43,0)
+#JMP($2757A)
+What kinds of clothes do humans wear?<END>
+
+//人間は どんなコトして 遊ぶの？
+#FIXEDLENGTH(30,0)
+#JMP($27B7E)
+How do humans play?<END>
+
+//人間の 世界には どんな 乗りモノが あるの？
+#FIXEDLENGTH(42,0)
+#JMP($2A8D9)
+What vehicles are in the human world?<END>
+
+//お日様の ニオイが するの[NYA]�@
+#FIXEDLENGTH(29,0)
+#JMP($2AF47)
+It smells like sunshine, [NYA]～<END>
+
+//エッチっぽい人 って だぁれ？
+#FIXEDLENGTH(28,0)
+#JMP($2B930)
+Who's a naughty person?<END>
+
+//ヒマが あると ついつい しちゃうコト って なぁに？
+#FIXEDLENGTH(49,0)
+#JMP($2BC68)
+What do you end up doing when you have free time?<END>
+
+//テレビ 見るなら どの番組が おすすめ？
+#FIXEDLENGTH(37,0)
+#JMP($2CC4D)
+Which TV show do you recommend?<END>
+
+//エッチなモノ って なぁに？
+#FIXEDLENGTH(26,0)
+#JMP($2D010)
+What's a naughty thing?<END>
+
+//好きで 好きで コーフン しちゃう…[LR]そんな するコト って なぁに？
+#FIXEDLENGTH(63,0)
+#JMP($2D216)
+What do you get excited and do all the time?[LR]<END>
+
+//ジャマなモノ って どんなモノ？
+#FIXEDLENGTH(30,0)
+#JMP($2DC0F)
+What's a nuisance?<END>
+
+//コドモが 買っちゃ イケナイ、エッチな モノって なぁに？
+#FIXEDLENGTH(54,0)
+#JMP($2EC4A)
+What naughty things can't kids buy?<END>
+
+//オトナが使う、オトナっぽいモノ って どんなモノ？
+#FIXEDLENGTH(48,0)
+#JMP($2EDC5)
+What grown-up things do adults use?<END>
+
+//人間の体で 大事なとこ って どこ？
+#FIXEDLENGTH(33,0)
+#JMP($303A3)
+Which part of the human body is important?<END>
+
+//人間の体で 大事なとこ って どこ？
+#FIXEDLENGTH(33,0)
+#JMP($30566)
+Which part of the human body is important?<END>
+
+//って 言われるように なりたい[NYA]�@
+#FIXEDLENGTH(33,0)
+#JMP($30BC7)
+I want to be told that, [NYA]～<END>
+
+//すごく 心が落ちつくの[NYA]�@
+#FIXEDLENGTH(26,0)
+#JMP($30D19)
+It calms my heart so much, [NYA]～<END>
+
+//人間の 病気って どんなのが あるの？
+#FIXEDLENGTH(35,0)
+#JMP($31510)
+What illnesses do humans have?<END>
+
+//人間の体の いろいろな 場所の呼び方、おしえて〜
+#FIXEDLENGTH(46,0)
+#JMP($31F2D)
+Tell me names for parts of the human body～<END>
+
+//栄養のある 食べモノか 飲みモノ おしえて〜
+#FIXEDLENGTH(41,0)
+#JMP($33058)
+Name a nutritious food or drink～<END>
+
+//一度 使ってみたい モノって なんか ある？
+#FIXEDLENGTH(40,0)
+#JMP($33713)
+What have you wanted to try using once?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($33B01)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($33C9E)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($347AF)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($34902)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($43CC5)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($46E04)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($4B23C)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($4CC05)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($4E3B8)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($64E80)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($6549C)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($65657)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($67A3F)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($7466D)
+What kinds of human clothes are there?<END>
+
+//オトナっぽい お洋服って どんなのか[NYA]？
+#FIXEDLENGTH(39,0)
+#JMP($3516C)
+What are grown-up clothes like, [NYA]?<END>
+
+//カワイイ お洋服って どんなのか[NYA]？
+#FIXEDLENGTH(35,0)
+#JMP($351C9)
+What are cute clothes like, [NYA]?<END>
+
+//外国って どんな国が あるの？
+#FIXEDLENGTH(28,0)
+#JMP($3694D)
+What countries are there abroad?<END>
+
+//外国って どんな国が あるの？
+#FIXEDLENGTH(28,0)
+#JMP($40E27)
+What countries are there abroad?<END>
+
+//外国って どんな国が あるの？
+#FIXEDLENGTH(28,0)
+#JMP($43B9E)
+What countries are there abroad?<END>
+
+//外国って どんな国が あるの？
+#FIXEDLENGTH(28,0)
+#JMP($5A367)
+What countries are there abroad?<END>
+
+//「なんでも してあげる」 って 言われたら 何を してもらいたい？
+#FIXEDLENGTH(61,0)
+#JMP($36AEB)
+If told "I'll do anything", what would you ask for?<END>
+
+//まず 最初に [WORD2]に [WORD1] してあげるね�@
+#FIXEDLENGTH(40,0)
+#JMP($36B92)
+First, I'll [WORD1] [WORD2], okay～<END>
+
+//人間の 体の中で 大事なとこ って ドコ？
+#FIXEDLENGTH(38,0)
+#JMP($36DD1)
+Which part inside the human body is important?<END>
+
+//都会って どこのコトを 言うの？
+#FIXEDLENGTH(30,0)
+#JMP($37888)
+What does "the city" mean?<END>
+
+//人から やられたら イヤなコト って どんなコト？
+#FIXEDLENGTH(46,0)
+#JMP($37B62)
+What do people do that you hate?<END>
+
+//人に してもらったら うれしいコト って どんなコト？
+#FIXEDLENGTH(50,0)
+#JMP($37F38)
+What do people do that makes you happy?<END>
+
+//１人目は ぜひ [WORD2]が いい[NYA]�@
+#FIXEDLENGTH(31,0)
+#JMP($3803C)
+I'd really like [WORD2] to be the first, [NYA]～<END>
+
+//遊びに 行くなら どこが イイ？
+#FIXEDLENGTH(29,0)
+#JMP($38101)
+Where would be good to go play?<END>
+
+//乗りモノの 中では 何が好き？
+#FIXEDLENGTH(28,0)
+#JMP($385C0)
+What vehicle do you like?<END>
+
+//人に されたら イヤなコト って なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($3884E)
+What do you hate being done to you?<END>
+
+//イヤだけど やれって 命令されるコト って なぁに？
+#FIXEDLENGTH(48,0)
+#JMP($38A01)
+What do you hate being ordered to do?<END>
+
+//好きな [VAR0]の人に してもらいたいコト って なぁに？
+#FIXEDLENGTH(49,0)
+#JMP($38BD1)
+What do you want a [VAR0] person you like to do for you?<END>
+
+//好きな [VAR0]の人に してあげたいコト って なぁに？
+#FIXEDLENGTH(47,0)
+#JMP($38D6B)
+What do you want to do for a [VAR0] person you like?<END>
+
+//いっしょに [WORD2]しようね�@
+#FIXEDLENGTH(26,0)
+#JMP($3994A)
+Let's [WORD2] together～<END>
+
+//芸能人って どんな人 知ってる？
+#FIXEDLENGTH(30,0)
+#JMP($39FA3)
+What kind of entertainers do you know?<END>
+
+//楽しみに してる テレビ番組 なんかある？
+#FIXEDLENGTH(39,0)
+#JMP($3A18D)
+What TV shows are you looking forward to?<END>
+
+//星空の下で [WORD0]しちゃった�@
+#FIXEDLENGTH(28,0)
+#JMP($3A533)
+[WORD0] under the starry sky～<END>
+
+//は 怒られるんだ[NYA]
+#FIXEDLENGTH(18,0)
+#JMP($3BE84)
+…gets scolded, [NYA]<END>
+
+//赤ちゃんの 名前を 考えてみた[NYA]�@
+#FIXEDLENGTH(33,0)
+#JMP($3DF82)
+I tried thinking of a baby's name, [NYA]～<END>
+
+//人に されたら うれしくなるコト って なぁに？
+#FIXEDLENGTH(44,0)
+#JMP($3E430)
+What makes you happy when it's done to you?<END>
+
+//人に してあげるコト って どんなコト？
+#FIXEDLENGTH(37,0)
+#JMP($40A3C)
+What do you do for others?<END>
+
+//人に してあげるコト って どんなコト？
+#FIXEDLENGTH(37,0)
+#JMP($40B4A)
+What do you do for others?<END>
+
+//誰か 知り合いの名前 おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($40F3E)
+Tell me the name of someone you know～<END>
+
+//学校の先生とか…[LR]そんな 感じの人 おしえて〜
+#FIXEDLENGTH(43,0)
+#JMP($412DB)
+Like a school teacher…[LR]someone like that～<END>
+
+//好きな男の人 おしえて〜
+#FIXEDLENGTH(23,0)
+#JMP($417FF)
+Tell me a man you like～<END>
+
+//好きな女の人 おしえて〜
+#FIXEDLENGTH(23,0)
+#JMP($4184A)
+Tell me a woman you like～<END>
+
+//好きな 食べモノ おしえて〜
+#FIXEDLENGTH(26,0)
+#JMP($419F0)
+Tell me a food you like～<END>
+
+//有名な地名って どこか[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($42662)
+What's a famous place name?<END>
+
+//ケガしたら 痛いとこ って 体のドコ？
+#FIXEDLENGTH(35,0)
+#JMP($43849)
+Which part of the body hurts when injured?<END>
+
+//乗りモノとか ロボットとか…[LR]人間が 乗るモノ おしえて〜
+#FIXEDLENGTH(54,0)
+#JMP($43E46)
+Vehicles, robots…[LR]tell me something humans ride～<END>
+
+//人間の お仕事って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($45183)
+What kinds of human jobs are there?<END>
+
+//人間の お仕事って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($49931)
+What kinds of human jobs are there?<END>
+
+//人間の お仕事って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($4C165)
+What kinds of human jobs are there?<END>
+
+//人間の お仕事って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($4CE4C)
+What kinds of human jobs are there?<END>
+
+//人間の お仕事って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($4D0D0)
+What kinds of human jobs are there?<END>
+
+//人間の お仕事って どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($54213)
+What kinds of human jobs are there?<END>
+
+//好きな人に なでなで してもらうなら、体のドコが いい？
+#FIXEDLENGTH(53,0)
+#JMP($45A74)
+Where on your body do you like being petted by someone you like?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($464AF)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($4E2F1)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($50276)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($51BBD)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($6FE07)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($71F78)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($7212D)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($722FA)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($7245F)
+What kind of person do you dislike?<END>
+
+//キライな 人って どんな人？
+#FIXEDLENGTH(26,0)
+#JMP($72729)
+What kind of person do you dislike?<END>
+
+//マンガとか アニメの中に 出てくる人、おしえて〜
+#FIXEDLENGTH(46,0)
+#JMP($4A71E)
+Tell me characters from manga or anime～<END>
+
+//マンガとか アニメの中に 出てくる人、おしえて〜
+#FIXEDLENGTH(46,0)
+#JMP($4A822)
+Tell me characters from manga or anime～<END>
+
+//誰でも イイから 人の名前 おしえて〜
+#FIXEDLENGTH(35,0)
+#JMP($4AA39)
+Tell me anyone's name, whoever～<END>
+
+//誰でも イイから 人の名前 おしえて〜
+#FIXEDLENGTH(35,0)
+#JMP($4AD2C)
+Tell me anyone's name, whoever～<END>
+
+//誰でも イイから 好きな人の 名前 おしえて〜？
+#FIXEDLENGTH(44,0)
+#JMP($4B081)
+Tell me the name of someone you like, anyone～?<END>
+
+//人間の お仕事って 何があるの？
+#FIXEDLENGTH(30,0)
+#JMP($4B7E7)
+What jobs do humans have?<END>
+
+//テレビとか 映画とか なんか 見るモノ おしえて〜？
+#FIXEDLENGTH(48,0)
+#JMP($4F07D)
+Tell me something to watch, like TV or movies～?<END>
+
+//技って 言ったら どんな技が あるか[NYA]？
+#FIXEDLENGTH(38,0)
+#JMP($50FC7)
+What "moves" are there, [NYA]?<END>
+
+//１度 やったら、クセに なっちゃうコト って、どんなコト？
+#FIXEDLENGTH(55,0)
+#JMP($52283)
+What do you do once and get hooked on?<END>
+
+//田舎 って どんな 場所のコト？
+#FIXEDLENGTH(29,0)
+#JMP($52406)
+What kind of place is the countryside?<END>
+
+//テレビに 出てる 有名人 って だぁれ？
+#FIXEDLENGTH(36,0)
+#JMP($525A9)
+Who's a celebrity on TV?<END>
+
+//アセを いっぱい かくような スポーツ って なぁに？
+#FIXEDLENGTH(49,0)
+#JMP($52752)
+What sport makes you sweat a lot?<END>
+
+//人間の お洋服って、どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($530AC)
+What kinds of human clothes are there?<END>
+
+//クセに なっちゃうコト、って なぁに？
+#FIXEDLENGTH(36,0)
+#JMP($537B0)
+What do you get hooked on?<END>
+
+//いつも ハダカに [WORD3]を 付けてるだけ なんだって�@
+#FIXEDLENGTH(49,0)
+#JMP($550A5)
+They say they wear only [WORD3] and nothing else～<END>
+
+//写真の [WORD3]に キスしたり してるのか[NYA]�@
+#FIXEDLENGTH(41,0)
+#JMP($559EE)
+Do they kiss the [WORD3] in the photo, [NYA]～?<END>
+
+//ステキな お仕事って なぁに？
+#FIXEDLENGTH(28,0)
+#JMP($58AF5)
+What's a wonderful job?<END>
+
+//ステキな お仕事って なぁに？
+#FIXEDLENGTH(28,0)
+#JMP($58C36)
+What's a wonderful job?<END>
+
+//テレビに 出たりする 有名な人って だぁれ？
+#FIXEDLENGTH(41,0)
+#JMP($59164)
+Who's a famous person who appears on TV?<END>
+
+//人間の体のコト 知りたい[NYA]〜[LR]どこか 体の一部 おしえて〜
+#FIXEDLENGTH(55,0)
+#JMP($5969F)
+I want to know about the human body, [NYA]～[LR]Tell me a body part～<END>
+
+//世の中には どんな職業が あるの？
+#FIXEDLENGTH(32,0)
+#JMP($5B36C)
+What jobs are there in the world?<END>
+
+//なんか やりたいコト おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($5BA54)
+Tell me something you want to do～<END>
+
+//恋をすると キレイに なるの[NYA]�@
+#FIXEDLENGTH(31,0)
+#JMP($5BC40)
+Falling in love makes you pretty, [NYA]～<END>
+
+//エッチな人 って どんな人のコト？
+#FIXEDLENGTH(32,0)
+#JMP($5BE67)
+What kind of person is naughty?<END>
+
+//好きな人に されたい コトって なぁに？
+#FIXEDLENGTH(37,0)
+#JMP($5CF1F)
+What do you want someone you like to do to you?<END>
+
+//好きな人に してあげたい コトって なぁに？
+#FIXEDLENGTH(41,0)
+#JMP($5D0BD)
+What do you want to do for someone you like?<END>
+
+//きっと どこかで [WORD2]が ホレてるの[NYA]�@
+#FIXEDLENGTH(39,0)
+#JMP($5D2E2)
+Surely somewhere, [WORD2] is head over heels, [NYA]～<END>
+
+//好きな人の [WORD1]に もたれて 休むのって ステキだよね�@
+#FIXEDLENGTH(53,0)
+#JMP($5DB85)
+Resting on your loved one's [WORD1] is lovely～<END>
+
+//遊びに 行きたい 場所って どこか[NYA]？
+#FIXEDLENGTH(36,0)
+#JMP($5E5DD)
+Where do you want to go play?<END>
+
+//どんな 映画が おすすめか[NYA]？
+#FIXEDLENGTH(29,0)
+#JMP($5EC19)
+What movie do you recommend, [NYA]?<END>
+
+//映画を見るの[NYA]�@
+#FIXEDLENGTH(17,0)
+#JMP($5EC7F)
+Watching a movie, [NYA]～<END>
+
+//乗りモノとか ロボットとか…[LR]人間の 乗りモノって どんなのが あるの？
+#FIXEDLENGTH(67,0)
+#JMP($5EF83)
+Vehicles, robots…[LR]what vehicles do humans have?<END>
+
+//ケッコンしたら いっぱい キスするの[NYA]�@
+#FIXEDLENGTH(39,0)
+#JMP($5F81F)
+Once married, we'll kiss lots, [NYA]～<END>
+
+//ケッコンしたら [WORD1]に お家を たてるの[NYA]�@
+#FIXEDLENGTH(43,0)
+#JMP($5FA94)
+Once married, we'll build a house in [WORD1], [NYA]～<END>
+
+//ケッコンしたら 家事は 分担するの[NYA]�@
+#FIXEDLENGTH(37,0)
+#JMP($5FFC6)
+Once married, we'll share the housework, [NYA]～<END>
+
+//カッコイイ人 って だぁれ？
+#FIXEDLENGTH(26,0)
+#JMP($607C2)
+Who's cool?<END>
+
+//カワイイ人 って だぁれ？
+#FIXEDLENGTH(24,0)
+#JMP($60908)
+Who's cute?<END>
+
+//デートで [WORD1]に 行くのが ユメなの�@
+#FIXEDLENGTH(36,0)
+#JMP($61257)
+My dream is a date in [WORD1]～<END>
+
+//好きな人に 手作りの [WORD0]を あげるの[NYA]�@
+#FIXEDLENGTH(41,0)
+#JMP($61ADB)
+I'll give my loved one handmade [WORD0], [NYA]～<END>
+
+//人間の お仕事って、どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($61E36)
+What kinds of human jobs are there?<END>
+
+//なかよしの [VAR0]トモダチ おしえて〜
+#FIXEDLENGTH(33,0)
+#JMP($62A70)
+Tell me a close [VAR0] friend～<END>
+
+//なんか してほしいコト ありますか[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($62E28)
+Is there anything you want me to do, [NYA]?<END>
+
+//「愛のコトバ」 って どんなセリフ？
+#FIXEDLENGTH(34,0)
+#JMP($63088)
+What are "words of love" like?<END>
+
+//アセを いっぱい かいちゃうコト って なぁに？
+#FIXEDLENGTH(44,0)
+#JMP($633D5)
+What makes you sweat a lot?<END>
+
+//人間の お洋服 って どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($636B3)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服 って どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($65EC5)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服 って どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($66614)
+What kinds of human clothes are there?<END>
+
+//人間の お洋服 って どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($66866)
+What kinds of human clothes are there?<END>
+
+//オトナっぽい 格好するには、何を 身に付ければ イイのか[NYA]？
+#FIXEDLENGTH(58,0)
+#JMP($641FA)
+What should I wear to look grown-up, [NYA]?<END>
+
+//オトナっぽい お仕事、って どんなの？
+#FIXEDLENGTH(36,0)
+#JMP($6426A)
+What's a grown-up job like?<END>
+
+//「色っぽいセリフ」 って どんなの？
+#FIXEDLENGTH(34,0)
+#JMP($6444D)
+What are "sexy lines" like?<END>
+
+//「色っぽいセリフ」 って どんなの？
+#FIXEDLENGTH(34,0)
+#JMP($66152)
+What are "sexy lines" like?<END>
+
+//「色っぽいセリフ」 って どんなの？
+#FIXEDLENGTH(34,0)
+#JMP($67861)
+What are "sexy lines" like?<END>
+
+//オトナに なったら するコト、って なぁに〜？
+#FIXEDLENGTH(43,0)
+#JMP($64722)
+What do you do when you grow up～?<END>
+
+//誰か 人の名前 おしえて〜
+#FIXEDLENGTH(24,0)
+#JMP($64828)
+Tell me someone's name～<END>
+
+//本を読むなら 何て本が イイか[NYA]？
+#FIXEDLENGTH(33,0)
+#JMP($6501A)
+What book should I read, [NYA]?<END>
+
+//本を読むなら 何て本が イイか[NYA]？
+#FIXEDLENGTH(33,0)
+#JMP($66522)
+What book should I read, [NYA]?<END>
+
+//オトナが するコト って なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($65B05)
+What do grown-ups do?<END>
+
+//オトナが するコト って なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($662A8)
+What do grown-ups do?<END>
+
+//オトナが 使うモノ って なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($65BD3)
+What do grown-ups use?<END>
+
+//オトナの 飲みモノ って なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($663C1)
+What do grown-ups drink?<END>
+
+//カワイイ お洋服 って どんなの？
+#FIXEDLENGTH(31,0)
+#JMP($66A1A)
+What are cute clothes like?<END>
+
+//セクシーな お洋服 って どんなの？
+#FIXEDLENGTH(33,0)
+#JMP($66A6F)
+What are sexy clothes like?<END>
+
+//人間の体で カワイイ部分 って どこか[NYA]？
+#FIXEDLENGTH(40,0)
+#JMP($670EC)
+Which cute part of the human body, [NYA]?<END>
+
+//好きな 有名人 おしえて〜
+#FIXEDLENGTH(24,0)
+#JMP($67D60)
+Tell me a celebrity you like～<END>
+
+//好きな 有名人って だぁれ？
+#FIXEDLENGTH(26,0)
+#JMP($68081)
+Who's a celebrity you like?<END>
+
+//カワイイ人 おしえて〜
+#FIXEDLENGTH(21,0)
+#JMP($681B6)
+Tell me a cute person～<END>
+
+//色っぽい人 おしえて〜
+#FIXEDLENGTH(21,0)
+#JMP($68201)
+Tell me a sexy person～<END>
+
+//デートで するコト おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($68847)
+Tell me what you do on a date～<END>
+
+//大声で さけぶなら 何て叫べば イイか[NYA]？
+#FIXEDLENGTH(40,0)
+#JMP($691F6)
+What should I shout, [NYA]?<END>
+
+//「技」って 言ったら なにか[NYA]？
+#FIXEDLENGTH(31,0)
+#JMP($6A229)
+What's a "move", [NYA]?<END>
+
+//電気を使うモノ って なぁに？
+#FIXEDLENGTH(28,0)
+#JMP($6A43F)
+What uses electricity?<END>
+
+//人間の病気 って どんなのが あるの？
+#FIXEDLENGTH(35,0)
+#JMP($6A53C)
+What kinds of human illnesses are there?<END>
+
+//エッチな感じの お洋服って なにか[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($6A9B2)
+What clothes feel naughty, [NYA]?<END>
+
+//なんだか キモチいいの[NYA]�@
+#FIXEDLENGTH(26,0)
+#JMP($6AD38)
+It feels kind of good, [NYA]～<END>
+
+//セクシーな人って だぁれ？
+#FIXEDLENGTH(25,0)
+#JMP($6AF60)
+Who's sexy?<END>
+
+//人間の 体の一部、なんか おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($6B04F)
+Tell me a body part～<END>
+
+//人間の お洋服って どんなのが あるの〜
+#FIXEDLENGTH(37,0)
+#JMP($6B3A8)
+What kinds of human clothes are there～<END>
+
+//一度 使ってみたいモノ って なんかある？
+#FIXEDLENGTH(39,0)
+#JMP($6B4A9)
+What have you wanted to use once?<END>
+
+//オトナに なったら できる 胸キュンなコト って どんなコト？
+#FIXEDLENGTH(57,0)
+#JMP($6B5EB)
+What heart-fluttering things can you do when grown up?<END>
+
+//人間の体のコト もっと 知りたい[NYA]〜[LR]なんか 体の一部 おしえて？
+#FIXEDLENGTH(62,0)
+#JMP($6B742)
+I want to know more about the human body, [NYA]～[LR]Tell me some body part?<END>
+
+//「技」って どんなのが あるの？
+#FIXEDLENGTH(30,0)
+#JMP($6F670)
+What kinds of "moves" are there?<END>
+
+//メンドくさいけど やらなきゃ いけないコト って なぁに？
+#FIXEDLENGTH(54,0)
+#JMP($6FBBD)
+What's something you have to do even if it's a hassle?<END>
+
+//スポーツって どんなのが あるの？
+#FIXEDLENGTH(32,0)
+#JMP($701D3)
+What sports are there?<END>
+
+//人間が 身に付けるモノって なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($72ED5)
+What do humans wear?<END>
+
+//誰か 有名人 おしえて〜
+#FIXEDLENGTH(22,0)
+#JMP($73423)
+Tell me a celebrity～<END>
+
+//誰か 有名人 おしえて〜
+#FIXEDLENGTH(22,0)
+#JMP($734E0)
+Tell me a celebrity～<END>
+
+//誰か 有名人 おしえて〜
+#FIXEDLENGTH(22,0)
+#JMP($735A4)
+Tell me a celebrity～<END>
+
+//誰か 有名人 おしえて〜
+#FIXEDLENGTH(22,0)
+#JMP($743B7)
+Tell me a celebrity～<END>
+
+//誰か 有名人 おしえて〜
+#FIXEDLENGTH(22,0)
+#JMP($7450F)
+Tell me a celebrity～<END>
+
+//誰か 有名人 おしえて〜
+#FIXEDLENGTH(22,0)
+#JMP($74623)
+Tell me a celebrity～<END>
+
+//なんか にぎやかで 楽しそうな 場所って どこか[NYA]？
+#FIXEDLENGTH(49,0)
+#JMP($7585E)
+Where's a lively, fun-looking place, [NYA]?<END>
+
+//なんか ロマンチックだ[NYA]�@
+#FIXEDLENGTH(26,0)
+#JMP($75B49)
+Kind of romantic, [NYA]～<END>
+
+//１度やると クセに なっちゃうような するコトって なぁに？
+#FIXEDLENGTH(56,0)
+#JMP($7655E)
+What do you do once and get hooked on?<END>
+
+//ただいま[NYA]�@
+#FIXEDLENGTH(13,0)
+#JMP($7C7CA)
+I'm home, [NYA]～<END>
+
+//なんだか 初めての [WORD0]って 感じで 胸キュン[NYA]�@[LR]
+#FIXEDLENGTH(49,0)
+#JMP($7DC30)
+Kind of a first-time [WORD0] feeling, [NYA] heart-flutter～[LR]<END>
+
+//人間と また出会えた ステキな日[NYA]�@
+#FIXEDLENGTH(35,0)
+#JMP($7DCCD)
+A wonderful day to meet a human again, [NYA]～<END>
+
+//今日は…[LR]バレンタインの日 [NYA]�@
+#FIXEDLENGTH(31,0)
+#JMP($7DE3D)
+Today is…[LR]Valentine's Day, [NYA]～<END>
+
+//今日は…[LR]おひなさまの日なの[NYA]�@
+#FIXEDLENGTH(32,0)
+#JMP($7DFFF)
+Today is…[LR]Girls' Day, [NYA]～<END>
+
+//今日は…[LR]ホワイトデーなの[NYA]�@
+#FIXEDLENGTH(30,0)
+#JMP($7E0C4)
+Today is…[LR]White Day, [NYA]～<END>
+
+//人間が着てる服には どんなのが あるの？
+#FIXEDLENGTH(38,0)
+#JMP($81318)
+What kinds of clothes do humans wear?<END>
+
+//今日も いちにち お疲れ様[NYA]�@
+#FIXEDLENGTH(29,0)
+#JMP($83AF6)
+Good work today too, [NYA]～<END>
+
+//朝まで [WORD2]と いっしょに いたい 気分[NYA]�@
+#FIXEDLENGTH(42,0)
+#JMP($843C4)
+I want to stay with [WORD2] until morning, [NYA]～<END>
+
+//人間っぽい 格好するには、何を 身に付ければ イイのか[NYA]？
+#FIXEDLENGTH(56,0)
+#JMP($8654F)
+What should I wear to look human, [NYA]?<END>
+
+//キライな 食べモノって なぁに？
+#FIXEDLENGTH(30,0)
+#JMP($8680A)
+What foods do you dislike?<END>
+
+//ユメの中でなら いつでも [WORD2] できるね�@
+#FIXEDLENGTH(40,0)
+#JMP($882D6)
+In dreams, we can [WORD2] anytime～<END>
+
+//ふつうに ネコとして [WORD2]と暮らすの�@[LR]
+#FIXEDLENGTH(38,0)
+#JMP($88535)
+Just living with [WORD2] as a cat～[LR]<END>
+
+//はーい[NYA]！
+#FIXEDLENGTH(12,0)
+#JMP($8929D)
+Okay, [NYA]!<END>
+
+//それじゃ[LR]めいし交換を[LR]始める[NYA]ー♪
+#FIXEDLENGTH(36,0)
+#JMP($8A04D)
+Alright then[LR]let's start[LR]trading cards, [NYA]♪<END>
+
+//それじゃ[LR]しりとりを[LR]始める[NYA]ー♪
+#FIXEDLENGTH(34,0)
+#JMP($8A084)
+Alright then[LR]let's start[LR]shiritori, [NYA]♪<END>
+
+//それじゃ[LR]プレゼントを[LR]えらぶ[NYA]ー♪
+#FIXEDLENGTH(36,0)
+#JMP($8A0B9)
+Alright then[LR]let's pick[LR]a present, [NYA]♪<END>
+
+//待ち合わせ中…
+#FIXEDLENGTH(15,0)
+#JMP($8A151)
+Waiting to meet…<END>
+
+//ヒマだ[NYA]〜[LR]ヒマだ[NYA]〜
+#FIXEDLENGTH(24,0)
+#JMP($8A275)
+Bored, [NYA]～[LR]bored, [NYA]～<END>
+
+//ヒマだ[NYA]〜[LR]ヒマだ[NYA]〜
+#FIXEDLENGTH(24,0)
+#JMP($8A4F4)
+Bored, [NYA]～[LR]bored, [NYA]～<END>
+
+//おそいニャ〜？
+#FIXEDLENGTH(15,0)
+#JMP($8A29A)
+You're late, [NYA]～?<END>
+
+//まだか[NYA]？[LR]まだか[NYA]？
+#FIXEDLENGTH(24,0)
+#JMP($8A2B6)
+Not yet, [NYA]?[LR]Not yet, [NYA]?<END>
+
+//まだか[NYA]？[LR]まだか[NYA]？
+#FIXEDLENGTH(24,0)
+#JMP($8A576)
+Not yet, [NYA]?[LR]Not yet, [NYA]?<END>
+
+//[LR]まだか[NYA]？
+#FIXEDLENGTH(13,0)
+#JMP($8A2C1)
+[LR]Not yet, [NYA]?<END>
+
+//[LR]まだか[NYA]？
+#FIXEDLENGTH(13,0)
+#JMP($8A581)
+[LR]Not yet, [NYA]?<END>
+
+//何が もらえるか[NYA]〜？
+#FIXEDLENGTH(23,0)
+#JMP($8A332)
+What will I get, [NYA]～?<END>
+
+//次の答え[LR]まだか[NYA]？
+#FIXEDLENGTH(21,0)
+#JMP($8A5BA)
+Next answer[LR]not yet, [NYA]?<END>
+
+//ふぅ、おもしろかった[NYA]
+#FIXEDLENGTH(24,0)
+#JMP($8AA7F)
+Phew, that was fun, [NYA]<END>
+
+//次は負けないの[NYA]！
+#FIXEDLENGTH(20,0)
+#JMP($8AAA5)
+Next time I won't lose, [NYA]!<END>

@@ -1,0 +1,1697 @@
+// Toro's reply choices and answer words in the string table (0x9E000-0x9EFAC).
+// Draft machine translation, unreviewed.
+
+//今、その時間？
+#FIXEDLENGTH(14,0)
+#JMP($9E004)
+Is it that time now?<END>
+
+//はら
+#FIXEDLENGTH(4,0)
+#JMP($9E013)
+Belly<END>
+
+//腹
+#FIXEDLENGTH(2,0)
+#JMP($9E018)
+Gut<END>
+
+//わかるね
+#FIXEDLENGTH(8,0)
+#JMP($9E01B)
+I get it<END>
+
+//ネコだもんね
+#FIXEDLENGTH(12,0)
+#JMP($9E024)
+You're a cat, after all<END>
+
+//必要ないんじゃ？
+#FIXEDLENGTH(16,0)
+#JMP($9E031)
+Isn't it unnecessary?<END>
+
+//忘れてる？
+#FIXEDLENGTH(10,0)
+#JMP($9E042)
+Forgot?<END>
+
+//何かあったの？
+#FIXEDLENGTH(14,0)
+#JMP($9E04D)
+Something happen?<END>
+
+//何かあるの？
+#FIXEDLENGTH(12,0)
+#JMP($9E05C)
+Is something up?<END>
+
+//行列かぁ
+#FIXEDLENGTH(8,0)
+#JMP($9E069)
+A line, huh<END>
+
+//並ぶの？
+#FIXEDLENGTH(8,0)
+#JMP($9E072)
+Waiting in line?<END>
+
+//ホットケーキ
+#FIXEDLENGTH(12,0)
+#JMP($9E07B)
+Pancakes<END>
+
+//食べる人もいるかも
+#FIXEDLENGTH(18,0)
+#JMP($9E088)
+Some might eat it<END>
+
+//普通は食べないよ
+#FIXEDLENGTH(16,0)
+#JMP($9E09B)
+Normally not eaten<END>
+
+//南極
+#FIXEDLENGTH(4,0)
+#JMP($9E0AC)
+Antarctica<END>
+
+//晴れ
+#FIXEDLENGTH(4,0)
+#JMP($9E0B1)
+Sunny<END>
+
+//くもり
+#FIXEDLENGTH(6,0)
+#JMP($9E0B6)
+Cloudy<END>
+
+//雨
+#FIXEDLENGTH(2,0)
+#JMP($9E0BD)
+Rain<END>
+
+//のち
+#FIXEDLENGTH(4,0)
+#JMP($9E0C0)
+Then<END>
+
+//時々
+#FIXEDLENGTH(4,0)
+#JMP($9E0C5)
+Sometimes<END>
+
+//一時
+#FIXEDLENGTH(4,0)
+#JMP($9E0CA)
+Briefly<END>
+
+//大型台風
+#FIXEDLENGTH(8,0)
+#JMP($9E0CF)
+Big typhoon<END>
+
+//大雪
+#FIXEDLENGTH(4,0)
+#JMP($9E0D8)
+Heavy snow<END>
+
+//津波
+#FIXEDLENGTH(4,0)
+#JMP($9E0DD)
+Tsunami<END>
+
+//先日
+#FIXEDLENGTH(4,0)
+#JMP($9E0E2)
+The other day<END>
+
+//本日
+#FIXEDLENGTH(4,0)
+#JMP($9E0E7)
+Today<END>
+
+//半分？
+#FIXEDLENGTH(6,0)
+#JMP($9E0EC)
+Half?<END>
+
+//１日に何度も？
+#FIXEDLENGTH(14,0)
+#JMP($9E0F3)
+Many times a day?<END>
+
+//考えた？
+#FIXEDLENGTH(8,0)
+#JMP($9E102)
+Thought about it?<END>
+
+//運動でもしたの？
+#FIXEDLENGTH(16,0)
+#JMP($9E10B)
+Did you exercise?<END>
+
+//明日
+#FIXEDLENGTH(4,0)
+#JMP($9E11C)
+Tomorrow<END>
+
+//今日
+#FIXEDLENGTH(4,0)
+#JMP($9E121)
+Today<END>
+
+//楽しいコト？
+#FIXEDLENGTH(12,0)
+#JMP($9E126)
+Something fun?<END>
+
+//何してたの？
+#FIXEDLENGTH(12,0)
+#JMP($9E133)
+What were you doing?<END>
+
+//偶然？
+#FIXEDLENGTH(6,0)
+#JMP($9E140)
+Coincidence?<END>
+
+//何が？
+#FIXEDLENGTH(6,0)
+#JMP($9E147)
+What is?<END>
+
+//開いてるよ
+#FIXEDLENGTH(10,0)
+#JMP($9E14E)
+It's open<END>
+
+//閉まってるよ
+#FIXEDLENGTH(12,0)
+#JMP($9E159)
+It's closed<END>
+
+//開いてる
+#FIXEDLENGTH(8,0)
+#JMP($9E166)
+Open<END>
+
+//閉まってる
+#FIXEDLENGTH(10,0)
+#JMP($9E16F)
+Closed<END>
+
+//着けるよ
+#FIXEDLENGTH(8,0)
+#JMP($9E17A)
+I can wear it<END>
+
+//ムリじゃないかな？
+#FIXEDLENGTH(18,0)
+#JMP($9E183)
+Isn't that impossible?<END>
+
+//ありがと…
+#FIXEDLENGTH(10,0)
+#JMP($9E196)
+Thanks…<END>
+
+//帽子
+#FIXEDLENGTH(4,0)
+#JMP($9E1A1)
+Hat<END>
+
+//セクシー美女
+#FIXEDLENGTH(12,0)
+#JMP($9E1A6)
+Sexy beauty<END>
+
+//教えて？
+#FIXEDLENGTH(8,0)
+#JMP($9E1B3)
+Tell me?<END>
+
+//知らなかった
+#FIXEDLENGTH(12,0)
+#JMP($9E1BC)
+Didn't know<END>
+
+//何してるかな
+#FIXEDLENGTH(12,0)
+#JMP($9E1C9)
+What's it doing<END>
+
+//汗まみれに なって
+#FIXEDLENGTH(17,0)
+#JMP($9E1D6)
+Drenched in sweat<END>
+
+//真剣な顔して
+#FIXEDLENGTH(12,0)
+#JMP($9E1E8)
+With a serious face<END>
+
+//大喜びで
+#FIXEDLENGTH(8,0)
+#JMP($9E1F5)
+Overjoyed<END>
+
+//将来
+#FIXEDLENGTH(4,0)
+#JMP($9E1FE)
+Future<END>
+
+//雑巾
+#FIXEDLENGTH(4,0)
+#JMP($9E203)
+Rag<END>
+
+//CD
+#FIXEDLENGTH(2,0)
+#JMP($9E208)
+CD<END>
+
+//イジワル
+#FIXEDLENGTH(8,0)
+#JMP($9E20B)
+Mean<END>
+
+//メロンパン
+#FIXEDLENGTH(10,0)
+#JMP($9E214)
+Melon bun<END>
+
+//空き缶
+#FIXEDLENGTH(6,0)
+#JMP($9E21F)
+Empty can<END>
+
+//アイスクリーム
+#FIXEDLENGTH(14,0)
+#JMP($9E226)
+Ice cream<END>
+
+//こもり歌
+#FIXEDLENGTH(8,0)
+#JMP($9E235)
+Lullaby<END>
+
+//旅行
+#FIXEDLENGTH(4,0)
+#JMP($9E23E)
+Trip<END>
+
+//寝てる時に？
+#FIXEDLENGTH(12,0)
+#JMP($9E243)
+While sleeping?<END>
+
+//わさび
+#FIXEDLENGTH(6,0)
+#JMP($9E250)
+Wasabi<END>
+
+//フルマラソン
+#FIXEDLENGTH(12,0)
+#JMP($9E257)
+Marathon<END>
+
+//ビルの屋上
+#FIXEDLENGTH(10,0)
+#JMP($9E264)
+Rooftop<END>
+
+//れいぞうこ
+#FIXEDLENGTH(10,0)
+#JMP($9E26F)
+Fridge<END>
+
+//クマ
+#FIXEDLENGTH(4,0)
+#JMP($9E27A)
+Bear<END>
+
+//ブルドッグ
+#FIXEDLENGTH(10,0)
+#JMP($9E27F)
+Bulldog<END>
+
+//体育
+#FIXEDLENGTH(4,0)
+#JMP($9E28A)
+PE<END>
+
+//ミュージカル
+#FIXEDLENGTH(12,0)
+#JMP($9E28F)
+Musical<END>
+
+//もうすぐ寝るよ
+#FIXEDLENGTH(14,0)
+#JMP($9E29C)
+Going to bed soon<END>
+
+//まだまだ起きてる
+#FIXEDLENGTH(16,0)
+#JMP($9E2AB)
+Still up<END>
+
+//パパ
+#FIXEDLENGTH(4,0)
+#JMP($9E2BC)
+Dad<END>
+
+//ママ
+#FIXEDLENGTH(4,0)
+#JMP($9E2C1)
+Mom<END>
+
+//おもらし
+#FIXEDLENGTH(8,0)
+#JMP($9E2C6)
+Accident<END>
+
+//大変
+#FIXEDLENGTH(4,0)
+#JMP($9E2CF)
+Rough<END>
+
+//なに？
+#FIXEDLENGTH(6,0)
+#JMP($9E2D4)
+What?<END>
+
+//伝言？
+#FIXEDLENGTH(6,0)
+#JMP($9E2DB)
+A message?<END>
+
+//沖縄
+#FIXEDLENGTH(4,0)
+#JMP($9E2E2)
+Okinawa<END>
+
+//アメリカ
+#FIXEDLENGTH(8,0)
+#JMP($9E2E7)
+America<END>
+
+//そうか
+#FIXEDLENGTH(6,0)
+#JMP($9E2F0)
+I see<END>
+
+//もう時間？
+#FIXEDLENGTH(10,0)
+#JMP($9E2F7)
+Time already?<END>
+
+//そうだとイイね
+#FIXEDLENGTH(14,0)
+#JMP($9E302)
+I hope so<END>
+
+//気が早いよ
+#FIXEDLENGTH(10,0)
+#JMP($9E311)
+Too early<END>
+
+//それはヤメときな
+#FIXEDLENGTH(16,0)
+#JMP($9E327)
+Don't do that<END>
+
+//どんな人でもイイよ
+#FIXEDLENGTH(18,0)
+#JMP($9E338)
+Anyone is fine<END>
+
+//時間はイイの？
+#FIXEDLENGTH(14,0)
+#JMP($9E34B)
+Got time?<END>
+
+//どういたしまして
+#FIXEDLENGTH(16,0)
+#JMP($9E35A)
+You're welcome<END>
+
+//感謝しなさいよ
+#FIXEDLENGTH(14,0)
+#JMP($9E36B)
+Be grateful<END>
+
+//またね
+#FIXEDLENGTH(6,0)
+#JMP($9E37A)
+See you<END>
+
+//あれ？
+#FIXEDLENGTH(6,0)
+#JMP($9E381)
+Huh?<END>
+
+//忘れちゃうのか…
+#FIXEDLENGTH(16,0)
+#JMP($9E388)
+Will you forget…<END>
+
+//がんばれ！
+#FIXEDLENGTH(10,0)
+#JMP($9E3AB)
+Good luck!<END>
+
+//見つかるとイイね
+#FIXEDLENGTH(16,0)
+#JMP($9E3B6)
+Hope you find it<END>
+
+//チャンス？
+#FIXEDLENGTH(10,0)
+#JMP($9E3C7)
+A chance?<END>
+
+//１回だけ？
+#FIXEDLENGTH(10,0)
+#JMP($9E3D2)
+Just once?<END>
+
+//最後のチャンスか…
+#FIXEDLENGTH(18,0)
+#JMP($9E3DD)
+Last chance…<END>
+
+//悩むよね…
+#FIXEDLENGTH(10,0)
+#JMP($9E3F0)
+Tough call…<END>
+
+//結論 出た？
+#FIXEDLENGTH(11,0)
+#JMP($9E3FB)
+Decided?<END>
+
+//思い出せる？
+#FIXEDLENGTH(12,0)
+#JMP($9E407)
+Remember?<END>
+
+//会えるかな？
+#FIXEDLENGTH(12,0)
+#JMP($9E414)
+Will we meet?<END>
+
+//きっと会えるよ
+#FIXEDLENGTH(14,0)
+#JMP($9E421)
+We'll surely meet<END>
+
+//アリガトウ
+#FIXEDLENGTH(10,0)
+#JMP($9E430)
+Thank you<END>
+
+//アリガト
+#FIXEDLENGTH(8,0)
+#JMP($9E43B)
+Thanks<END>
+
+//さようなら
+#FIXEDLENGTH(10,0)
+#JMP($9E444)
+Goodbye<END>
+
+//来て
+#FIXEDLENGTH(4,0)
+#JMP($9E44F)
+Come<END>
+
+//ヒミツ？
+#FIXEDLENGTH(8,0)
+#JMP($9E454)
+A secret?<END>
+
+//けーき
+#FIXEDLENGTH(6,0)
+#JMP($9E45D)
+Cake<END>
+
+//そうだっけ？
+#FIXEDLENGTH(12,0)
+#JMP($9E464)
+Was it?<END>
+
+//おめでとう
+#FIXEDLENGTH(10,0)
+#JMP($9E471)
+Congrats<END>
+
+//今年もよろしく
+#FIXEDLENGTH(14,0)
+#JMP($9E47C)
+Best this year too<END>
+
+//タロ、ジロの日
+#FIXEDLENGTH(14,0)
+#JMP($9E48B)
+Taro & Jiro Day<END>
+
+//節分
+#FIXEDLENGTH(4,0)
+#JMP($9E49A)
+Setsubun<END>
+
+//そっか〜
+#FIXEDLENGTH(8,0)
+#JMP($9E49F)
+I see～<END>
+
+//バレンタインの日？
+#FIXEDLENGTH(18,0)
+#JMP($9E4A8)
+Valentine's Day?<END>
+
+//ネコの日
+#FIXEDLENGTH(8,0)
+#JMP($9E4BB)
+Cat Day<END>
+
+//おひなさまの日？
+#FIXEDLENGTH(16,0)
+#JMP($9E4C4)
+Dolls' Day?<END>
+
+//ホワイトデー？
+#FIXEDLENGTH(14,0)
+#JMP($9E4D5)
+White Day?<END>
+
+//もらった
+#FIXEDLENGTH(8,0)
+#JMP($9E4E4)
+Received<END>
+
+//もらってない
+#FIXEDLENGTH(12,0)
+#JMP($9E4ED)
+Didn't get<END>
+
+//あげてないから
+#FIXEDLENGTH(14,0)
+#JMP($9E4FA)
+Haven't given<END>
+
+//もらってないから
+#FIXEDLENGTH(16,0)
+#JMP($9E509)
+Haven't gotten<END>
+
+//総理大臣
+#FIXEDLENGTH(8,0)
+#JMP($9E51A)
+Prime Minister<END>
+
+//エイプリルフール？
+#FIXEDLENGTH(18,0)
+#JMP($9E523)
+April Fools?<END>
+
+//え〜 ビックリ！
+#FIXEDLENGTH(15,0)
+#JMP($9E536)
+Wow, surprise!<END>
+
+//うん、知ってる
+#FIXEDLENGTH(14,0)
+#JMP($9E546)
+Yeah, I know<END>
+
+//オレンジデー
+#FIXEDLENGTH(12,0)
+#JMP($9E555)
+Orange Day<END>
+
+//おとうさん
+#FIXEDLENGTH(10,0)
+#JMP($9E562)
+Father<END>
+
+//とうさん
+#FIXEDLENGTH(8,0)
+#JMP($9E56D)
+Dad<END>
+
+//父さん
+#FIXEDLENGTH(6,0)
+#JMP($9E576)
+Dad<END>
+
+//お兄ちゃん
+#FIXEDLENGTH(10,0)
+#JMP($9E57D)
+Big bro<END>
+
+//こどもの日？
+#FIXEDLENGTH(12,0)
+#JMP($9E588)
+Children's Day?<END>
+
+//キスの日
+#FIXEDLENGTH(8,0)
+#JMP($9E595)
+Kiss Day<END>
+
+//キスシーン？
+#FIXEDLENGTH(12,0)
+#JMP($9E59E)
+Kiss scene?<END>
+
+//歯
+#FIXEDLENGTH(2,0)
+#JMP($9E5AB)
+Tooth<END>
+
+//虫歯予防デー
+#FIXEDLENGTH(12,0)
+#JMP($9E5AE)
+Cavity Day<END>
+
+//気をつけないと
+#FIXEDLENGTH(14,0)
+#JMP($9E5BB)
+Be careful<END>
+
+//露天風呂の日
+#FIXEDLENGTH(12,0)
+#JMP($9E5CA)
+Hot Spring Day<END>
+
+//語呂合わせ？
+#FIXEDLENGTH(12,0)
+#JMP($9E5E6)
+A number pun?<END>
+
+//たなばたの日？
+#FIXEDLENGTH(14,0)
+#JMP($9E5F3)
+Tanabata?<END>
+
+//血まみれ
+#FIXEDLENGTH(8,0)
+#JMP($9E602)
+Bloody<END>
+
+//幽霊の日？
+#FIXEDLENGTH(10,0)
+#JMP($9E60B)
+Ghost Day?<END>
+
+//海水
+#FIXEDLENGTH(4,0)
+#JMP($9E616)
+Seawater<END>
+
+//パンツの日
+#FIXEDLENGTH(10,0)
+#JMP($9E61B)
+Underwear Day<END>
+
+//８月２日の？
+#FIXEDLENGTH(12,0)
+#JMP($9E626)
+Of August 2nd?<END>
+
+//語呂合わせか…
+#FIXEDLENGTH(14,0)
+#JMP($9E633)
+A number pun…<END>
+
+//ナミダが出ちゃう
+#FIXEDLENGTH(16,0)
+#JMP($9E663)
+Tears come out<END>
+
+//ネコだもの
+#FIXEDLENGTH(10,0)
+#JMP($9E674)
+I'm a cat<END>
+
+//敬老の日？
+#FIXEDLENGTH(10,0)
+#JMP($9E67F)
+Respect Aged Day?<END>
+
+//招き猫の日
+#FIXEDLENGTH(10,0)
+#JMP($9E68A)
+Lucky Cat Day<END>
+
+//呼べるよ
+#FIXEDLENGTH(8,0)
+#JMP($9E695)
+I can call<END>
+
+//ムリじゃない？
+#FIXEDLENGTH(14,0)
+#JMP($9E69E)
+Impossible?<END>
+
+//目の愛護デー
+#FIXEDLENGTH(12,0)
+#JMP($9E6AD)
+Eye Care Day<END>
+
+//１０月１０日かぁ
+#FIXEDLENGTH(16,0)
+#JMP($9E6BA)
+October 10th<END>
+
+//おばけカボチャ
+#FIXEDLENGTH(14,0)
+#JMP($9E6CB)
+Pumpkin<END>
+
+//ハロウィン
+#FIXEDLENGTH(10,0)
+#JMP($9E6DA)
+Halloween<END>
+
+//トリック オア トリート？
+#FIXEDLENGTH(24,0)
+#JMP($9E6E5)
+Trick or treat?<END>
+
+//どんな呪文？
+#FIXEDLENGTH(12,0)
+#JMP($9E6FE)
+What spell?<END>
+
+//七五三
+#FIXEDLENGTH(6,0)
+#JMP($9E70B)
+Shichi-Go-San<END>
+
+//ＯＬさん
+#FIXEDLENGTH(8,0)
+#JMP($9E712)
+Office lady<END>
+
+//勤労感謝の日
+#FIXEDLENGTH(12,0)
+#JMP($9E71B)
+Labor Day<END>
+
+//街
+#FIXEDLENGTH(2,0)
+#JMP($9E728)
+Town<END>
+
+//レストラン
+#FIXEDLENGTH(10,0)
+#JMP($9E72B)
+Restaurant<END>
+
+//関係ないね！
+#FIXEDLENGTH(12,0)
+#JMP($9E736)
+Irrelevant!<END>
+
+//ケッ！
+#FIXEDLENGTH(6,0)
+#JMP($9E74C)
+Pfft!<END>
+
+//オニ
+#FIXEDLENGTH(4,0)
+#JMP($9E753)
+Ogre<END>
+
+//思う
+#FIXEDLENGTH(4,0)
+#JMP($9E758)
+Think<END>
+
+//変な人？
+#FIXEDLENGTH(8,0)
+#JMP($9E75D)
+A weirdo?<END>
+
+//どんな人？
+#FIXEDLENGTH(10,0)
+#JMP($9E766)
+What kind?<END>
+
+//お医者さん
+#FIXEDLENGTH(10,0)
+#JMP($9E771)
+Doctor<END>
+
+//まだ コタツあるよ
+#FIXEDLENGTH(17,0)
+#JMP($9E77C)
+Still got kotatsu<END>
+
+//もう しまっちゃった
+#FIXEDLENGTH(19,0)
+#JMP($9E78E)
+Already put away<END>
+
+//てゆーか コタツ無いし
+#FIXEDLENGTH(21,0)
+#JMP($9E7A2)
+No kotatsu anyway<END>
+
+//はなみ
+#FIXEDLENGTH(6,0)
+#JMP($9E7B8)
+Viewing<END>
+
+//おはなみ
+#FIXEDLENGTH(8,0)
+#JMP($9E7BF)
+Hanami<END>
+
+//お花見
+#FIXEDLENGTH(6,0)
+#JMP($9E7C8)
+Hanami<END>
+
+//桜前線？
+#FIXEDLENGTH(8,0)
+#JMP($9E7CF)
+Cherry front?<END>
+
+//どこだろう？
+#FIXEDLENGTH(12,0)
+#JMP($9E7D8)
+Where?<END>
+
+//早起き
+#FIXEDLENGTH(6,0)
+#JMP($9E7E5)
+Early riser<END>
+
+//春だもんね
+#FIXEDLENGTH(10,0)
+#JMP($9E7EC)
+It's spring<END>
+
+//仕事
+#FIXEDLENGTH(4,0)
+#JMP($9E7F7)
+Work<END>
+
+//今年は多いね
+#FIXEDLENGTH(12,0)
+#JMP($9E7FC)
+Lots this year<END>
+
+//今年は少ないね
+#FIXEDLENGTH(14,0)
+#JMP($9E809)
+Few this year<END>
+
+//カビ？
+#FIXEDLENGTH(6,0)
+#JMP($9E818)
+Mold?<END>
+
+//ジメジメしてるからね
+#FIXEDLENGTH(20,0)
+#JMP($9E81F)
+It's damp<END>
+
+//暑いね
+#FIXEDLENGTH(6,0)
+#JMP($9E834)
+Hot<END>
+
+//夏だしねぇ
+#FIXEDLENGTH(10,0)
+#JMP($9E83B)
+It's summer<END>
+
+//バカンス？
+#FIXEDLENGTH(10,0)
+#JMP($9E846)
+Vacation?<END>
+
+//夏だもんね
+#FIXEDLENGTH(10,0)
+#JMP($9E851)
+It's summer<END>
+
+//8月だもんね
+#FIXEDLENGTH(11,0)
+#JMP($9E85C)
+It's August<END>
+
+//夏バテ？
+#FIXEDLENGTH(8,0)
+#JMP($9E868)
+Summer fatigue?<END>
+
+//いしやきいも
+#FIXEDLENGTH(12,0)
+#JMP($9E871)
+Baked sweet potato<END>
+
+//石焼芋
+#FIXEDLENGTH(6,0)
+#JMP($9E87E)
+Baked sweet potato<END>
+
+//秋だね〜
+#FIXEDLENGTH(8,0)
+#JMP($9E885)
+It's autumn～<END>
+
+//まだ暖かいよ
+#FIXEDLENGTH(12,0)
+#JMP($9E88E)
+Still warm<END>
+
+//どんどん寒くなる
+#FIXEDLENGTH(16,0)
+#JMP($9E89B)
+Getting colder<END>
+
+//食欲の秋だもんね
+#FIXEDLENGTH(16,0)
+#JMP($9E8AC)
+Autumn appetite<END>
+
+//食欲の秋
+#FIXEDLENGTH(8,0)
+#JMP($9E8BD)
+Autumn appetite<END>
+
+//チンチロリン
+#FIXEDLENGTH(12,0)
+#JMP($9E8C6)
+Chinchiro<END>
+
+//そうかな…？
+#FIXEDLENGTH(12,0)
+#JMP($9E8D3)
+Is that so…?<END>
+
+//寒がりだなぁ
+#FIXEDLENGTH(12,0)
+#JMP($9E8E0)
+Such a chilly one<END>
+
+//冬だしね
+#FIXEDLENGTH(8,0)
+#JMP($9E8ED)
+It's winter<END>
+
+//走り回る？
+#FIXEDLENGTH(10,0)
+#JMP($9E8F6)
+Run around?<END>
+
+//師走だからね
+#FIXEDLENGTH(12,0)
+#JMP($9E901)
+December rush<END>
+
+//金魚
+#FIXEDLENGTH(4,0)
+#JMP($9E90E)
+Goldfish<END>
+
+//忘年会？
+#FIXEDLENGTH(8,0)
+#JMP($9E913)
+Year-end party?<END>
+
+//多いよね
+#FIXEDLENGTH(8,0)
+#JMP($9E91C)
+Lots, right<END>
+
+//富士山
+#FIXEDLENGTH(6,0)
+#JMP($9E925)
+Mt. Fuji<END>
+
+//冬だもんね
+#FIXEDLENGTH(10,0)
+#JMP($9E92C)
+It's winter<END>
+
+//重ねるのは変だよ
+#FIXEDLENGTH(16,0)
+#JMP($9E937)
+Layering is odd<END>
+
+//たるんでる！
+#FIXEDLENGTH(12,0)
+#JMP($9E948)
+Slacking!<END>
+
+//寒いね
+#FIXEDLENGTH(6,0)
+#JMP($9E955)
+Cold<END>
+
+//ツライよね
+#FIXEDLENGTH(10,0)
+#JMP($9E95C)
+Rough, huh<END>
+
+//1月だしね
+#FIXEDLENGTH(9,0)
+#JMP($9E967)
+It's January<END>
+
+//降るかも…
+#FIXEDLENGTH(10,0)
+#JMP($9E971)
+Might fall…<END>
+
+//降らないかも…
+#FIXEDLENGTH(14,0)
+#JMP($9E97C)
+Might not fall…<END>
+
+//体育座り
+#FIXEDLENGTH(8,0)
+#JMP($9E98B)
+Hugging knees<END>
+
+//暖かくなる？
+#FIXEDLENGTH(12,0)
+#JMP($9E994)
+Warm up?<END>
+
+//イイ方法？
+#FIXEDLENGTH(10,0)
+#JMP($9E9A1)
+A good way?<END>
+
+//眠れた
+#FIXEDLENGTH(6,0)
+#JMP($9E9AC)
+Slept well<END>
+
+//あんまり…
+#FIXEDLENGTH(10,0)
+#JMP($9E9B3)
+Not really…<END>
+
+//海外旅行
+#FIXEDLENGTH(8,0)
+#JMP($9E9BE)
+Overseas trip<END>
+
+//はなし
+#FIXEDLENGTH(6,0)
+#JMP($9E9C7)
+Talk<END>
+
+//お話
+#FIXEDLENGTH(4,0)
+#JMP($9E9CE)
+Chat<END>
+
+//お話し
+#FIXEDLENGTH(6,0)
+#JMP($9E9D3)
+Chat<END>
+
+//見た
+#FIXEDLENGTH(4,0)
+#JMP($9E9DA)
+Saw<END>
+
+//覚えてないなぁ…
+#FIXEDLENGTH(16,0)
+#JMP($9E9DF)
+Don't remember…<END>
+
+//食べた
+#FIXEDLENGTH(6,0)
+#JMP($9E9F0)
+Ate<END>
+
+//食べてない
+#FIXEDLENGTH(10,0)
+#JMP($9E9F7)
+Didn't eat<END>
+
+//遊園地
+#FIXEDLENGTH(6,0)
+#JMP($9EA02)
+Theme park<END>
+
+//休み
+#FIXEDLENGTH(4,0)
+#JMP($9EA09)
+Day off<END>
+
+//ヒマ
+#FIXEDLENGTH(4,0)
+#JMP($9EA0E)
+Free<END>
+
+//梅雨
+#FIXEDLENGTH(4,0)
+#JMP($9EA13)
+Rainy season<END>
+
+//近所
+#FIXEDLENGTH(4,0)
+#JMP($9EA18)
+Neighbors<END>
+
+//いいコト？
+#FIXEDLENGTH(10,0)
+#JMP($9EA1D)
+Good thing?<END>
+
+//ゲーム
+#FIXEDLENGTH(6,0)
+#JMP($9EA28)
+Games<END>
+
+//大統領
+#FIXEDLENGTH(6,0)
+#JMP($9EA2F)
+President<END>
+
+//変な音？
+#FIXEDLENGTH(8,0)
+#JMP($9EA36)
+Strange noise?<END>
+
+//どんな音？
+#FIXEDLENGTH(10,0)
+#JMP($9EA3F)
+What noise?<END>
+
+//お昼ゴハンに 食べたモノ おしえて？
+#FIXEDLENGTH(34,0)
+#JMP($9EA4A)
+What did you eat for lunch?<END>
+
+//食べない予定
+#FIXEDLENGTH(12,0)
+#JMP($9EA6D)
+Not eating<END>
+
+//お昼ゴハンに 食べる予定のモノ おしえて？
+#FIXEDLENGTH(40,0)
+#JMP($9EA7A)
+What will you eat for lunch?<END>
+
+//おいしかった
+#FIXEDLENGTH(12,0)
+#JMP($9EAA3)
+Tasty<END>
+
+//マズかった
+#FIXEDLENGTH(10,0)
+#JMP($9EAB0)
+Yucky<END>
+
+//仕事中
+#FIXEDLENGTH(6,0)
+#JMP($9EABB)
+At work<END>
+
+//昼休み
+#FIXEDLENGTH(6,0)
+#JMP($9EAC2)
+Lunch break<END>
+
+//仕事しすぎ
+#FIXEDLENGTH(10,0)
+#JMP($9EAC9)
+Overworking<END>
+
+//授業中
+#FIXEDLENGTH(6,0)
+#JMP($9EAD4)
+In class<END>
+
+//勉強しすぎ
+#FIXEDLENGTH(10,0)
+#JMP($9EADB)
+Over-studying<END>
+
+//忙しいよ
+#FIXEDLENGTH(8,0)
+#JMP($9EAE6)
+Busy<END>
+
+//がんばりすぎ
+#FIXEDLENGTH(12,0)
+#JMP($9EAEF)
+Overdoing it<END>
+
+//疲れた…
+#FIXEDLENGTH(8,0)
+#JMP($9EAFC)
+Tired…<END>
+
+//まだまだ平気
+#FIXEDLENGTH(12,0)
+#JMP($9EB05)
+Still fine<END>
+
+//夜は これから！
+#FIXEDLENGTH(15,0)
+#JMP($9EB12)
+Night's young!<END>
+
+//起きていようか
+#FIXEDLENGTH(14,0)
+#JMP($9EB22)
+Stay up?<END>
+
+//ゴメン、眠い〜
+#FIXEDLENGTH(14,0)
+#JMP($9EB31)
+Sorry, sleepy～<END>
+
+//疲れてるから ヤメて
+#FIXEDLENGTH(19,0)
+#JMP($9EB40)
+I'm tired, stop<END>
+
+//イヤだよ…
+#FIXEDLENGTH(10,0)
+#JMP($9EB54)
+No way…<END>
+
+//今夜は用事が…
+#FIXEDLENGTH(14,0)
+#JMP($9EB5F)
+Busy tonight…<END>
+
+//あいさつか…
+#FIXEDLENGTH(12,0)
+#JMP($9EB6E)
+A greeting, huh…<END>
+
+//大事だね
+#FIXEDLENGTH(8,0)
+#JMP($9EB7B)
+Important<END>
+
+//さようならの挨拶？
+#FIXEDLENGTH(18,0)
+#JMP($9EB84)
+A goodbye greeting?<END>
+
+//礼儀知らずかもね
+#FIXEDLENGTH(16,0)
+#JMP($9EB97)
+Might be rude<END>
+
+//お外に 遊び
+#FIXEDLENGTH(11,0)
+#JMP($9EBA8)
+Play outside<END>
+
+//片思いの人
+#FIXEDLENGTH(10,0)
+#JMP($9EBB4)
+My crush<END>
+
+//交番
+#FIXEDLENGTH(4,0)
+#JMP($9EBBF)
+Koban<END>
+
+//落ち武者
+#FIXEDLENGTH(8,0)
+#JMP($9EBE6)
+Fallen samurai<END>
+
+//え〜 イヤだよ
+#FIXEDLENGTH(13,0)
+#JMP($9EC01)
+Ehh, no way<END>
+
+//学校の先生
+#FIXEDLENGTH(10,0)
+#JMP($9EC0F)
+Teacher<END>
+
+//どんな勉強？
+#FIXEDLENGTH(12,0)
+#JMP($9EC1A)
+What studying?<END>
+
+//手伝うよ
+#FIXEDLENGTH(8,0)
+#JMP($9EC27)
+I'll help<END>
+
+//トイレ掃除
+#FIXEDLENGTH(10,0)
+#JMP($9EC30)
+Toilet cleaning<END>
+
+//恋かなぁ？
+#FIXEDLENGTH(10,0)
+#JMP($9EC44)
+Is it love?<END>
+
+//変じゃないけど…
+#FIXEDLENGTH(16,0)
+#JMP($9EC4F)
+Not odd, but…<END>
+
+//変だよ〜
+#FIXEDLENGTH(8,0)
+#JMP($9EC60)
+It's odd～<END>
+
+//やけ酒
+#FIXEDLENGTH(6,0)
+#JMP($9EC69)
+Drowning sorrows<END>
+
+//人間に なったら？
+#FIXEDLENGTH(17,0)
+#JMP($9EC70)
+If I become human?<END>
+
+//メロン
+#FIXEDLENGTH(6,0)
+#JMP($9EC82)
+Melon<END>
+
+//戻れるんじゃ？
+#FIXEDLENGTH(14,0)
+#JMP($9EC89)
+Can't I go back?<END>
+
+//ムリなんじゃ？
+#FIXEDLENGTH(14,0)
+#JMP($9EC98)
+Isn't it impossible?<END>
+
+//そうだね…
+#FIXEDLENGTH(10,0)
+#JMP($9ECA7)
+That's right…<END>
+
+//気が付くよ！
+#FIXEDLENGTH(12,0)
+#JMP($9ECB2)
+They'll notice!<END>
+
+//頼んだよ
+#FIXEDLENGTH(8,0)
+#JMP($9ECBF)
+I'm counting on you<END>
+
+//ピンチって どんな？
+#FIXEDLENGTH(19,0)
+#JMP($9ECC8)
+What kind of trouble?<END>
+
+//タイムカプセル？
+#FIXEDLENGTH(16,0)
+#JMP($9ECDC)
+Time capsule?<END>
+
+//何を入れるの？
+#FIXEDLENGTH(14,0)
+#JMP($9ECED)
+What goes in?<END>
+
+//姉妹
+#FIXEDLENGTH(4,0)
+#JMP($9ECFC)
+Sisters<END>
+
+//兄弟
+#FIXEDLENGTH(4,0)
+#JMP($9ED01)
+Brothers<END>
+
+//どんな注文するの？
+#FIXEDLENGTH(18,0)
+#JMP($9ED06)
+What do you order?<END>
+
+//合い言葉？
+#FIXEDLENGTH(10,0)
+#JMP($9ED19)
+A password?<END>
+
+//パジャマ
+#FIXEDLENGTH(8,0)
+#JMP($9ED24)
+Pajamas<END>
+
+//日帰りじゃない？
+#FIXEDLENGTH(16,0)
+#JMP($9ED2D)
+A day trip?<END>
+
+//お泊りじゃない？
+#FIXEDLENGTH(16,0)
+#JMP($9ED3E)
+A stay-over?<END>
+
+//落ち着け
+#FIXEDLENGTH(8,0)
+#JMP($9ED4F)
+Calm down<END>
+
+//手ぶらでもＯＫ
+#FIXEDLENGTH(14,0)
+#JMP($9ED58)
+Empty hands OK<END>
+
+//トイレそうじ
+#FIXEDLENGTH(12,0)
+#JMP($9ED67)
+Toilet clean<END>
+
+//なれるよ
+#FIXEDLENGTH(8,0)
+#JMP($9ED74)
+You can<END>
+
+//どんな思い出？
+#FIXEDLENGTH(14,0)
+#JMP($9ED7D)
+What memory?<END>
+
+//雲？
+#FIXEDLENGTH(4,0)
+#JMP($9ED8C)
+Cloud?<END>
+
+//あると思うよ
+#FIXEDLENGTH(12,0)
+#JMP($9ED91)
+Probably is<END>
+
+//足首
+#FIXEDLENGTH(4,0)
+#JMP($9ED9E)
+Ankle<END>
+
+//元気
+#FIXEDLENGTH(4,0)
+#JMP($9EDA3)
+Fine<END>
+
+//あんまり
+#FIXEDLENGTH(8,0)
+#JMP($9EDA8)
+Not much<END>
+
+//元気いっぱいかぁ
+#FIXEDLENGTH(16,0)
+#JMP($9EDB1)
+Full of energy<END>
+
+//そっかな？
+#FIXEDLENGTH(10,0)
+#JMP($9EDC2)
+Is it?<END>
+
+//おじいちゃん
+#FIXEDLENGTH(12,0)
+#JMP($9EDCD)
+Grandpa<END>
+
+//そんな家族イヤだ
+#FIXEDLENGTH(16,0)
+#JMP($9EDDA)
+Not that family<END>
+
+//え〜 イイな〜
+#FIXEDLENGTH(13,0)
+#JMP($9EDEB)
+Ooh, nice～<END>
+
+//すごいコト？
+#FIXEDLENGTH(12,0)
+#JMP($9EDF9)
+Something big?<END>
+
+//温かくむかえる
+#FIXEDLENGTH(14,0)
+#JMP($9EE06)
+Welcome warmly<END>
+
+//追い返そっかな
+#FIXEDLENGTH(14,0)
+#JMP($9EE15)
+Send them away<END>
+
+//手紙？
+#FIXEDLENGTH(6,0)
+#JMP($9EE24)
+A letter?<END>
+
+//何のために？
+#FIXEDLENGTH(12,0)
+#JMP($9EE2B)
+What for?<END>
+
+//思い出せるかな？
+#FIXEDLENGTH(16,0)
+#JMP($9EE38)
+Can I remember?<END>
+
+//忘れちゃうかもね
+#FIXEDLENGTH(16,0)
+#JMP($9EE49)
+Might forget<END>
+
+//お客さん？
+#FIXEDLENGTH(10,0)
+#JMP($9EE5A)
+A guest?<END>
+
+//誰だろ？
+#FIXEDLENGTH(8,0)
+#JMP($9EE65)
+Who?<END>
+
+//誰から？
+#FIXEDLENGTH(8,0)
+#JMP($9EE6E)
+From whom?<END>
+
+//あちこち
+#FIXEDLENGTH(8,0)
+#JMP($9EE9A)
+All over<END>
+
+//君
+#FIXEDLENGTH(2,0)
+#JMP($9EEA3)
+You<END>
+
+//しりとりの歌？
+#FIXEDLENGTH(14,0)
+#JMP($9EEA6)
+Word-chain song?<END>
+
+//しりとりの歌か？
+#FIXEDLENGTH(16,0)
+#JMP($9EEB5)
+A word-chain song?<END>
+
+//やったね♪
+#FIXEDLENGTH(10,0)
+#JMP($9EEC6)
+Yay♪<END>
+
+//がっかり…
+#FIXEDLENGTH(10,0)
+#JMP($9EED1)
+Bummer…<END>
+
+//勝ち
+#FIXEDLENGTH(4,0)
+#JMP($9EEDC)
+Win<END>
+
+//優勝
+#FIXEDLENGTH(4,0)
+#JMP($9EEE1)
+Champion<END>
+
+//赤ちゃんネコ
+#FIXEDLENGTH(12,0)
+#JMP($9EEE6)
+Baby cat<END>
+
+//こにゃんこ
+#FIXEDLENGTH(10,0)
+#JMP($9EEF3)
+Kitty<END>
+
+//まねきネコ
+#FIXEDLENGTH(10,0)
+#JMP($9EEFE)
+Lucky cat<END>
+
+//赤い帽子のクロネコ
+#FIXEDLENGTH(18,0)
+#JMP($9EF09)
+Black cat, red hat<END>
+
+//イリオモテヤマネコ
+#FIXEDLENGTH(18,0)
+#JMP($9EF1C)
+Iriomote cat<END>
+
+//ネコ界の女王さま
+#FIXEDLENGTH(16,0)
+#JMP($9EF2F)
+Queen of cats<END>
+
+//ネコミミのお姫さま
+#FIXEDLENGTH(18,0)
+#JMP($9EF40)
+Cat-ear princess<END>
+
+//おしえる
+#FIXEDLENGTH(8,0)
+#JMP($9EF53)
+Teach<END>
+
+//どんぐりの木
+#FIXEDLENGTH(12,0)
+#JMP($9EF6D)
+Oak tree<END>
+
+//コスモス畑
+#FIXEDLENGTH(10,0)
+#JMP($9EF7A)
+Cosmos field<END>
+
+//いちょう並木
+#FIXEDLENGTH(12,0)
+#JMP($9EF85)
+Ginkgo avenue<END>
+
+//つつじの丘
+#FIXEDLENGTH(10,0)
+#JMP($9EF92)
+Azalea hill<END>
+
+//おこす
+#FIXEDLENGTH(6,0)
+#JMP($9EF9D)
+Wake up<END>
+
+//やめとく
+#FIXEDLENGTH(8,0)
+#JMP($9EFA4)
+Pass<END>

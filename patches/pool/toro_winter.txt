@@ -1,0 +1,252 @@
+// Winter chatter (December-February), first batch. Translated from the untranslated list.
+// [VARn] before 月 is a number; unverified how the game prints it in English.
+
+//[VAR0]月で 今年も 終わりかと 思うと…[LR]
+#FIXEDLENGTH(35,0)
+#JMP($8151D)
+The year ends[LR]in month [VAR0]…[LR]<END>
+
+//今年も いろいろ あった[NYA]〜[LR]
+#FIXEDLENGTH(28,0)
+#JMP($8154B)
+A lot[LR]happened this[LR]year, [NYA]～[LR]<END>
+
+//って 思うよね…
+#FIXEDLENGTH(15,0)
+#JMP($8156F)
+Don't you think…<END>
+
+//[WORD1]を いっぱい した[NYA]〜 とか…[LR]
+#FIXEDLENGTH(34,0)
+#JMP($81591)
+Like doing lots[LR]of [WORD1], [NYA]～ and[LR]so on…[LR]<END>
+
+//でも！[LR]
+#FIXEDLENGTH(7,0)
+#JMP($815BE)
+But![LR]<END>
+
+//[WORD2]に 出会えたのが いちばんの 思い出だ[NYA]！[LR]
+#FIXEDLENGTH(46,0)
+#JMP($815D8)
+Meeting [WORD2] is[LR]my best[LR]memory, [NYA]![LR]<END>
+
+//[VAR0]月は いろいろ 忙しくて みんなが 走り回るんだって〜
+#FIXEDLENGTH(53,0)
+#JMP($8164D)
+Month [VAR0] is[LR]busy,[LR]everyone runs[LR]around, they[LR]say～<END>
+
+//[WORD1]も 走るし〜[LR]
+#FIXEDLENGTH(17,0)
+#JMP($81695)
+[WORD1] runs too～[LR]<END>
+
+//[WORD2]も 走るの[NYA]〜[LR]
+#FIXEDLENGTH(20,0)
+#JMP($816A8)
+[WORD2] runs too,[LR][NYA]～[LR]<END>
+
+//みんな 寒いのに 元気だ[NYA]〜[LR]
+#FIXEDLENGTH(28,0)
+#JMP($816C7)
+Everyone's[LR]lively despite[LR]the cold, [NYA]～[LR]<END>
+
+//人間って…[LR]
+#FIXEDLENGTH(11,0)
+#JMP($81727)
+Humans…[LR]<END>
+
+//[VAR0]月に なったら 忘年会 するんだよね〜
+#FIXEDLENGTH(38,0)
+#JMP($81734)
+In month [VAR0][LR]there are[LR]year-end[LR]parties～<END>
+
+//かくし芸とか 知らないと 困るらしい[NYA]…[LR]
+#FIXEDLENGTH(40,0)
+#JMP($8176D)
+You need[LR]party tricks, I[LR]hear, [NYA]…[LR]<END>
+
+//「[VAR1]おどり」とか…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($817A0)
+Like the [VAR1][LR]dance…[LR]<END>
+
+//「[VAR2]すくい」とか…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($817B6)
+Or [VAR2] scooping…[LR]<END>
+
+//覚えとこうか[NYA]〜[LR]
+#FIXEDLENGTH(18,0)
+#JMP($817D5)
+Let's learn, [NYA]～[LR]<END>
+
+//もう いーくつ 寝〜ると お正月？
+#FIXEDLENGTH(31,0)
+#JMP($81823)
+How many[LR]more sleeps[LR]till New Year?<END>
+
+//あと [VAR1]日
+#FIXEDLENGTH(10,0)
+#JMP($81848)
+Only [VAR1] days<END>
+
+//あと [VAR1]日か〜[LR]
+#FIXEDLENGTH(15,0)
+#JMP($8185D)
+[VAR1] more days～[LR]<END>
+
+//お正月 楽しみ[NYA]〜[LR]
+#FIXEDLENGTH(19,0)
+#JMP($81877)
+Can't wait for[LR]New Year, [NYA]～[LR]<END>
+
+//[WORD2]とかに 初日の出を 見に行きたい[NYA]！[LR]
+#FIXEDLENGTH(41,0)
+#JMP($81895)
+I want to see[LR]the first[LR]sunrise at[LR][WORD2], [NYA]![LR]<END>
+
+//[VAR0]月だもん[NYA]〜[LR]
+#FIXEDLENGTH(17,0)
+#JMP($81902)
+It's month [VAR0], [NYA]～[LR]<END>
+
+//大そうじとか しなくちゃ[NYA]〜[LR]
+#FIXEDLENGTH(29,0)
+#JMP($81915)
+Gotta do the[LR]big cleaning, [NYA]～[LR]<END>
+
+//[WORD3]は 大そうじ した？
+#FIXEDLENGTH(23,0)
+#JMP($81945)
+Did [WORD3] do the[LR]big cleaning?<END>
+
+//そっか〜[LR]
+#FIXEDLENGTH(9,0)
+#JMP($8196F)
+I see～[LR]<END>
+
+//[WORD3]も…[LR]
+#FIXEDLENGTH(10,0)
+#JMP($8198B)
+[WORD3] too…[LR]<END>
+
+//[WORD1]を 洗ったり〜[LR]
+#FIXEDLENGTH(19,0)
+#JMP($81997)
+Washing the[LR][WORD1]～[LR]<END>
+
+//[WORD2]の しつこい 汚れを 落としたり しないと[NYA]！[LR]
+#FIXEDLENGTH(49,0)
+#JMP($819AC)
+Scrubbing the[LR]stubborn dirt[LR]off [WORD2], [NYA]![LR]<END>
+
+//[VAR0]月って 寒い[NYA]…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($81A0E)
+Month [VAR0] is[LR]cold, [NYA]…[LR]<END>
+
+//毛糸を あんで…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($81A35)
+Knit some[LR]yarn…[LR]<END>
+
+//手袋とか [WORD1]袋とか 作ろうか[NYA]〜[LR]
+#FIXEDLENGTH(35,0)
+#JMP($81A47)
+Make gloves[LR]or [WORD1] bags, [NYA]～[LR]<END>
+
+//なんか 寒いの[NYA]…
+#FIXEDLENGTH(18,0)
+#JMP($81AAE)
+Kinda cold, [NYA]…<END>
+
+//[VAR2]月だしね
+#FIXEDLENGTH(11,0)
+#JMP($81AC6)
+It's month [VAR2]<END>
+
+//[WORD0]の上に…[LR]
+#FIXEDLENGTH(14,0)
+#JMP($81ADC)
+On top of[LR][WORD0]…[LR]<END>
+
+//[WORD1]を 重ねれば 暖かいよね、きっと！
+#FIXEDLENGTH(37,0)
+#JMP($81AF5)
+Layer [WORD1] and[LR]it'll be warm,[LR]surely!<END>
+
+//こういう 生活の知恵が…[LR]
+#FIXEDLENGTH(24,0)
+#JMP($81B4A)
+This kind of[LR]life wisdom…[LR]<END>
+
+//[WORD3]の 知恵ぶくろ なの[NYA]！[LR]
+#FIXEDLENGTH(29,0)
+#JMP($81B6D)
+[WORD3]'s bag of[LR]wisdom, [NYA]![LR]<END>
+
+//いい アイデアだと 思ったのに[NYA]…[LR]
+#FIXEDLENGTH(34,0)
+#JMP($81B9D)
+Thought it[LR]was a good[LR]idea, [NYA]…<END>
+
+//なんか [VAR0]月が 終わるまで…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($81BEE)
+Until month [VAR0][LR]is over…[LR]<END>
+
+//お正月気分って ぬけないよね〜
+#FIXEDLENGTH(29,0)
+#JMP($81C0C)
+The New Year[LR]mood won't[LR]go away～<END>
+
+//でも…[LR]
+#FIXEDLENGTH(7,0)
+#JMP($81C44)
+But…[LR]<END>
+
+//食っちゃ寝 ばかり してると…[LR]
+#FIXEDLENGTH(29,0)
+#JMP($81C4D)
+If you only eat[LR]and sleep…[LR]<END>
+
+//[WORD1]が 太っちゃうんだよ[NYA]〜[LR]
+#FIXEDLENGTH(30,0)
+#JMP($81C75)
+Your [WORD1] gets[LR]fat, [NYA]～[LR]<END>
+
+//あわわ〜[LR]お、おこられた[NYA]〜[LR]
+#FIXEDLENGTH(29,0)
+#JMP($81C9F)
+Ahhh～ I got[LR]scolded, [NYA]～[LR]<END>
+
+//[WORD1]でも 洗って しゃっきり しなくちゃ[NYA]…[LR]
+#FIXEDLENGTH(44,0)
+#JMP($81CC7)
+Gotta wash[LR][WORD1] to wake[LR]up, [NYA]…[LR]<END>
+
+//さいきん 寒いから…[LR]
+#FIXEDLENGTH(20,0)
+#JMP($81D22)
+It's been cold…[LR]<END>
+
+//お外に [WORD1]を 置いとくだけで 凍るの[NYA]〜
+#FIXEDLENGTH(41,0)
+#JMP($81D38)
+Leave [WORD1][LR]outside and it[LR]freezes, [NYA]～<END>
+
+//[VAR0]月だもんね
+#FIXEDLENGTH(13,0)
+#JMP($81D67)
+It's month [VAR0]<END>
+
+//これが 夏なら…[LR]
+#FIXEDLENGTH(16,0)
+#JMP($81D7F)
+If this were[LR]summer…[LR]<END>
+
+//[WORD1]味の かき氷が 食べ放題なのに[NYA]〜[LR]
+#FIXEDLENGTH(39,0)
+#JMP($81D9A)
+All-you-can-eat[LR][WORD1] shaved[LR]ice, [NYA]～[LR]<END>

@@ -1,0 +1,172 @@
+// Batch 16: messages that start with a control code (missed by earlier scans)
+// Draft machine translation, unreviewed.
+
+//[VAR6]さん
+#FIXEDLENGTH(7,0)
+#JMP($4BA0)
+[VAR6]-san<END>
+
+//[WORD1]のコト…[LR]食べちゃうの？[LR]
+#FIXEDLENGTH(29,0)
+#JMP($9E71)
+About [WORD1]…[LR]will you eat it?[LR]<END>
+
+//[WORD4] おしえて〜？
+#FIXEDLENGTH(18,0)
+#JMP($12937)
+Tell me [WORD4]～?<END>
+
+//[WORD2]に なるには 体のドコを きたえれば いいのか[NYA]？
+#FIXEDLENGTH(52,0)
+#JMP($16292)
+Which part should I train to be [WORD2], [NYA]?<END>
+
+//[WORD1]って どんなモノが 売ってるの？
+#FIXEDLENGTH(35,0)
+#JMP($2091B)
+What do they sell at [WORD1]?<END>
+
+//[WORD1]で ゴハンするなら、誰といっしょが イイ？
+#FIXEDLENGTH(45,0)
+#JMP($2422E)
+If eating at [WORD1], who with?<END>
+
+//[WORD0]の人の どこを セクシーだと 思う？
+#FIXEDLENGTH(38,0)
+#JMP($24C08)
+What part of a [WORD0] person is sexy?<END>
+
+//[WORD1]と いっしょに したいコトって なんか ある？
+#FIXEDLENGTH(47,0)
+#JMP($26549)
+Anything you want to do with [WORD1]?<END>
+
+//[WORD3]とは どんな場所で 遊んだりするの？
+#FIXEDLENGTH(39,0)
+#JMP($26E62)
+Where do you play with [WORD3]?<END>
+
+//[WORD1]を いっしょに してくれるような おともだち、って だぁれ？
+#FIXEDLENGTH(61,0)
+#JMP($27018)
+Who's a friend who'd [WORD1] with you?<END>
+
+//[WORD1]が 上手そうな 有名人って、誰だと思う？
+#FIXEDLENGTH(43,0)
+#JMP($271F7)
+Which celebrity seems good at [WORD1]?<END>
+
+//[WORD3]って、どんな テレビ番組に 出てるのか[NYA]？
+#FIXEDLENGTH(46,0)
+#JMP($27258)
+What TV shows is [WORD3] on, [NYA]?<END>
+
+//[WORD1] してくれそうな人 って どんな人？
+#FIXEDLENGTH(38,0)
+#JMP($2825F)
+Who would [WORD1] for you?<END>
+
+//[WORD3]の人
+#FIXEDLENGTH(9,0)
+#JMP($2AA3E)
+[WORD3] person<END>
+
+//[VAR0]の人の 体の中で セクシーって 思う場所 どこ？
+#FIXEDLENGTH(47,0)
+#JMP($39DF2)
+Where on a [VAR0] person's body is sexy?<END>
+
+//[WORD2]の他に [VAR0]の人の お名前 おしえて〜
+#FIXEDLENGTH(39,0)
+#JMP($40603)
+Besides [WORD2], tell me another [VAR0] person's name～<END>
+
+//[VAR0]の人の お洋服って どんなのが あるの？
+#FIXEDLENGTH(40,0)
+#JMP($4073A)
+What clothes do [VAR0] people wear?<END>
+
+//[WORD1]と 仲がイイ人 って だぁれ？
+#FIXEDLENGTH(32,0)
+#JMP($4481E)
+Who's close to [WORD1]?<END>
+
+//[VAR1]の人
+#FIXEDLENGTH(7,0)
+#JMP($4D8E2)
+[VAR1] person<END>
+
+//[VAR0]の人の 体で セクシーなの って どこ？
+#FIXEDLENGTH(39,0)
+#JMP($5635A)
+Where is a [VAR0] person's body sexy?<END>
+
+//[VAR0]の人の体で どの辺が 気になる？
+#FIXEDLENGTH(33,0)
+#JMP($5BBEE)
+Which part of a [VAR0] person's body interests you?<END>
+
+//[VAR0]の人の体、どの辺が 好き？
+#FIXEDLENGTH(28,0)
+#JMP($5CE50)
+Which part of a [VAR0] person's body do you like?<END>
+
+//[VAR1]の人
+#FIXEDLENGTH(7,0)
+#JMP($5D268)
+[VAR1] person<END>
+
+//[VAR0]の人
+#FIXEDLENGTH(7,0)
+#JMP($5E01A)
+[VAR0] person<END>
+
+//[VAR2]の人
+#FIXEDLENGTH(7,0)
+#JMP($62E86)
+[VAR2] person<END>
+
+//[VAR0]の人
+#FIXEDLENGTH(7,0)
+#JMP($639C8)
+[VAR0] person<END>
+
+//[WORD3]と 仲良さそうな人、おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($67F12)
+Tell me someone close to [WORD3]～<END>
+
+//[WORD1]マニア
+#FIXEDLENGTH(11,0)
+#JMP($768C1)
+[WORD1] maniac<END>
+
+//[VAR0]トモダチ
+#FIXEDLENGTH(11,0)
+#JMP($84380)
+[VAR0] friend<END>
+
+//わ〜い！[LR][VAR1]する[NYA]
+#FIXEDLENGTH(20,0)
+#JMP($89FF4)
+Yay![LR][VAR1] [NYA]<$04><END>
+
+//[VAR0]の 回線が切断した[NYA]…
+#FIXEDLENGTH(26,0)
+#JMP($8A2E1)
+[VAR0]'s line got cut off [NYA]…<$04><END>
+
+//[WORD0][LR]おそいニャ〜？
+#FIXEDLENGTH(21,0)
+#JMP($8A519)
+[WORD0][LR]You're late, nya～?<$04><END>
+
+//[WORD0][LR]まだか[NYA]？
+#FIXEDLENGTH(18,0)
+#JMP($8A59B)
+[WORD0][LR]Not yet, [NYA]?<$04><END>
+
+//[WORD0][LR]がんばれ〜！
+#FIXEDLENGTH(19,0)
+#JMP($8A5DC)
+[WORD0][LR]Do your best～!<$04><END>
