@@ -27,7 +27,8 @@ Do not assume you can test end-to-end. See "Testing" below.
 | `patches/` | Atlas text scripts. `boot.txt` and per-character message files. |
 | `textures/GUI/` | English UI textures as `.png`, in per-menu folders. Exported from private vector sources, not edited in place. |
 | `xmb/` | Game icon and background shown in the XMB / PPSSPP menu. |
-| `scripts/` | Python and batch helpers for translators. Not part of the build. |
+| `scripts/pool_build.py` | Last build step, run by `build.sh`/`build.cmd`: long-text pool, `NEKO.DIC` words, 16-character word limit. Python 3 standard library only, no new dependencies. |
+| `scripts/` | Python and batch helpers (`ksc_pool.py`, `check_patches.py`, ...). See `docs/`. |
 | `tools/` | Third-party programs. Vendored, licensed separately, do not modify. |
 | `shiftjis.tbl` | Shift-JIS character table used by Atlas for text encoding. |
 | `build/`, `extract/`, `insert/` | Generated at build time. Gitignored. |
