@@ -74,6 +74,8 @@ if "!gameiso!"=="" (
 "!sevenzip!" x -o"build" "!gameiso!"
 
 :: Write build date to game title
+FOR /f "delims=" %%G in ('powershell Get-Date -format "yyyy-MM-dd HH:mm"') do @set _datetime=%%G
+
 echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 
 #VAR(Table, TABLE)^
@@ -86,7 +88,7 @@ echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 
 #JMP($158)^
 
-Doko Demo Issyo PSP English Fan Translation (build %date% %time:~0,5%)^<END^>>patches\param.txt
+Doko Demo Issyo PSP English Fan Translation (build %_datetime%)^<END^>>patches\param.txt
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
 echo Patch game files
