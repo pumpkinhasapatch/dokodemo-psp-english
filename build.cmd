@@ -18,6 +18,7 @@ set "atlas=tools\Atlas\Atlas.exe"
 set "bpar=tools\bpar\bpar_cosmo.com"
 set "gimconv=tools\GimConv\GimConv.exe"
 set "pngquant=tools\pngquant\pngquant.exe"
+set "xdelta=tools\xdelta3\xdelta3.exe"
 set "databp=build\PSP_GAME\USRDIR\data\DATA.BP"
 :: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
 set "findexe=%SystemRoot%\System32\find.exe"
@@ -89,6 +90,14 @@ echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 #JMP($158)^
 
 Doko Demo Issyo PSP English Fan Translation (build %_datetime%)^<END^>>patches\param.txt
+
+echo Apply IME patch
+copy /Y "build\PSP_GAME\SYSDIR\BOOT.BIN" "extract\BOOT.BIN"
+wine tools/xdelta3/xdelta3.exe decode -f -s "extract\BOOT.BIN" patches/ime/boot_ime_patch.xdelta "build\PSP_GAME\SYSDIR\BOOT.BIN"
+cd patches/ime
+%bpar% id "%baseDir%%databp%" "GUI\DIC\NJBASE.A"
+%bpar% id "%baseDir%%databp%" "GUI\DIC\NJLEARN.A"
+cd %baseDir%
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
 echo Patch game files

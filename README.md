@@ -168,6 +168,7 @@ You can also provide financial support to pumpkinhasapatch. I spend a lot of tim
 - **[pumpkinhasapatch](https://github.com/pumpkinhasapatch)** - Build script and Atlas script programming, project documentation, Toro's messages and dialogue, quality assurance.
 - **cms7_** - Creator of the [Suzuki Station website](https://suzukistation.neocities.org) and translator of some of Suzuki and Jun's messages and diary entries from the game.
 - **[swagtoy](https://swag.toys)** - Developed the [ddi-tools](https://github.com/pumpkinhasapatch/ddi-tools) set of scripts including the **bpar** archiving tool for the game's DATA.BP file, which made it possible to read and modify most of the game's data.
+- **[verkkarscd](https://github.com/verkkarscd)** - IME word prediction patch and Chinese translation team
 
 ### Dependency programs used by build scripts:
 The following programs are included in the `tools` folder or required for the `build.cmd` and `build.sh` scripts to work. They are used under a different license not covered by the GPL. These programs are also open to changes (except GimConv) and the source code can be found on the linked webpages:
@@ -175,6 +176,7 @@ The following programs are included in the `tools` folder or required for the `b
 - [Atlas v1.12 by Steve Monaco "Klarth"](https://github.com/stevemonaco/Atlas) (older versions at [Romhacking.net](https://www.romhacking.net/utilities/224)) - A text patching tool and scripting language to insert new text over the Doko Demo Issyo game data.
 - bpar by swagtoys - https://code.neko.rehab/ddi-tools/file (dead link, [archived](https://github.com/pumpkinhasapatch/ddi-tools)) - To extract and insert files from the game's proprietary DATA.BP archive.
 - Sony's GimConv - A freeware/proprietary program for Windows developed by Sony for converting PNG images to the GIM format the game uses. GimConv is not included with the Patcher due to copyright reasons, and you may need to add it to the `tools` folder yourself.
+- [xdelta3](https://github.com/jmacd/xdelta) - open-source binary diff, delta/differential compression tools
 
 ### Other people who indirectly helped:
 - [Suzuki Log](https://suzukilog.jimdofree.com/) for transcribing some of Suzuki's text from the game into Japanese.

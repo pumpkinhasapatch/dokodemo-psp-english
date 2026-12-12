@@ -328,6 +328,14 @@ cp -f xmb/PIC0.png build/PSP_GAME/PIC0.PNG
 # Animated game icon made with PSMF Stream Composer Suite
 cp -f xmb/ICON1.PMF build/PSP_GAME/ICON1.PMF
 
+echo Apply IME patch
+cp "build/PSP_GAME/SYSDIR/BOOT.BIN" "extract/BOOT.BIN"
+wine tools/xdelta3/xdelta3.exe decode -f -s "extract\BOOT.BIN" patches/ime/boot_ime_patch.xdelta "build\PSP_GAME\SYSDIR\BOOT.BIN"
+cd patches/ime
+"$baseDir/tools/bpar/bpar" id "$baseDir/build/PSP_GAME/USRDIR/data/DATA.BP" "GUI\DIC\NJBASE.A"
+"$baseDir/tools/bpar/bpar" id "$baseDir/build/PSP_GAME/USRDIR/data/DATA.BP" "GUI\DIC\NJLEARN.A"
+cd "$baseDir"
+
 echo Writing patches/boot.txt to build/PSP_GAME/SYSDIR/BOOT.BIN...
 wine tools/Atlas/Atlas.exe build/PSP_GAME/SYSDIR/BOOT.BIN patches/boot.txt
 

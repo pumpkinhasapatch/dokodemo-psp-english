@@ -1,0 +1,65 @@
+{
+  "note": "English IME dictionary build for Doko Demo Issyo (UCJS10002).",
+  "source_wordlist": "child / all-ages English common-word list, 12889 lines (original local file name is non-ASCII)",
+  "wordfile_sha256": "2175b4a6f362c55e6b0dd40a2158ce453f2ce460c069e6d301d4e0f412bb6540",
+  "clean_stats": {
+    "raw_lines": 12889,
+    "blank": 0,
+    "rejected": 0,
+    "dropped_long": 0,
+    "kept": 12802,
+    "dup_exact": 87
+  },
+  "unique_keys": 12775,
+  "kept_entries": 12802,
+  "dropped": 0,
+  "reading_keys": 17449,
+  "nodes": 33225,
+  "pool_bytes": 430507,
+  "padding_bytes": 8,
+  "prediction_entries": 1,
+  "prediction_by_initial": {
+    "a": 1184,
+    "b": 1008,
+    "c": 1622,
+    "d": 969,
+    "e": 754,
+    "f": 804,
+    "g": 575,
+    "h": 647,
+    "i": 588,
+    "j": 238,
+    "k": 156,
+    "l": 590,
+    "m": 866,
+    "n": 403,
+    "o": 435,
+    "p": 1354,
+    "q": 75,
+    "r": 906,
+    "s": 2096,
+    "t": 930,
+    "u": 275,
+    "v": 275,
+    "w": 573,
+    "x": 8,
+    "y": 84,
+    "z": 34
+  },
+  "prefix_index_entries": 36052,
+  "prefix_keys": 6391,
+  "max_key_len": 19,
+  "max_display_len": 22,
+  "payloads": [
+    {
+      "name": "NJBASE_EN.A",
+      "size": 629989,
+      "sha256": "e67a0a6ccb62bb30a1b1ecfd64b19a0776f358fa692de6224258cac891bb5454"
+    },
+    {
+      "name": "NJLEARN_EN.A",
+      "size": 52116,
+      "sha256": "887e001df8f6c3e7f2dd3cdf66b6420e2428eabd420e220509a468cbc44b813a"
+    }
+  ]
+}

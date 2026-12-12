@@ -1,0 +1,377 @@
+Letter-by-letter typing walkthrough
+Every line below is the real output of the game's own lookup code (Unicorn),
+running against the dictionary files shipped in payload/ of this package.
+The '<==' marker shows the keystroke at which the target word first appears
+in the candidate list.
+
+OK  school       appears at 'sc'
+      s          n=200  S SC SD SK so St …(200)
+      sc         n=103  SC scar scald scale scalp scamp …(103) <==
+      sch        n=14   scheme school scholar schools schedule scholars …(14)
+      scho       n=3    school scholar schools
+      schoo      n=0    (no candidates)
+      school     n=1    school
+
+OK  computer     appears at 'com'
+      c          n=200  CA CO Co CT cab can …(200)
+      co         n=200  CO Co COD cod cop cow …(200)
+      com        n=123  coma comb come comes comet comic …(123) <==
+      comp       n=3    compel comply compact
+      compu      n=0    (no candidates)
+      comput     n=0    (no candidates)
+      compute    n=1    compute
+      computer   n=1    computer
+
+OK  hello        appears at 'h'
+      h          n=200  ha he HI hi ho had …(200) <==
+      he         n=109  he hed hen her hes hey …(109)
+      hel        n=19   held hell help Helen hello helps …(19)
+      hell       n=2    hell hello
+      hello      n=1    hello
+
+OK  book         appears at 'b'
+      b          n=200  BC be by bad bag bar …(200) <==
+      bo         n=112  Bob boo bow box boy boat …(112)
+      boo        n=16   boo book boom boot books Boone …(16)
+      book       n=3    book books booklet
+
+OK  cat          appears at 'c'
+      c          n=200  CA CO Co CT cab can …(200) <==
+      ca         n=200  CA cab can cap car cat …(200)
+      cat        n=20   cat cats catch cattle catalog catcher …(20)
+
+OK  dog          appears at 'd'
+      d          n=200  DE do Dr dad dam Dan …(200) <==
+      do         n=67   do dog Don dot dock does …(67)
+      dog        n=2    dog dogs
+
+OK  apple        appears at 'a'
+      a          n=200  a AB AL am an AR …(200) <==
+      ap         n=67   Apr Apt apt apart apple apply …(67)
+      app        n=52   apple apply appeal appear apples apparel …(52)
+      appl       n=3    apple apply apples
+      apple      n=1    apple
+
+OK  water        appears at 'w'
+      w          n=200  W WA we WI WV WY …(200) <==
+      wa         n=110  WA war was wax way wade …(110)
+      wat        n=17   watch water waters watery Watson watched …(17)
+      wate       n=2    water waters
+      water      n=1    water
+
+OK  orange       appears at 'o'
+      o          n=200  of OH oh OK ON on …(200) <==
+      or         n=43   OR or ore oral ores orbit …(43)
+      ora        n=3    oral orange oranges
+      oran       n=2    orange oranges
+      orang      n=0    (no candidates)
+      orange     n=1    orange
+
+OK  friend       appears at 'fr'
+      f          n=200  FL ft fan far fat Feb …(200)
+      fr         n=84   Fri fro fry Fred free fret …(84) <==
+      fri        n=16   Fri fried Friday friend fright fringe …(16)
+      frie       n=3    fried friend friends
+      frien      n=0    (no candidates)
+      friend     n=1    friend
+
+OK  family       appears at 'fa'
+      f          n=200  FL ft fan far fat Feb …(200)
+      fa         n=105  fan far fat face fact fade …(105) <==
+      fam        n=8    fame famed family famine famous familys …(8)
+      fami       n=3    family famine familys
+      famil      n=0    (no candidates)
+      family     n=1    family
+
+OK  happy        appears at 'h'
+      h          n=200  ha he HI hi ho had …(200) <==
+      ha         n=137  ha had Hal ham has hat …(137)
+      hap        n=12   happy happen happens happier happily happened …(12)
+      happ       n=3    happy happen happens
+      happy      n=1    happy
+
+OK  summer       appears at 'su'
+      s          n=200  S SC SD SK so St …(200)
+      su         n=173  sub Sue sum Sun sun such …(173) <==
+      sum        n=10   sum sums summer summit summon summary …(10)
+      summ       n=2    summer summit
+      summe      n=0    (no candidates)
+      summer     n=1    summer
+
+OK  winter       appears at 'wi'
+      w          n=200  W WA we WI WV WY …(200)
+      wi         n=87   WI win wit wide wife wild …(87) <==
+      win        n=26   win wind wine wing wink wins …(26)
+      wint       n=2    winter wintry
+      winte      n=0    (no candidates)
+      winter     n=1    winter
+
+OK  yellow       appears at 'y'
+      y          n=52   yd yr YT yes yet you …(52) <==
+      ye         n=15   yes yet yeah year yell years …(15)
+      yel        n=6    yell yells yelled yellow yelling Yellowstone
+      yell       n=2    yell yells
+      yello      n=0    (no candidates)
+      yellow     n=1    yellow
+
+OK  zebra        appears at 'z'
+      z          n=15   zoo zero Zeus zinc zone zoos …(15) <==
+      ze         n=6    zero Zeus zebra zeros zebras zenith
+      zeb        n=2    zebra zebras
+      zebr       n=2    zebra zebras
+      zebra      n=1    zebra
+
+OK  banana       appears at 'ba'
+      b          n=200  BC be by bad bag bar …(200)
+      ba         n=146  bad bag bar bat bay babe …(146) <==
+      ban        n=17   band bang bank bands banjo banks …(17)
+      bana       n=2    banana bananas
+      banan      n=0    (no candidates)
+      banana     n=1    banana
+
+OK  flower       appears at 'fl'
+      f          n=200  FL ft fan far fat Feb …(200)
+      fl         n=87   FL flu fly flag flap flat …(87) <==
+      flo        n=26   flow float flock flood floor flour …(26)
+      flow       n=3    flow flown flows
+      flowe      n=0    (no candidates)
+      flower     n=1    flower
+
+OK  garden       appears at 'g'
+      g          n=200  GA go gap gas gay gee …(200) <==
+      ga         n=54   GA gap gas gay gain gale …(54)
+      gar        n=9    Gary garage garden garlic garbage gardens …(9)
+      gard       n=3    garden gardens gardener
+      garde      n=0    (no candidates)
+      garden     n=1    garden
+
+OK  music        appears at 'm'
+      m          n=200  MA Ma MB MD ME me …(200) <==
+      mu         n=47   mud much mule must mute muddy …(47)
+      mus        n=19   must music muscle museum musket mustnt …(19)
+      musi       n=3    music musical musician
+      music      n=1    music
+
+OK  pencil       appears at 'pe'
+      p          n=200  PA Pa PE Pl pm PO …(200)
+      pe         n=147  PE pea peg pen per pet …(147) <==
+      pen        n=20   pen Penn pens penny pencil penalty …(20)
+      penc       n=2    pencil pencils
+      penci      n=0    (no candidates)
+      pencil     n=1    pencil
+
+OK  picture      appears at 'pi'
+      p          n=200  PA Pa PE Pl pm PO …(200)
+      pi         n=72   pie pig pin pit pick pier …(72) <==
+      pic        n=13   pick picks picked pickle picnic piccolo …(13)
+      pict       n=3    picture pictured pictures
+      pictu      n=0    (no candidates)
+      pictur     n=0    (no candidates)
+      picture    n=1    picture
+
+OK  teacher      appears at 'te'
+      t          n=200  TN to TV TX tag tan …(200)
+      te         n=102  tea Ted ten team tear tell …(102) <==
+      tea        n=17   tea team tear teach teams tears …(17)
+      teac       n=2    teach teacher
+      teach      n=1    teach
+      teache     n=0    (no candidates)
+      teacher    n=1    teacher
+
+OK  student      appears at 'st'
+      s          n=200  S SC SD SK so St …(200)
+      st         n=200  St Stan star stay stem step …(200) <==
+      stu        n=25   stuck study stuff stump stung stunt …(25)
+      stud       n=2    study studio
+      stude      n=0    (no candidates)
+      studen     n=0    (no candidates)
+      student    n=1    student
+
+OK  morning      appears at 'mo'
+      m          n=200  MA Ma MB MD ME me …(200)
+      mo         n=147  MO mo mom Mon mop mow …(147) <==
+      mor        n=16   more moral Morse morale Morgan mormor …(16)
+      morn       n=3    morning mornings morningglory
+      morni      n=0    (no candidates)
+      mornin     n=0    (no candidates)
+      morning    n=1    morning
+
+OK  night        appears at 'n'
+      n          n=200  N NB NC ND NE NF …(200) <==
+      ni         n=25   nice Nick Nile nine nicer niece …(25)
+      nig        n=6    night nights Nigeria nightfall nightgown nighttime
+      nigh       n=3    night nights nightfall
+      night      n=1    night
+
+OK  table        appears at 't'
+      t          n=200  TN to TV TX tag tan …(200) <==
+      ta         n=73   tag tan tap tar tax tack …(73)
+      tab        n=5    table tables tablet tablets tablecloth
+      tabl       n=2    table tables
+      table      n=1    table
+
+OK  chair        appears at 'c'
+      c          n=200  CA CO Co CT cab can …(200) <==
+      ch         n=189  chap chat chef Chet chew chic …(189)
+      cha        n=64   chap chat chain chair chalk chant …(64)
+      chai       n=3    chain chair chains
+      chair      n=1    chair
+
+OK  window       appears at 'wi'
+      w          n=200  W WA we WI WV WY …(200)
+      wi         n=87   WI win wit wide wife wild …(87) <==
+      win        n=26   win wind wine wing wink wins …(26)
+      wind       n=2    wind winds
+      windo      n=0    (no candidates)
+      window     n=1    window
+
+OK  bread        appears at 'br'
+      b          n=200  BC be by bad bag bar …(200)
+      br         n=114  brew brow braid brain brake brand …(114) <==
+      bre        n=21   brew bread break breed breaks breast …(21)
+      brea       n=3    bread break breaks
+      bread      n=1    bread
+
+OK  milk         appears at 'm'
+      m          n=200  MA Ma MB MD ME me …(200) <==
+      mi         n=116  MI mid mix mice Mike mild …(116)
+      mil        n=22   mild mile milk mill miles milky …(22)
+      milk       n=3    milk milky milked
+
+OK  rabbit       appears at 'r'
+      r          n=200  RD Rd RI rag ram ran …(200) <==
+      ra         n=98   rag ram ran rat raw ray …(98)
+      rab        n=2    rabbit rabbits
+      rabb       n=2    rabbit rabbits
+      rabbi      n=0    (no candidates)
+      rabbit     n=1    rabbit
+
+OK  tiger        appears at 't'
+      t          n=200  TN to TV TX tag tan …(200) <==
+      ti         n=45   tie Tim tin tip tick tide …(45)
+      tig        n=6    tiger tight tigers tighten tighter tightly
+      tige       n=2    tiger tigers
+      tiger      n=1    tiger
+
+OK  monkey       appears at 'mo'
+      m          n=200  MA Ma MB MD ME me …(200)
+      mo         n=147  MO mo mom Mon mop mow …(147) <==
+      mon        n=27   Mon money monks month Monday monkey …(27)
+      monk       n=3    monks monkey monkeys
+      monke      n=0    (no candidates)
+      monkey     n=1    monkey
+
+OK  elephant     appears at 'el'
+      e          n=200  E ear eat eel egg ego …(200)
+      el         n=49   elf Elia else elbow elder elect …(49) <==
+      ele        n=26   elect eleven elected elegant element electing …(26)
+      elep       n=2    elephant elephants
+      eleph      n=0    (no candidates)
+      elepha     n=0    (no candidates)
+      elephan    n=0    (no candidates)
+      elephant   n=1    elephant
+
+OK  umbrella     appears at 'u'
+      u          n=153  up us UT UV UFO USA …(153) <==
+      um         n=3    umpire umbrella umbrellas
+      umb        n=2    umbrella umbrellas
+      umbr       n=2    umbrella umbrellas
+      umbre      n=0    (no candidates)
+      umbrel     n=0    (no candidates)
+      umbrell    n=0    (no candidates)
+      umbrella   n=1    umbrella
+
+OK  xylophone    appears at 'x'
+      x          n=2    xray xylophone <==
+      xy         n=1    xylophone
+      xyl        n=1    xylophone
+      xylo       n=1    xylophone
+      xylop      n=0    (no candidates)
+      xyloph     n=0    (no candidates)
+      xylopho    n=0    (no candidates)
+      xylophon   n=0    (no candidates)
+      xylophone  n=1    xylophone
+
+OK  question     appears at 'q'
+      q          n=54   QC quit quiz quack quail quake …(54) <==
+      qu         n=53   quit quiz quack quail quake quart …(53)
+      que        n=9    queen queer Quebec quench question questions …(9)
+      ques       n=3    question questions questioned
+      quest      n=0    (no candidates)
+      questi     n=0    (no candidates)
+      questio    n=0    (no candidates)
+      question   n=1    question
+
+OK  village      appears at 'v'
+      v          n=176  VA VT van Vic vow vain …(176) <==
+      vi         n=65   Vic vice view vine views vigor …(65)
+      vil        n=4    village villain villages villagers
+      vill       n=2    village villain
+      villa      n=0    (no candidates)
+      villag     n=0    (no candidates)
+      village    n=1    village
+
+OK  jump         appears at 'j'
+      j          n=146  Jr jam Jan jar jaw Jay …(146) <==
+      ju         n=39   jug Juan Judy July jump June …(39)
+      jum        n=6    jump jumps jumble jumped jumper jumping
+      jump       n=3    jump jumps jumped
+
+OK  quiet        appears at 'q'
+      q          n=54   QC quit quiz quack quail quake …(54) <==
+      qu         n=53   quit quiz quack quail quake quart …(53)
+      qui        n=15   quit quiz quick quiet quilt quite …(15)
+      quie       n=3    quiet quieter quietly
+      quiet      n=1    quiet
+
+OK  kite         appears at 'k'
+      k          n=100  KS KY Kay Ken key kid …(100) <==
+      ki         n=39   kid Kim kit kick kids kill …(39)
+      kit        n=7    kit kite kites kitty kitten kitchen …(7)
+      kite       n=2    kite kites
+
+OK  zoo          appears at 'z'
+      z          n=15   zoo zero Zeus zinc zone zoos …(15) <==
+      zo         n=6    zoo zone zoos zones zoology zooming
+      zoo        n=4    zoo zoos zoology zooming
+
+OK  queen        appears at 'q'
+      q          n=54   QC quit quiz quack quail quake …(54) <==
+      qu         n=53   quit quiz quack quail quake quart …(53)
+      que        n=9    queen queer Quebec quench question questions …(9)
+      quee       n=2    queen queer
+      queen      n=1    queen
+
+OK  quiz         appears at 'q'
+      q          n=54   QC quit quiz quack quail quake …(54) <==
+      qu         n=53   quit quiz quack quail quake quart …(53)
+      qui        n=15   quit quiz quick quiet quilt quite …(15)
+      quiz       n=3    quiz quizzed quizzes
+
+OK  yes          appears at 'y'
+      y          n=52   yd yr YT yes yet you …(52) <==
+      ye         n=15   yes yet yeah year yell years …(15)
+      yes        n=3    yes yesterday yesterdays
+
+OK  xray         appears at 'x'
+      x          n=2    xray xylophone <==
+      xr         n=1    xray
+      xra        n=1    xray
+      xray       n=1    xray
+
+OK  one          appears at 'o'
+      o          n=200  of OH oh OK ON on …(200) <==
+      on         n=16   ON on one once ones only …(16)
+      one        n=7    one ones oneway onehalf oneself onethird …(7)
+
+OK  two          appears at 't'
+      t          n=200  TN to TV TX tag tan …(200) <==
+      tw         n=27   two twig twin Twain twice twigs …(27)
+      two        n=2    two twothirds
+
+OK  three        appears at 't'
+      t          n=200  TN to TV TX tag tan …(200) <==
+      th         n=129  the thy than that thee them …(129)
+      thr        n=26   three threw throw thread threat thrift …(26)
+      thre       n=2    three threw
+      three      n=1    three
