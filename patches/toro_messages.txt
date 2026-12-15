@@ -1982,7 +1982,7 @@ Say again<END>
 #JMP($6CF9)
 [WORD0] huh,[LR]what's that?<END>
 
-#JMP($6E11)
+#JMP($6E10)
 [WORD0] eh…[LR]What's that?<END>
 
 #JMP($7069)

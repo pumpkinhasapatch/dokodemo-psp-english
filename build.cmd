@@ -91,13 +91,20 @@ echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 
 Doko Demo Issyo PSP English Fan Translation (build %_datetime%)^<END^>>patches\param.txt
 
+:: English IME: patch BOOT.BIN with xdelta and put the two dictionaries into DATA.BP
 echo Apply IME patch
-copy /Y "build\PSP_GAME\SYSDIR\BOOT.BIN" "extract\BOOT.BIN"
-wine tools/xdelta3/xdelta3.exe decode -f -s "extract\BOOT.BIN" patches/ime/boot_ime_patch.xdelta "build\PSP_GAME\SYSDIR\BOOT.BIN"
-cd patches/ime
-%bpar% id "%baseDir%%databp%" "GUI\DIC\NJBASE.A"
-%bpar% id "%baseDir%%databp%" "GUI\DIC\NJLEARN.A"
-cd %baseDir%
+if not exist "extract" mkdir "extract"
+copy /Y "build\PSP_GAME\SYSDIR\BOOT.BIN" "extract\BOOT.BIN" >nul
+"%xdelta%" decode -f -s "extract\BOOT.BIN" "patches\ime\boot_ime_patch.xdelta" "build\PSP_GAME\SYSDIR\BOOT.BIN"
+if errorlevel 1 (
+    echo The IME patch could not be applied to BOOT.BIN.
+    pause
+    goto End
+)
+pushd patches\ime
+"%baseDir%%bpar%" id "%baseDir%%databp%" "GUI\DIC\NJBASE.A"
+"%baseDir%%bpar%" id "%baseDir%%databp%" "GUI\DIC\NJLEARN.A"
+popd
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
 echo Patch game files
