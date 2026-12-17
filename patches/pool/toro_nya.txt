@@ -1,0 +1,7 @@
+// The "meow" suffix (string table entry 0) is printed straight after a typed word,
+// e.g. "Cya" + "meow" showed as "Cyameow". A leading space fixes it (5 bytes > 4: pooled).
+
+//ニャ
+#FIXEDLENGTH(4,0)
+#JMP($8E1C8)
+ meow<END>

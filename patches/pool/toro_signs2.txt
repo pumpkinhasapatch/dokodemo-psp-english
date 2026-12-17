@@ -1,0 +1,2592 @@
+// Toro string table: reply choices (0x995E4-0x9AC2E)
+// Draft machine translation, unreviewed.
+
+//抱きしめたい
+#FIXEDLENGTH(12,0)
+#JMP($995E4)
+Want to hug tight<END>
+
+//を
+#FIXEDLENGTH(2,0)
+#JMP($995F1)
+(object marker)<END>
+
+//あるよね
+#FIXEDLENGTH(8,0)
+#JMP($995F4)
+You do, right<END>
+
+//ないかな…
+#FIXEDLENGTH(10,0)
+#JMP($995FD)
+Maybe not…<END>
+
+//そうかもね
+#FIXEDLENGTH(10,0)
+#JMP($99608)
+Maybe so<END>
+
+//そうだとイイな…
+#FIXEDLENGTH(16,0)
+#JMP($99613)
+I hope so…<END>
+
+//困りはしないよ〜
+#FIXEDLENGTH(16,0)
+#JMP($99624)
+It won't trouble me<END>
+
+//がんばれ
+#FIXEDLENGTH(8,0)
+#JMP($99635)
+Good luck<END>
+
+//目指すのか…
+#FIXEDLENGTH(12,0)
+#JMP($9963E)
+Aiming for it, huh…<END>
+
+//大変だね
+#FIXEDLENGTH(8,0)
+#JMP($9964B)
+That's tough<END>
+
+//いろんな人
+#FIXEDLENGTH(10,0)
+#JMP($99654)
+Many kinds of people<END>
+
+//なってくれ
+#FIXEDLENGTH(10,0)
+#JMP($9965F)
+Become one<END>
+
+//どうやって？
+#FIXEDLENGTH(12,0)
+#JMP($9966A)
+How?<END>
+
+//忙しい
+#FIXEDLENGTH(6,0)
+#JMP($99677)
+Busy<END>
+
+//ヒマ〜
+#FIXEDLENGTH(6,0)
+#JMP($9967E)
+Free～<END>
+
+//て
+#FIXEDLENGTH(2,0)
+#JMP($99685)
+Hand<END>
+
+//みぎて
+#FIXEDLENGTH(6,0)
+#JMP($99688)
+Right hand<END>
+
+//右手
+#FIXEDLENGTH(4,0)
+#JMP($9968F)
+Right hand<END>
+
+//ひだりて
+#FIXEDLENGTH(8,0)
+#JMP($99694)
+Left hand<END>
+
+//左手
+#FIXEDLENGTH(4,0)
+#JMP($9969D)
+Left hand<END>
+
+//りょうて
+#FIXEDLENGTH(8,0)
+#JMP($996A2)
+Both hands<END>
+
+//両手
+#FIXEDLENGTH(4,0)
+#JMP($996AB)
+Both hands<END>
+
+//予定ある
+#FIXEDLENGTH(8,0)
+#JMP($996B0)
+I have plans<END>
+
+//予定ない
+#FIXEDLENGTH(8,0)
+#JMP($996B9)
+No plans<END>
+
+//お買い物
+#FIXEDLENGTH(8,0)
+#JMP($996C2)
+Shopping<END>
+
+//出ないよ
+#FIXEDLENGTH(8,0)
+#JMP($996CB)
+Doesn't come out<END>
+
+//テストあるの？
+#FIXEDLENGTH(14,0)
+#JMP($996D4)
+Is there a test?<END>
+
+//確かめるの？
+#FIXEDLENGTH(12,0)
+#JMP($996E3)
+Will you check?<END>
+
+//似合うよ
+#FIXEDLENGTH(8,0)
+#JMP($996F0)
+It suits you<END>
+
+//似合わないな
+#FIXEDLENGTH(12,0)
+#JMP($996F9)
+Doesn't suit you<END>
+
+//そうかな？
+#FIXEDLENGTH(10,0)
+#JMP($99706)
+You think?<END>
+
+//照れるな〜
+#FIXEDLENGTH(10,0)
+#JMP($99711)
+I'm blushing～<END>
+
+//え〜
+#FIXEDLENGTH(4,0)
+#JMP($9971C)
+Ehh～<END>
+
+//そんな〜
+#FIXEDLENGTH(8,0)
+#JMP($99721)
+No way～<END>
+
+//オニよめ
+#FIXEDLENGTH(8,0)
+#JMP($9972A)
+Demon bride<END>
+
+//ナイスガイ
+#FIXEDLENGTH(10,0)
+#JMP($99733)
+Nice guy<END>
+
+//泣き虫
+#FIXEDLENGTH(6,0)
+#JMP($9973E)
+Crybaby<END>
+
+//ちがうよ
+#FIXEDLENGTH(8,0)
+#JMP($99745)
+No, it's not<END>
+
+//しゃくし
+#FIXEDLENGTH(8,0)
+#JMP($9974E)
+Rice paddle<END>
+
+//泣いた
+#FIXEDLENGTH(6,0)
+#JMP($99757)
+Cried<END>
+
+//泣きはしなかった
+#FIXEDLENGTH(16,0)
+#JMP($9975E)
+Didn't cry<END>
+
+//日本
+#FIXEDLENGTH(4,0)
+#JMP($9976F)
+Japan<END>
+
+//大きいの？
+#FIXEDLENGTH(10,0)
+#JMP($99774)
+A big one?<END>
+
+//ドロボー
+#FIXEDLENGTH(8,0)
+#JMP($9977F)
+Thief!<END>
+
+//気をつけるよ
+#FIXEDLENGTH(12,0)
+#JMP($99788)
+I'll be careful<END>
+
+//大切だからね
+#FIXEDLENGTH(12,0)
+#JMP($99795)
+It's important<END>
+
+//月〜金
+#FIXEDLENGTH(6,0)
+#JMP($997A2)
+Mon～Fri<END>
+
+//もう終わった
+#FIXEDLENGTH(12,0)
+#JMP($997A9)
+Already over<END>
+
+//ネコ１枚か…
+#FIXEDLENGTH(12,0)
+#JMP($997B6)
+One cat sheet, huh…<END>
+
+//書いてないね
+#FIXEDLENGTH(12,0)
+#JMP($997C3)
+Nothing written<END>
+
+//電子レンジ
+#FIXEDLENGTH(10,0)
+#JMP($997D0)
+Microwave<END>
+
+//ポスター
+#FIXEDLENGTH(8,0)
+#JMP($997DB)
+Poster<END>
+
+//そうそう
+#FIXEDLENGTH(8,0)
+#JMP($997E4)
+Right, right<END>
+
+//されれば
+#FIXEDLENGTH(8,0)
+#JMP($997ED)
+If it's done to you<END>
+
+//すれば
+#FIXEDLENGTH(6,0)
+#JMP($997F6)
+If you do it<END>
+
+//そうだね
+#FIXEDLENGTH(8,0)
+#JMP($997FD)
+That's right<END>
+
+//ステキな所だね
+#FIXEDLENGTH(14,0)
+#JMP($99806)
+What a lovely place<END>
+
+//そうでもないよ
+#FIXEDLENGTH(14,0)
+#JMP($99815)
+Not really<END>
+
+//いっぱい？
+#FIXEDLENGTH(10,0)
+#JMP($99824)
+A lot?<END>
+
+//全員にか
+#FIXEDLENGTH(8,0)
+#JMP($9982F)
+For everyone, huh<END>
+
+//ムリです
+#FIXEDLENGTH(8,0)
+#JMP($99838)
+Can't do it<END>
+
+//体に悪い
+#FIXEDLENGTH(8,0)
+#JMP($99841)
+Bad for the body<END>
+
+//どんな方法
+#FIXEDLENGTH(10,0)
+#JMP($9984A)
+What method?<END>
+
+//ヤメる気ないから…
+#FIXEDLENGTH(18,0)
+#JMP($99855)
+I won't quit…<END>
+
+//ドキドキを？
+#FIXEDLENGTH(12,0)
+#JMP($99868)
+Heart racing?<END>
+
+//恋と勘違い？
+#FIXEDLENGTH(12,0)
+#JMP($99875)
+Mistaking it for love?<END>
+
+//コドモ用
+#FIXEDLENGTH(8,0)
+#JMP($99882)
+For kids<END>
+
+//オトナ用
+#FIXEDLENGTH(8,0)
+#JMP($9988B)
+For adults<END>
+
+//安物の
+#FIXEDLENGTH(6,0)
+#JMP($99894)
+Cheap<END>
+
+//ブランド物の
+#FIXEDLENGTH(12,0)
+#JMP($9989B)
+Designer<END>
+
+//オーダーメイド
+#FIXEDLENGTH(14,0)
+#JMP($998A8)
+Custom-made<END>
+
+//ケッコン式
+#FIXEDLENGTH(10,0)
+#JMP($998B7)
+Wedding<END>
+
+//他の人
+#FIXEDLENGTH(6,0)
+#JMP($998C2)
+Someone else<END>
+
+//好きな人
+#FIXEDLENGTH(8,0)
+#JMP($998C9)
+Someone I like<END>
+
+//そうなんだ
+#FIXEDLENGTH(10,0)
+#JMP($998D2)
+I see<END>
+
+//あさくさ
+#FIXEDLENGTH(8,0)
+#JMP($998DD)
+Asakusa<END>
+
+//危ないからヤメな
+#FIXEDLENGTH(16,0)
+#JMP($998E6)
+Don't, it's dangerous<END>
+
+//おトモダチ
+#FIXEDLENGTH(10,0)
+#JMP($998F7)
+Friend<END>
+
+//LOVE
+#FIXEDLENGTH(4,0)
+#JMP($99902)
+LOVE<END>
+
+//命
+#FIXEDLENGTH(2,0)
+#JMP($99907)
+Life<END>
+
+//高い
+#FIXEDLENGTH(4,0)
+#JMP($9990A)
+Expensive<END>
+
+//そうでもない
+#FIXEDLENGTH(12,0)
+#JMP($9990F)
+Not really<END>
+
+//むずかしいね
+#FIXEDLENGTH(12,0)
+#JMP($9991C)
+It's hard<END>
+
+//カッコ悪いよ
+#FIXEDLENGTH(12,0)
+#JMP($99929)
+It's uncool<END>
+
+//おばあちゃん
+#FIXEDLENGTH(12,0)
+#JMP($99936)
+Grandma<END>
+
+//なる
+#FIXEDLENGTH(4,0)
+#JMP($99943)
+Become<END>
+
+//ならない
+#FIXEDLENGTH(8,0)
+#JMP($99948)
+Don't become<END>
+
+//ネコでも？
+#FIXEDLENGTH(10,0)
+#JMP($99951)
+Even a cat?<END>
+
+//なってる
+#FIXEDLENGTH(8,0)
+#JMP($9995C)
+Have become<END>
+
+//なってない
+#FIXEDLENGTH(10,0)
+#JMP($99965)
+Haven't become<END>
+
+//くうき
+#FIXEDLENGTH(6,0)
+#JMP($99970)
+Air<END>
+
+//空気
+#FIXEDLENGTH(4,0)
+#JMP($99977)
+Air<END>
+
+//さぁ？
+#FIXEDLENGTH(6,0)
+#JMP($9997C)
+Hmm?<END>
+
+//なんでかな？
+#FIXEDLENGTH(12,0)
+#JMP($99983)
+I wonder why?<END>
+
+//よろこぶよ
+#FIXEDLENGTH(10,0)
+#JMP($99990)
+They'll be glad<END>
+
+//言っちゃダメ！
+#FIXEDLENGTH(14,0)
+#JMP($9999B)
+Don't say it!<END>
+
+//乗ってる時にケガ？
+#FIXEDLENGTH(18,0)
+#JMP($999AA)
+Hurt while riding?<END>
+
+//からだ
+#FIXEDLENGTH(6,0)
+#JMP($999BD)
+Body<END>
+
+//カラダ
+#FIXEDLENGTH(6,0)
+#JMP($999C4)
+Body<END>
+
+//体
+#FIXEDLENGTH(2,0)
+#JMP($999CB)
+Body<END>
+
+//されて
+#FIXEDLENGTH(6,0)
+#JMP($999CE)
+Done to<END>
+
+//を おねだりしちゃう
+#FIXEDLENGTH(19,0)
+#JMP($999D5)
+Begging for it<END>
+
+//して
+#FIXEDLENGTH(4,0)
+#JMP($999E9)
+Do<END>
+
+//しちゃう
+#FIXEDLENGTH(8,0)
+#JMP($999EE)
+End up doing<END>
+
+//覚える？
+#FIXEDLENGTH(8,0)
+#JMP($999F7)
+Remember?<END>
+
+//けっこうツライよ
+#FIXEDLENGTH(16,0)
+#JMP($99A00)
+It's pretty hard<END>
+
+//心配する程でもないよ
+#FIXEDLENGTH(20,0)
+#JMP($99A11)
+Nothing to worry about<END>
+
+//ひとりぐらし
+#FIXEDLENGTH(12,0)
+#JMP($99A26)
+Living alone<END>
+
+//一人暮らし
+#FIXEDLENGTH(10,0)
+#JMP($99A33)
+Living alone<END>
+
+//さみしい
+#FIXEDLENGTH(8,0)
+#JMP($99A3E)
+Lonely<END>
+
+//シアワセ
+#FIXEDLENGTH(8,0)
+#JMP($99A47)
+Happy<END>
+
+//だまされて？
+#FIXEDLENGTH(12,0)
+#JMP($99A50)
+Been tricked?<END>
+
+//スパイ
+#FIXEDLENGTH(6,0)
+#JMP($99A5D)
+Spy<END>
+
+//え？
+#FIXEDLENGTH(4,0)
+#JMP($99A64)
+Huh?<END>
+
+//自信ある
+#FIXEDLENGTH(8,0)
+#JMP($99A69)
+Confident<END>
+
+//自信ない
+#FIXEDLENGTH(8,0)
+#JMP($99A72)
+Not confident<END>
+
+//体力に自信？
+#FIXEDLENGTH(12,0)
+#JMP($99A7B)
+Confident in your stamina?<END>
+
+//できるよ
+#FIXEDLENGTH(8,0)
+#JMP($99A88)
+I can do it<END>
+
+//それはムリ
+#FIXEDLENGTH(10,0)
+#JMP($99A91)
+That's impossible<END>
+
+//ツッコミ
+#FIXEDLENGTH(8,0)
+#JMP($99A9C)
+Comeback<END>
+
+//サボったコト？
+#FIXEDLENGTH(14,0)
+#JMP($99AA5)
+Ever skip out?<END>
+
+//毛
+#FIXEDLENGTH(2,0)
+#JMP($99AB4)
+Hair<END>
+
+//かお
+#FIXEDLENGTH(4,0)
+#JMP($99AB7)
+Face<END>
+
+//カオ
+#FIXEDLENGTH(4,0)
+#JMP($99ABC)
+Face<END>
+
+//顔
+#FIXEDLENGTH(2,0)
+#JMP($99AC1)
+Face<END>
+
+//あるよ
+#FIXEDLENGTH(6,0)
+#JMP($99AC4)
+I have<END>
+
+//ないよ
+#FIXEDLENGTH(6,0)
+#JMP($99ACB)
+I don't<END>
+
+//ウラの顔？
+#FIXEDLENGTH(10,0)
+#JMP($99AD2)
+A hidden side?<END>
+
+//も
+#FIXEDLENGTH(2,0)
+#JMP($99ADD)
+Also<END>
+
+//あると思う
+#FIXEDLENGTH(10,0)
+#JMP($99AE0)
+I think there is<END>
+
+//ないと思う
+#FIXEDLENGTH(10,0)
+#JMP($99AEB)
+I think not<END>
+
+//裏切られたコト？
+#FIXEDLENGTH(16,0)
+#JMP($99AF6)
+Ever been betrayed?<END>
+
+//持ってる
+#FIXEDLENGTH(8,0)
+#JMP($99B07)
+Have one<END>
+
+//持ってない
+#FIXEDLENGTH(10,0)
+#JMP($99B10)
+Don't have one<END>
+
+//彼女
+#FIXEDLENGTH(4,0)
+#JMP($99B1B)
+Girlfriend<END>
+
+//彼氏
+#FIXEDLENGTH(4,0)
+#JMP($99B20)
+Boyfriend<END>
+
+//エッチな本？
+#FIXEDLENGTH(12,0)
+#JMP($99B25)
+Naughty book?<END>
+
+//イタズラ
+#FIXEDLENGTH(8,0)
+#JMP($99B32)
+Prank<END>
+
+//おしいれ？
+#FIXEDLENGTH(10,0)
+#JMP($99B3B)
+Closet?<END>
+
+//体に自信？
+#FIXEDLENGTH(10,0)
+#JMP($99B46)
+Confident in your body?<END>
+
+//もちろん
+#FIXEDLENGTH(8,0)
+#JMP($99B51)
+Of course<END>
+
+//勝てるかも
+#FIXEDLENGTH(10,0)
+#JMP($99B5A)
+Might win<END>
+
+//セクシー
+#FIXEDLENGTH(8,0)
+#JMP($99B65)
+Sexy<END>
+
+//強そう
+#FIXEDLENGTH(6,0)
+#JMP($99B6E)
+Looks strong<END>
+
+//色っぽい
+#FIXEDLENGTH(8,0)
+#JMP($99B75)
+Alluring<END>
+
+//図書館
+#FIXEDLENGTH(6,0)
+#JMP($99B7E)
+Library<END>
+
+//ポテト
+#FIXEDLENGTH(6,0)
+#JMP($99B85)
+Fries<END>
+
+//ルールじゃないよ
+#FIXEDLENGTH(16,0)
+#JMP($99B8C)
+It's not a rule<END>
+
+//スプーン
+#FIXEDLENGTH(8,0)
+#JMP($99B9D)
+Spoon<END>
+
+//フォーク
+#FIXEDLENGTH(8,0)
+#JMP($99BA6)
+Fork<END>
+
+//ふぉーく
+#FIXEDLENGTH(8,0)
+#JMP($99BAF)
+Fork<END>
+
+//ハンバーガー
+#FIXEDLENGTH(12,0)
+#JMP($99BB8)
+Hamburger<END>
+
+//マナーじゃないよ
+#FIXEDLENGTH(16,0)
+#JMP($99BC5)
+It's not manners<END>
+
+//平気
+#FIXEDLENGTH(4,0)
+#JMP($99BD6)
+Fine<END>
+
+//ダメ
+#FIXEDLENGTH(4,0)
+#JMP($99BDB)
+No good<END>
+
+//自分でしてる
+#FIXEDLENGTH(12,0)
+#JMP($99BE0)
+Doing it myself<END>
+
+//エライ
+#FIXEDLENGTH(6,0)
+#JMP($99BED)
+Good job<END>
+
+//ぜんぜん
+#FIXEDLENGTH(8,0)
+#JMP($99BF4)
+Not at all<END>
+
+//ガスコンロ
+#FIXEDLENGTH(10,0)
+#JMP($99BFD)
+Gas stove<END>
+
+//ウソだと思う
+#FIXEDLENGTH(12,0)
+#JMP($99C08)
+I think it's a lie<END>
+
+//れんしゅう
+#FIXEDLENGTH(10,0)
+#JMP($99C15)
+Practice<END>
+
+//練習
+#FIXEDLENGTH(4,0)
+#JMP($99C20)
+Practice<END>
+
+//トレーニング
+#FIXEDLENGTH(12,0)
+#JMP($99C25)
+Training<END>
+
+//しないとダメ
+#FIXEDLENGTH(12,0)
+#JMP($99C32)
+Have to do it<END>
+
+//しなくてもイイ
+#FIXEDLENGTH(14,0)
+#JMP($99C3F)
+Don't have to<END>
+
+//しないよ
+#FIXEDLENGTH(8,0)
+#JMP($99C4E)
+Won't do it<END>
+
+//人によるかな？
+#FIXEDLENGTH(14,0)
+#JMP($99C57)
+Depends on the person?<END>
+
+//さんぽ
+#FIXEDLENGTH(6,0)
+#JMP($99C66)
+Stroll<END>
+
+//昼寝
+#FIXEDLENGTH(4,0)
+#JMP($99C6D)
+Nap<END>
+
+//お昼寝
+#FIXEDLENGTH(6,0)
+#JMP($99C72)
+Nap<END>
+
+//おやつ
+#FIXEDLENGTH(6,0)
+#JMP($99C79)
+Snack<END>
+
+//急ブレーキ？
+#FIXEDLENGTH(12,0)
+#JMP($99C80)
+Sudden braking?<END>
+
+//気をつけないと？
+#FIXEDLENGTH(16,0)
+#JMP($99C8D)
+Should be careful?<END>
+
+//何で怒られるの？
+#FIXEDLENGTH(16,0)
+#JMP($99C9E)
+Why are you scolded?<END>
+
+//ホント？
+#FIXEDLENGTH(8,0)
+#JMP($99CAF)
+Really?<END>
+
+//信じるよ
+#FIXEDLENGTH(8,0)
+#JMP($99CB8)
+I believe you<END>
+
+//入ってるよ
+#FIXEDLENGTH(10,0)
+#JMP($99CC1)
+It's in there<END>
+
+//入ってないよ
+#FIXEDLENGTH(12,0)
+#JMP($99CCC)
+It's not in there<END>
+
+//どんな夢？
+#FIXEDLENGTH(10,0)
+#JMP($99CD9)
+What dream?<END>
+
+//見たかった
+#FIXEDLENGTH(10,0)
+#JMP($99CE4)
+Wanted to see<END>
+
+//別に〜
+#FIXEDLENGTH(6,0)
+#JMP($99CEF)
+Not really～<END>
+
+//どんなコト？
+#FIXEDLENGTH(12,0)
+#JMP($99CF6)
+What kind of thing?<END>
+
+//ためになる
+#FIXEDLENGTH(10,0)
+#JMP($99D03)
+Educational<END>
+
+//あんまり ならない
+#FIXEDLENGTH(17,0)
+#JMP($99D0E)
+Not very<END>
+
+//上手くできた？
+#FIXEDLENGTH(14,0)
+#JMP($99D20)
+Did it go well?<END>
+
+//上手
+#FIXEDLENGTH(4,0)
+#JMP($99D2F)
+Good at<END>
+
+//下手
+#FIXEDLENGTH(4,0)
+#JMP($99D34)
+Bad at<END>
+
+//やっぱ寂しいよ
+#FIXEDLENGTH(14,0)
+#JMP($99D39)
+It's lonely after all<END>
+
+//ふとん
+#FIXEDLENGTH(6,0)
+#JMP($99D48)
+Futon<END>
+
+//おふとん
+#FIXEDLENGTH(8,0)
+#JMP($99D4F)
+Futon<END>
+
+//フトン
+#FIXEDLENGTH(6,0)
+#JMP($99D58)
+Futon<END>
+
+//おフトン
+#FIXEDLENGTH(8,0)
+#JMP($99D5F)
+Futon<END>
+
+//布団
+#FIXEDLENGTH(4,0)
+#JMP($99D68)
+Futon<END>
+
+//お布団
+#FIXEDLENGTH(6,0)
+#JMP($99D6D)
+Futon<END>
+
+//キモチよかった？
+#FIXEDLENGTH(16,0)
+#JMP($99D74)
+Did it feel good?<END>
+
+//ねりがらし
+#FIXEDLENGTH(10,0)
+#JMP($99D85)
+Mustard paste<END>
+
+//どんな味だと思う？
+#FIXEDLENGTH(18,0)
+#JMP($99D90)
+What do you think it tastes like?<END>
+
+//食べちゃダメ！
+#FIXEDLENGTH(14,0)
+#JMP($99DA3)
+Don't eat it!<END>
+
+//ハーブ
+#FIXEDLENGTH(6,0)
+#JMP($99DB2)
+Herbs<END>
+
+//腰
+#FIXEDLENGTH(2,0)
+#JMP($99DB9)
+Lower back<END>
+
+//痛い時？
+#FIXEDLENGTH(8,0)
+#JMP($99DBC)
+When it hurts?<END>
+
+//愛
+#FIXEDLENGTH(2,0)
+#JMP($99DC5)
+Love<END>
+
+//告白
+#FIXEDLENGTH(4,0)
+#JMP($99DC8)
+Confession<END>
+
+//ちょっと違う
+#FIXEDLENGTH(12,0)
+#JMP($99DCD)
+Slightly off<END>
+
+//そんなモンだよ
+#FIXEDLENGTH(14,0)
+#JMP($99DDA)
+That's how it is<END>
+
+//あーあ
+#FIXEDLENGTH(6,0)
+#JMP($99DE9)
+Aww<END>
+
+//ちゃんと捨てなよ
+#FIXEDLENGTH(16,0)
+#JMP($99DF0)
+Throw it out properly<END>
+
+//ダンボール
+#FIXEDLENGTH(10,0)
+#JMP($99E01)
+Cardboard<END>
+
+//ぷっ、迷子？
+#FIXEDLENGTH(12,0)
+#JMP($99E0C)
+Pfft, lost?<END>
+
+//ありがとう
+#FIXEDLENGTH(10,0)
+#JMP($99E19)
+Thank you<END>
+
+//釘
+#FIXEDLENGTH(2,0)
+#JMP($99E24)
+Nail<END>
+
+//遊んだんだ…
+#FIXEDLENGTH(12,0)
+#JMP($99E27)
+You played…<END>
+
+//買ったんだ？
+#FIXEDLENGTH(12,0)
+#JMP($99E34)
+You bought it?<END>
+
+//オトナだ〜
+#FIXEDLENGTH(10,0)
+#JMP($99E41)
+So grown-up～<END>
+
+//いや、ぜんぜん
+#FIXEDLENGTH(14,0)
+#JMP($99E4C)
+No, not at all<END>
+
+//でんしゃ
+#FIXEDLENGTH(8,0)
+#JMP($99E5B)
+Train<END>
+
+//乗る人もいるけど
+#FIXEDLENGTH(16,0)
+#JMP($99E64)
+Some people ride<END>
+
+//乗らない人もいるよ
+#FIXEDLENGTH(18,0)
+#JMP($99E75)
+Some don't ride<END>
+
+//良かったね
+#FIXEDLENGTH(10,0)
+#JMP($99E88)
+Glad for you<END>
+
+//太っ腹
+#FIXEDLENGTH(6,0)
+#JMP($99E93)
+Generous<END>
+
+//それで？
+#FIXEDLENGTH(8,0)
+#JMP($99E9A)
+And then?<END>
+
+//おいしそう
+#FIXEDLENGTH(10,0)
+#JMP($99EA3)
+Looks tasty<END>
+
+//ヤメといた方が…
+#FIXEDLENGTH(16,0)
+#JMP($99EAE)
+Better not…<END>
+
+//平気だよ
+#FIXEDLENGTH(8,0)
+#JMP($99EBF)
+It's fine<END>
+
+//うわ、ヤバイ！
+#FIXEDLENGTH(14,0)
+#JMP($99EC8)
+Whoa, yikes!<END>
+
+//アクマ
+#FIXEDLENGTH(6,0)
+#JMP($99ED7)
+Devil<END>
+
+//何でかな？
+#FIXEDLENGTH(10,0)
+#JMP($99EDE)
+I wonder why?<END>
+
+//虫歯？
+#FIXEDLENGTH(6,0)
+#JMP($99EE9)
+Cavity?<END>
+
+//だいじょうぶ？
+#FIXEDLENGTH(14,0)
+#JMP($99EF0)
+You okay?<END>
+
+//気をつけな？
+#FIXEDLENGTH(12,0)
+#JMP($99EFF)
+Be careful<END>
+
+//太ったね〜
+#FIXEDLENGTH(10,0)
+#JMP($99F0C)
+You gained weight～<END>
+
+//あんま変わんないよ
+#FIXEDLENGTH(18,0)
+#JMP($99F17)
+Not much different<END>
+
+//お茶づけ
+#FIXEDLENGTH(8,0)
+#JMP($99F2A)
+Ochazuke<END>
+
+//青春
+#FIXEDLENGTH(4,0)
+#JMP($99F33)
+Youth<END>
+
+//どんな味…？
+#FIXEDLENGTH(12,0)
+#JMP($99F38)
+What does it taste like…?<END>
+
+//マヨネーズ
+#FIXEDLENGTH(10,0)
+#JMP($99F45)
+Mayonnaise<END>
+
+//少し貸そうか？
+#FIXEDLENGTH(14,0)
+#JMP($99F50)
+Want me to lend some?<END>
+
+//必要なモノ？
+#FIXEDLENGTH(12,0)
+#JMP($99F5F)
+Something needed?<END>
+
+//ゴハン
+#FIXEDLENGTH(6,0)
+#JMP($99F6C)
+Rice<END>
+
+//はやおき
+#FIXEDLENGTH(8,0)
+#JMP($99F73)
+Early riser<END>
+
+//ねぼう
+#FIXEDLENGTH(6,0)
+#JMP($99F7C)
+Oversleeping<END>
+
+//ふっきん
+#FIXEDLENGTH(8,0)
+#JMP($99F83)
+Abs<END>
+
+//健康的だね
+#FIXEDLENGTH(10,0)
+#JMP($99F8C)
+That's healthy<END>
+
+//不健康だよ…
+#FIXEDLENGTH(12,0)
+#JMP($99F97)
+That's unhealthy…<END>
+
+//どうだろう？
+#FIXEDLENGTH(12,0)
+#JMP($99FA4)
+Who knows?<END>
+
+//確実に太るね！
+#FIXEDLENGTH(14,0)
+#JMP($99FB1)
+You'll surely gain weight!<END>
+
+//リッチに？
+#FIXEDLENGTH(10,0)
+#JMP($99FC0)
+Live richly?<END>
+
+//余裕じゃん？
+#FIXEDLENGTH(12,0)
+#JMP($99FCB)
+You can afford it?<END>
+
+//怒った
+#FIXEDLENGTH(6,0)
+#JMP($99FD8)
+Got angry<END>
+
+//怒らない
+#FIXEDLENGTH(8,0)
+#JMP($99FDF)
+Don't get angry<END>
+
+//何で？
+#FIXEDLENGTH(6,0)
+#JMP($99FE8)
+Why?<END>
+
+//え〜、イヤだ
+#FIXEDLENGTH(12,0)
+#JMP($99FEF)
+Ehh, no way<END>
+
+//え〜、何で？
+#FIXEDLENGTH(12,0)
+#JMP($99FFC)
+Ehh, why?<END>
+
+//バナナ
+#FIXEDLENGTH(6,0)
+#JMP($9A009)
+Banana<END>
+
+//そうなの？
+#FIXEDLENGTH(10,0)
+#JMP($9A010)
+Is that so?<END>
+
+//ひこうき
+#FIXEDLENGTH(8,0)
+#JMP($9A01B)
+Airplane<END>
+
+//旅行かぁ
+#FIXEDLENGTH(8,0)
+#JMP($9A024)
+A trip, huh<END>
+
+//いくらだった？
+#FIXEDLENGTH(14,0)
+#JMP($9A02D)
+How much was it?<END>
+
+//安いな〜
+#FIXEDLENGTH(8,0)
+#JMP($9A03C)
+That's cheap～<END>
+
+//それでも高いよ！
+#FIXEDLENGTH(16,0)
+#JMP($9A045)
+Still expensive!<END>
+
+//テレビショッピング？
+#FIXEDLENGTH(20,0)
+#JMP($9A056)
+TV shopping?<END>
+
+//職人さん
+#FIXEDLENGTH(8,0)
+#JMP($9A06B)
+Craftsman<END>
+
+//通販？
+#FIXEDLENGTH(6,0)
+#JMP($9A074)
+Mail order?<END>
+
+//すごいね
+#FIXEDLENGTH(8,0)
+#JMP($9A07B)
+Amazing<END>
+
+//ヤバイかも…
+#FIXEDLENGTH(12,0)
+#JMP($9A084)
+Might be bad…<END>
+
+//ちょうだい
+#FIXEDLENGTH(10,0)
+#JMP($9A091)
+Give me some<END>
+
+//食べちゃダメだよ
+#FIXEDLENGTH(16,0)
+#JMP($9A09C)
+Don't eat it!<END>
+
+//まぜて
+#FIXEDLENGTH(6,0)
+#JMP($9A0AD)
+Mix<END>
+
+//かけて
+#FIXEDLENGTH(6,0)
+#JMP($9A0B4)
+Pour<END>
+
+//のせて
+#FIXEDLENGTH(6,0)
+#JMP($9A0BB)
+Put on<END>
+
+//入れて
+#FIXEDLENGTH(6,0)
+#JMP($9A0C2)
+Put in<END>
+
+//こんがり焼いて
+#FIXEDLENGTH(14,0)
+#JMP($9A0C9)
+Grill until golden<END>
+
+//じっくり煮込んで
+#FIXEDLENGTH(16,0)
+#JMP($9A0D8)
+Simmer well<END>
+
+//よ〜く混ぜて
+#FIXEDLENGTH(12,0)
+#JMP($9A0E9)
+Mix well<END>
+
+//キーンと冷やして
+#FIXEDLENGTH(16,0)
+#JMP($9A0F6)
+Chill until icy<END>
+
+//ふんふん
+#FIXEDLENGTH(8,0)
+#JMP($9A107)
+Uh-huh<END>
+
+//何料理だ、それ？
+#FIXEDLENGTH(16,0)
+#JMP($9A110)
+What dish is that?<END>
+
+//ジョギング
+#FIXEDLENGTH(10,0)
+#JMP($9A121)
+Jogging<END>
+
+//本屋さん
+#FIXEDLENGTH(8,0)
+#JMP($9A12C)
+Bookstore<END>
+
+//それで どうしたの？
+#FIXEDLENGTH(19,0)
+#JMP($9A135)
+And then what?<END>
+
+//早起きして？
+#FIXEDLENGTH(12,0)
+#JMP($9A149)
+Woke up early?<END>
+
+//もう やってる
+#FIXEDLENGTH(13,0)
+#JMP($9A156)
+Already doing it<END>
+
+//やってみようかな
+#FIXEDLENGTH(16,0)
+#JMP($9A164)
+Maybe I'll try<END>
+
+//イヤだ…
+#FIXEDLENGTH(8,0)
+#JMP($9A175)
+No way…<END>
+
+//きっと、勝ってる
+#FIXEDLENGTH(16,0)
+#JMP($9A17E)
+You surely won<END>
+
+//いや〜まだまだ
+#FIXEDLENGTH(14,0)
+#JMP($9A18F)
+Nope, not yet<END>
+
+//ホント
+#FIXEDLENGTH(6,0)
+#JMP($9A19E)
+Really<END>
+
+//ウソ
+#FIXEDLENGTH(4,0)
+#JMP($9A1A5)
+Lie<END>
+
+//寝不足？
+#FIXEDLENGTH(8,0)
+#JMP($9A1AA)
+Sleep-deprived?<END>
+
+//昨日 何してたの？
+#FIXEDLENGTH(17,0)
+#JMP($9A1B3)
+What did you do yesterday?<END>
+
+//ニキビ？
+#FIXEDLENGTH(8,0)
+#JMP($9A1C5)
+Pimples?<END>
+
+//なるなる
+#FIXEDLENGTH(8,0)
+#JMP($9A1CE)
+You do get them<END>
+
+//ならないなぁ
+#FIXEDLENGTH(12,0)
+#JMP($9A1D7)
+Not really<END>
+
+//バランスの問題
+#FIXEDLENGTH(14,0)
+#JMP($9A1E4)
+A balance issue<END>
+
+//タイミングの問題
+#FIXEDLENGTH(16,0)
+#JMP($9A1F3)
+A timing issue<END>
+
+//バランス
+#FIXEDLENGTH(8,0)
+#JMP($9A204)
+Balance<END>
+
+//タイミング
+#FIXEDLENGTH(10,0)
+#JMP($9A20D)
+Timing<END>
+
+//その人 何してた？
+#FIXEDLENGTH(17,0)
+#JMP($9A223)
+What was that person doing?<END>
+
+//ありえない
+#FIXEDLENGTH(10,0)
+#JMP($9A235)
+Impossible<END>
+
+//公園
+#FIXEDLENGTH(4,0)
+#JMP($9A240)
+Park<END>
+
+//へぇ 見たかったな
+#FIXEDLENGTH(17,0)
+#JMP($9A245)
+Aw, I wanted to see<END>
+
+//買い物？
+#FIXEDLENGTH(8,0)
+#JMP($9A257)
+Shopping?<END>
+
+//おシャレ？
+#FIXEDLENGTH(10,0)
+#JMP($9A260)
+Dressing up?<END>
+
+//楽しみ
+#FIXEDLENGTH(6,0)
+#JMP($9A26B)
+Looking forward<END>
+
+//え〜 早起きヤダ
+#FIXEDLENGTH(15,0)
+#JMP($9A272)
+Ehh, I hate waking early<END>
+
+//正座
+#FIXEDLENGTH(4,0)
+#JMP($9A282)
+Sitting properly<END>
+
+//空の上
+#FIXEDLENGTH(6,0)
+#JMP($9A287)
+Up in the sky<END>
+
+//ネコのくせに〜
+#FIXEDLENGTH(14,0)
+#JMP($9A28E)
+For a cat～<END>
+
+//ズキズキ
+#FIXEDLENGTH(8,0)
+#JMP($9A29D)
+Throbbing<END>
+
+//チクチク
+#FIXEDLENGTH(8,0)
+#JMP($9A2A6)
+Prickling<END>
+
+//キュン
+#FIXEDLENGTH(6,0)
+#JMP($9A2AF)
+Fluttering<END>
+
+//ズキンズキン
+#FIXEDLENGTH(12,0)
+#JMP($9A2B6)
+Pounding<END>
+
+//イイんじゃない？
+#FIXEDLENGTH(16,0)
+#JMP($9A2C3)
+Sounds good<END>
+
+//雨だったら？
+#FIXEDLENGTH(12,0)
+#JMP($9A2D4)
+What if it rains?<END>
+
+//へ〜
+#FIXEDLENGTH(4,0)
+#JMP($9A2E1)
+Huh～<END>
+
+//ソロバン
+#FIXEDLENGTH(8,0)
+#JMP($9A2E6)
+Abacus<END>
+
+//朝でしょ
+#FIXEDLENGTH(8,0)
+#JMP($9A2EF)
+It's morning, right<END>
+
+//夜でしょ
+#FIXEDLENGTH(8,0)
+#JMP($9A2F8)
+It's night, right<END>
+
+//そうか？
+#FIXEDLENGTH(8,0)
+#JMP($9A301)
+Is it?<END>
+
+//よくない
+#FIXEDLENGTH(8,0)
+#JMP($9A315)
+Not good<END>
+
+//焼肉
+#FIXEDLENGTH(4,0)
+#JMP($9A31E)
+Grilled meat<END>
+
+//しあわせ
+#FIXEDLENGTH(8,0)
+#JMP($9A323)
+Happiness<END>
+
+//ちがうと思う
+#FIXEDLENGTH(12,0)
+#JMP($9A32C)
+I think it's different<END>
+
+//おそうじ
+#FIXEDLENGTH(8,0)
+#JMP($9A339)
+Cleaning<END>
+
+//だいえっと
+#FIXEDLENGTH(10,0)
+#JMP($9A342)
+Diet<END>
+
+//太った？
+#FIXEDLENGTH(8,0)
+#JMP($9A34D)
+Gained weight?<END>
+
+//どんな方法？
+#FIXEDLENGTH(12,0)
+#JMP($9A356)
+What method?<END>
+
+//鉄ゲタ
+#FIXEDLENGTH(6,0)
+#JMP($9A363)
+Iron geta<END>
+
+//逆立ち
+#FIXEDLENGTH(6,0)
+#JMP($9A36A)
+Handstand<END>
+
+//結構 ある
+#FIXEDLENGTH(9,0)
+#JMP($9A371)
+Quite a lot<END>
+
+//あんまり ない
+#FIXEDLENGTH(13,0)
+#JMP($9A37B)
+Not much<END>
+
+//おなかイタ〜イ
+#FIXEDLENGTH(14,0)
+#JMP($9A389)
+My tummy hurts<END>
+
+//困るね
+#FIXEDLENGTH(6,0)
+#JMP($9A398)
+That's trouble<END>
+
+//ドジョウ
+#FIXEDLENGTH(8,0)
+#JMP($9A39F)
+Loach<END>
+
+//大冒険
+#FIXEDLENGTH(6,0)
+#JMP($9A3A8)
+Big adventure<END>
+
+//歌ってよ
+#FIXEDLENGTH(8,0)
+#JMP($9A3AF)
+Sing for me<END>
+
+//旅行？
+#FIXEDLENGTH(6,0)
+#JMP($9A3C5)
+A trip?<END>
+
+//クロネコ
+#FIXEDLENGTH(8,0)
+#JMP($9A3CC)
+Black cat<END>
+
+//電車で？
+#FIXEDLENGTH(8,0)
+#JMP($9A3D5)
+By train?<END>
+
+//複雑だった？
+#FIXEDLENGTH(12,0)
+#JMP($9A3DE)
+Was it complicated?<END>
+
+//いいニオイだね
+#FIXEDLENGTH(14,0)
+#JMP($9A3EB)
+Smells nice<END>
+
+//何でだろうね？
+#FIXEDLENGTH(14,0)
+#JMP($9A3FA)
+I wonder why?<END>
+
+//気をつけな
+#FIXEDLENGTH(10,0)
+#JMP($9A409)
+Be careful<END>
+
+//見せてごらん
+#FIXEDLENGTH(12,0)
+#JMP($9A414)
+Let me see<END>
+
+//風呂じゃやらないよ
+#FIXEDLENGTH(18,0)
+#JMP($9A421)
+Not in the bath<END>
+
+//かね
+#FIXEDLENGTH(4,0)
+#JMP($9A44E)
+Money<END>
+
+//おかね
+#FIXEDLENGTH(6,0)
+#JMP($9A453)
+Money<END>
+
+//お金
+#FIXEDLENGTH(4,0)
+#JMP($9A45A)
+Money<END>
+
+//少し 貸そうか？
+#FIXEDLENGTH(15,0)
+#JMP($9A45F)
+Want me to lend some?<END>
+
+//コラ！ 何に使ったの！
+#FIXEDLENGTH(21,0)
+#JMP($9A46F)
+Hey! What did you spend it on!<END>
+
+//気をつけなよ
+#FIXEDLENGTH(12,0)
+#JMP($9A485)
+Be careful<END>
+
+//落としちゃダメ！
+#FIXEDLENGTH(16,0)
+#JMP($9A492)
+Don't drop it!<END>
+
+//もったいない…
+#FIXEDLENGTH(14,0)
+#JMP($9A4A3)
+What a waste…<END>
+
+//すぐに捨てなさい！
+#FIXEDLENGTH(18,0)
+#JMP($9A4B2)
+Throw it out right now!<END>
+
+//ふーん
+#FIXEDLENGTH(6,0)
+#JMP($9A4C5)
+Hmm<END>
+
+//その後、どうしたの？
+#FIXEDLENGTH(20,0)
+#JMP($9A4CC)
+What did you do after?<END>
+
+//病院 行きな？
+#FIXEDLENGTH(13,0)
+#JMP($9A4E1)
+Go to the hospital<END>
+
+//あっち
+#FIXEDLENGTH(6,0)
+#JMP($9A4EF)
+Over there<END>
+
+//買っちゃダメだよ
+#FIXEDLENGTH(16,0)
+#JMP($9A4F6)
+Don't buy it!<END>
+
+//欲しいなぁ…
+#FIXEDLENGTH(12,0)
+#JMP($9A507)
+I want it…<END>
+
+//平気、怖くないよ
+#FIXEDLENGTH(16,0)
+#JMP($9A514)
+It's fine, not scary<END>
+
+//何て？
+#FIXEDLENGTH(6,0)
+#JMP($9A525)
+Say what?<END>
+
+//付いてっちゃダメだよ
+#FIXEDLENGTH(20,0)
+#JMP($9A52C)
+Don't follow them!<END>
+
+//アタマ
+#FIXEDLENGTH(6,0)
+#JMP($9A541)
+Head<END>
+
+//酔うよ
+#FIXEDLENGTH(6,0)
+#JMP($9A548)
+You'll get dizzy<END>
+
+//全然平気
+#FIXEDLENGTH(8,0)
+#JMP($9A54F)
+Totally fine<END>
+
+//ニャフン
+#FIXEDLENGTH(8,0)
+#JMP($9A558)
+Nyafun<END>
+
+//特訓？
+#FIXEDLENGTH(6,0)
+#JMP($9A561)
+Special training?<END>
+
+//どんな特訓？
+#FIXEDLENGTH(12,0)
+#JMP($9A568)
+What training?<END>
+
+//次は一緒に行く？
+#FIXEDLENGTH(16,0)
+#JMP($9A575)
+Go together next time?<END>
+
+//何してきたの？
+#FIXEDLENGTH(14,0)
+#JMP($9A586)
+What did you go do?<END>
+
+//お日様の？
+#FIXEDLENGTH(10,0)
+#JMP($9A595)
+Of the sun?<END>
+
+//ニオイ？
+#FIXEDLENGTH(8,0)
+#JMP($9A5A0)
+Smell?<END>
+
+//簡単な料理？
+#FIXEDLENGTH(12,0)
+#JMP($9A5A9)
+Easy cooking?<END>
+
+//するよ
+#FIXEDLENGTH(6,0)
+#JMP($9A5B6)
+I do<END>
+
+//カップラーメン
+#FIXEDLENGTH(14,0)
+#JMP($9A5BD)
+Instant ramen<END>
+
+//お湯？
+#FIXEDLENGTH(6,0)
+#JMP($9A5CC)
+Hot water?<END>
+
+//お風呂で？
+#FIXEDLENGTH(10,0)
+#JMP($9A5D3)
+In the bath?<END>
+
+//するする
+#FIXEDLENGTH(8,0)
+#JMP($9A5DE)
+Yes, I do<END>
+
+//え〜 しないよ
+#FIXEDLENGTH(13,0)
+#JMP($9A5E7)
+Ehh, I don't<END>
+
+//少しずつ読めば？
+#FIXEDLENGTH(16,0)
+#JMP($9A5F5)
+Read it little by little?<END>
+
+//ずいぶん読んだね
+#FIXEDLENGTH(16,0)
+#JMP($9A606)
+You read quite a bit<END>
+
+//それ、何て本？
+#FIXEDLENGTH(14,0)
+#JMP($9A617)
+What's that book?<END>
+
+//真犯人が わかるよ〜
+#FIXEDLENGTH(19,0)
+#JMP($9A626)
+The real culprit is revealed<END>
+
+//ふたりに赤ちゃんが出来るよ〜
+#FIXEDLENGTH(28,0)
+#JMP($9A63A)
+The two will have a baby<END>
+
+//宇宙へ旅立つよ〜
+#FIXEDLENGTH(16,0)
+#JMP($9A657)
+They'll set off to space<END>
+
+//大ボスが出てくるよ〜
+#FIXEDLENGTH(20,0)
+#JMP($9A668)
+The big boss appears<END>
+
+//殺人事件
+#FIXEDLENGTH(8,0)
+#JMP($9A67D)
+Murder case<END>
+
+//宇宙へ行く
+#FIXEDLENGTH(10,0)
+#JMP($9A686)
+Going to space<END>
+
+//禁断の愛
+#FIXEDLENGTH(8,0)
+#JMP($9A691)
+Forbidden love<END>
+
+//ラジオ体操
+#FIXEDLENGTH(10,0)
+#JMP($9A69A)
+Radio calisthenics<END>
+
+//へぇ、すごいね
+#FIXEDLENGTH(14,0)
+#JMP($9A6A5)
+Wow, amazing<END>
+
+//お風呂に？
+#FIXEDLENGTH(10,0)
+#JMP($9A6B4)
+In the bath?<END>
+
+//政治家
+#FIXEDLENGTH(6,0)
+#JMP($9A6BF)
+Politician<END>
+
+//キレイな人
+#FIXEDLENGTH(10,0)
+#JMP($9A6C6)
+Beautiful person<END>
+
+//シャンプーとリンス？
+#FIXEDLENGTH(20,0)
+#JMP($9A6D1)
+Shampoo and conditioner?<END>
+
+//どう違うの？
+#FIXEDLENGTH(12,0)
+#JMP($9A6E6)
+How are they different?<END>
+
+//全然 ハズレ…
+#FIXEDLENGTH(13,0)
+#JMP($9A6F3)
+Totally wrong…<END>
+
+//なってきたよ
+#FIXEDLENGTH(12,0)
+#JMP($9A701)
+It's getting there<END>
+
+//ぜんぜん…
+#FIXEDLENGTH(10,0)
+#JMP($9A70E)
+Not at all…<END>
+
+//アイロンがけ
+#FIXEDLENGTH(12,0)
+#JMP($9A719)
+Ironing<END>
+
+//いや、まだまだ
+#FIXEDLENGTH(14,0)
+#JMP($9A726)
+Nope, not yet<END>
+
+//なくしたの？
+#FIXEDLENGTH(12,0)
+#JMP($9A735)
+Lost it?<END>
+
+//当たるとイイね
+#FIXEDLENGTH(14,0)
+#JMP($9A742)
+Hope you win<END>
+
+//キュッと？
+#FIXEDLENGTH(10,0)
+#JMP($9A751)
+Squeeze it?<END>
+
+//ウソかもね
+#FIXEDLENGTH(10,0)
+#JMP($9A75C)
+Might be a lie<END>
+
+//ホントかもね
+#FIXEDLENGTH(12,0)
+#JMP($9A767)
+Might be true<END>
+
+//ちわゲンカ
+#FIXEDLENGTH(10,0)
+#JMP($9A774)
+Lovers' quarrel<END>
+
+//なるかも
+#FIXEDLENGTH(8,0)
+#JMP($9A77F)
+Might happen<END>
+
+//ならないよ
+#FIXEDLENGTH(10,0)
+#JMP($9A788)
+It won't<END>
+
+//トイレに？
+#FIXEDLENGTH(10,0)
+#JMP($9A793)
+In the toilet?<END>
+
+//洗えば平気だよ
+#FIXEDLENGTH(14,0)
+#JMP($9A79E)
+Wash it, you're fine<END>
+
+//うわ！ 汚い！
+#FIXEDLENGTH(13,0)
+#JMP($9A7AD)
+Ew! Gross!<END>
+
+//誰に聞いたの？
+#FIXEDLENGTH(14,0)
+#JMP($9A7BB)
+Who told you?<END>
+
+//汚れたの？
+#FIXEDLENGTH(10,0)
+#JMP($9A7CA)
+Got dirty?<END>
+
+//絶対ダメ！
+#FIXEDLENGTH(10,0)
+#JMP($9A7D5)
+Absolutely not!<END>
+
+//平気？
+#FIXEDLENGTH(6,0)
+#JMP($9A7E0)
+Fine?<END>
+
+//バスタオル
+#FIXEDLENGTH(10,0)
+#JMP($9A7F6)
+Bath towel<END>
+
+//ハダカ？
+#FIXEDLENGTH(8,0)
+#JMP($9A801)
+Naked?<END>
+
+//タンス
+#FIXEDLENGTH(6,0)
+#JMP($9A80A)
+Dresser<END>
+
+//痛いよね〜
+#FIXEDLENGTH(10,0)
+#JMP($9A811)
+That hurts, right～<END>
+
+//アタマなでなで
+#FIXEDLENGTH(14,0)
+#JMP($9A81C)
+Head pats<END>
+
+//いいな〜
+#FIXEDLENGTH(8,0)
+#JMP($9A82B)
+Lucky～<END>
+
+//おいしかった？
+#FIXEDLENGTH(14,0)
+#JMP($9A834)
+Was it tasty?<END>
+
+//マンション
+#FIXEDLENGTH(10,0)
+#JMP($9A843)
+Apartment<END>
+
+//良かったね〜
+#FIXEDLENGTH(12,0)
+#JMP($9A84E)
+Glad for you～<END>
+
+//燃えるゴミ
+#FIXEDLENGTH(10,0)
+#JMP($9A85B)
+Burnable trash<END>
+
+//燃えないゴミ
+#FIXEDLENGTH(12,0)
+#JMP($9A866)
+Non-burnable trash<END>
+
+//資源ゴミ
+#FIXEDLENGTH(8,0)
+#JMP($9A873)
+Recyclables<END>
+
+//粗大ゴミ
+#FIXEDLENGTH(8,0)
+#JMP($9A87C)
+Bulky trash<END>
+
+//あ〜あ…
+#FIXEDLENGTH(8,0)
+#JMP($9A885)
+Aww…<END>
+
+//なわとび
+#FIXEDLENGTH(8,0)
+#JMP($9A88E)
+Jump rope<END>
+
+//あやとり
+#FIXEDLENGTH(8,0)
+#JMP($9A897)
+Cat's cradle<END>
+
+//出来るよ
+#FIXEDLENGTH(8,0)
+#JMP($9A8A0)
+I can do it<END>
+
+//出来ないよ
+#FIXEDLENGTH(10,0)
+#JMP($9A8A9)
+I can't do it<END>
+
+//出してみれば？
+#FIXEDLENGTH(14,0)
+#JMP($9A8B4)
+Why not hand it in?<END>
+
+//返ってこないよ
+#FIXEDLENGTH(14,0)
+#JMP($9A8C3)
+It won't come back<END>
+
+//困ったね…
+#FIXEDLENGTH(10,0)
+#JMP($9A8D2)
+That's a problem…<END>
+
+//ムカつくね！
+#FIXEDLENGTH(12,0)
+#JMP($9A8DD)
+That's annoying!<END>
+
+//そうかも
+#FIXEDLENGTH(8,0)
+#JMP($9A8EA)
+Maybe<END>
+
+//そんなコトないよ
+#FIXEDLENGTH(16,0)
+#JMP($9A8F3)
+That's not true<END>
+
+//疲れてるの
+#FIXEDLENGTH(10,0)
+#JMP($9A904)
+I'm tired<END>
+
+//元気だよ
+#FIXEDLENGTH(8,0)
+#JMP($9A90F)
+I'm fine<END>
+
+//治るの？
+#FIXEDLENGTH(8,0)
+#JMP($9A918)
+Will it heal?<END>
+
+//さかな
+#FIXEDLENGTH(6,0)
+#JMP($9A921)
+Fish<END>
+
+//サカナ
+#FIXEDLENGTH(6,0)
+#JMP($9A928)
+Fish<END>
+
+//魚
+#FIXEDLENGTH(2,0)
+#JMP($9A92F)
+Fish<END>
+
+//おさかな
+#FIXEDLENGTH(8,0)
+#JMP($9A932)
+Fish<END>
+
+//おサカナ
+#FIXEDLENGTH(8,0)
+#JMP($9A93B)
+Fish<END>
+
+//紅しょうが
+#FIXEDLENGTH(10,0)
+#JMP($9A944)
+Pickled ginger<END>
+
+//青魚で？
+#FIXEDLENGTH(8,0)
+#JMP($9A94F)
+With blue fish?<END>
+
+//頭が良くなるの？
+#FIXEDLENGTH(16,0)
+#JMP($9A958)
+Does it make you smarter?<END>
+
+//安いな！
+#FIXEDLENGTH(8,0)
+#JMP($9A969)
+That's cheap!<END>
+
+//ふつうだよ？
+#FIXEDLENGTH(12,0)
+#JMP($9A972)
+It's normal?<END>
+
+//高いよ！
+#FIXEDLENGTH(8,0)
+#JMP($9A97F)
+That's expensive!<END>
+
+//買えたの？
+#FIXEDLENGTH(10,0)
+#JMP($9A988)
+Could you buy it?<END>
+
+//悪い人
+#FIXEDLENGTH(6,0)
+#JMP($9A993)
+Bad person<END>
+
+//あんま、ユメ見ないな
+#FIXEDLENGTH(20,0)
+#JMP($9A99A)
+I hardly dream<END>
+
+//何も なかったよ
+#FIXEDLENGTH(15,0)
+#JMP($9A9AF)
+Nothing happened<END>
+
+//ヤなコト あった
+#FIXEDLENGTH(15,0)
+#JMP($9A9BF)
+Something bad happened<END>
+
+//パソコン
+#FIXEDLENGTH(8,0)
+#JMP($9A9CF)
+Computer<END>
+
+//イイよね〜
+#FIXEDLENGTH(10,0)
+#JMP($9A9D8)
+Nice～<END>
+
+//美容院？
+#FIXEDLENGTH(8,0)
+#JMP($9A9E3)
+Hair salon?<END>
+
+//どんな髪型にするの？
+#FIXEDLENGTH(20,0)
+#JMP($9A9EC)
+What hairstyle will you get?<END>
+
+//お菓子
+#FIXEDLENGTH(6,0)
+#JMP($9AA01)
+Sweets<END>
+
+//おスシ
+#FIXEDLENGTH(6,0)
+#JMP($9AA08)
+Sushi<END>
+
+//おばちゃん
+#FIXEDLENGTH(10,0)
+#JMP($9AA0F)
+Auntie<END>
+
+//イイと思うよ
+#FIXEDLENGTH(12,0)
+#JMP($9AA1A)
+I think it's good<END>
+
+//別のにした方が…
+#FIXEDLENGTH(16,0)
+#JMP($9AA27)
+Better pick another…<END>
+
+//まとめ買い？
+#FIXEDLENGTH(12,0)
+#JMP($9AA38)
+Bulk buying?<END>
+
+//安い
+#FIXEDLENGTH(4,0)
+#JMP($9AA45)
+Cheap<END>
+
+//ウェディングドレス
+#FIXEDLENGTH(18,0)
+#JMP($9AA4A)
+Wedding dress<END>
+
+//面倒だけどね
+#FIXEDLENGTH(12,0)
+#JMP($9AA5D)
+It's a hassle, though<END>
+
+//お母さん？
+#FIXEDLENGTH(10,0)
+#JMP($9AA6A)
+Mom?<END>
+
+//片付け下手？
+#FIXEDLENGTH(12,0)
+#JMP($9AA75)
+Bad at tidying?<END>
+
+//そうじ
+#FIXEDLENGTH(6,0)
+#JMP($9AA82)
+Cleaning<END>
+
+//あるかも
+#FIXEDLENGTH(8,0)
+#JMP($9AA89)
+Maybe I do<END>
+
+//ないなぁ
+#FIXEDLENGTH(8,0)
+#JMP($9AA92)
+I don't<END>
+
+//チョコパフェ
+#FIXEDLENGTH(12,0)
+#JMP($9AA9B)
+Chocolate parfait<END>
+
+//始めたんだ？
+#FIXEDLENGTH(12,0)
+#JMP($9AAA8)
+You started?<END>
+
+//おしり
+#FIXEDLENGTH(6,0)
+#JMP($9AAB5)
+Butt<END>
+
+//しちゃう方
+#FIXEDLENGTH(10,0)
+#JMP($9AABC)
+The type to end up doing it<END>
+
+//あんまり しない
+#FIXEDLENGTH(15,0)
+#JMP($9AAC7)
+Not much<END>
+
+//四
+#FIXEDLENGTH(2,0)
+#JMP($9AAD7)
+Four<END>
+
+//五
+#FIXEDLENGTH(2,0)
+#JMP($9AADA)
+Five<END>
+
+//六
+#FIXEDLENGTH(2,0)
+#JMP($9AADD)
+Six<END>
+
+//七
+#FIXEDLENGTH(2,0)
+#JMP($9AAE0)
+Seven<END>
+
+//八
+#FIXEDLENGTH(2,0)
+#JMP($9AAE3)
+Eight<END>
+
+//マッサージ
+#FIXEDLENGTH(10,0)
+#JMP($9AAE6)
+Massage<END>
+
+//けっこん
+#FIXEDLENGTH(8,0)
+#JMP($9AAF1)
+Marriage<END>
+
+//結婚
+#FIXEDLENGTH(4,0)
+#JMP($9AAFA)
+Marriage<END>
+
+//しあわせだね
+#FIXEDLENGTH(12,0)
+#JMP($9AAFF)
+You're happy<END>
+
+//ぷっ
+#FIXEDLENGTH(4,0)
+#JMP($9AB0C)
+Pfft<END>
+
+//カラオケ
+#FIXEDLENGTH(8,0)
+#JMP($9AB11)
+Karaoke<END>
+
+//落ち着くの？
+#FIXEDLENGTH(12,0)
+#JMP($9AB1A)
+It calms you?<END>
+
+//みかん
+#FIXEDLENGTH(6,0)
+#JMP($9AB27)
+Mandarin orange<END>
+
+//なるほど
+#FIXEDLENGTH(8,0)
+#JMP($9AB2E)
+I see<END>
+
+//ピザ
+#FIXEDLENGTH(4,0)
+#JMP($9AB37)
+Pizza<END>
+
+//思うね
+#FIXEDLENGTH(6,0)
+#JMP($9AB3C)
+I think so<END>
+
+//ユメ？
+#FIXEDLENGTH(6,0)
+#JMP($9AB43)
+A dream?<END>
+
+//冷やすとダメかな？
+#FIXEDLENGTH(18,0)
+#JMP($9AB4A)
+Is chilling it bad?<END>
+
+//自分にあったマクラ？
+#FIXEDLENGTH(20,0)
+#JMP($9AB5D)
+A pillow that suits you?<END>
+
+//って どんなマクラ？
+#FIXEDLENGTH(19,0)
+#JMP($9AB72)
+What kind of pillow is that?<END>
+
+//血圧？
+#FIXEDLENGTH(6,0)
+#JMP($9AB86)
+Blood pressure?<END>
+
+//どこに しまおうか？
+#FIXEDLENGTH(19,0)
+#JMP($9AB8D)
+Where should we put it?<END>
+
+//ドロボーネコ
+#FIXEDLENGTH(12,0)
+#JMP($9ABA1)
+Burglar cat<END>
+
+//物騒？
+#FIXEDLENGTH(6,0)
+#JMP($9ABAE)
+Dangerous?<END>
+
+//戸じまり？
+#FIXEDLENGTH(10,0)
+#JMP($9ABB5)
+Locking up?<END>
+
+//そりゃ物騒だ
+#FIXEDLENGTH(12,0)
+#JMP($9ABC0)
+That's dangerous<END>
+
+//夜道？
+#FIXEDLENGTH(6,0)
+#JMP($9ABCD)
+Night road?<END>
+
+//グリグリ？
+#FIXEDLENGTH(10,0)
+#JMP($9ABD4)
+Grinding?<END>
+
+//どうすればイイかな？
+#FIXEDLENGTH(20,0)
+#JMP($9ABDF)
+What should I do?<END>
+
+//ビール
+#FIXEDLENGTH(6,0)
+#JMP($9ABF4)
+Beer<END>
+
+//ペタペタ塗って？
+#FIXEDLENGTH(16,0)
+#JMP($9ABFB)
+Dab it on?<END>
+
+//毛穴？
+#FIXEDLENGTH(6,0)
+#JMP($9AC0C)
+Pores?<END>
+
+//危ないよね
+#FIXEDLENGTH(10,0)
+#JMP($9AC13)
+That's dangerous<END>
+
+//なんか あるの？
+#FIXEDLENGTH(15,0)
+#JMP($9AC1E)
+Is something up?<END>
+
+//忘れてもイイんじゃ？
+#FIXEDLENGTH(20,0)
+#JMP($9AC2E)
+Isn't it fine to forget?<END>

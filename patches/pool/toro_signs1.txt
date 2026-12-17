@@ -1,0 +1,2082 @@
+// Toro string table: shop signs, intro/answer choices (0x98300-0x995E1)
+// Draft machine translation, unreviewed.
+
+//2月
+#FIXEDLENGTH(3,0)
+#JMP($98300)
+February<END>
+
+//誕生日
+#FIXEDLENGTH(6,0)
+#JMP($98304)
+Birthday<END>
+
+//電話番号
+#FIXEDLENGTH(8,0)
+#JMP($98312)
+Phone number<END>
+
+//血液型
+#FIXEDLENGTH(6,0)
+#JMP($9831B)
+Blood type<END>
+
+//Ａ型
+#FIXEDLENGTH(4,0)
+#JMP($98322)
+Type A<END>
+
+//Ｂ型
+#FIXEDLENGTH(4,0)
+#JMP($98327)
+Type B<END>
+
+//Ｏ型
+#FIXEDLENGTH(4,0)
+#JMP($9832C)
+Type O<END>
+
+//AB型
+#FIXEDLENGTH(4,0)
+#JMP($98331)
+Type AB<END>
+
+//トモダチでも 知り合いでもない その他の関係
+#FIXEDLENGTH(42,0)
+#JMP($98336)
+Neither a friend nor an acquaintance, just some other relation<END>
+
+//上の立場
+#FIXEDLENGTH(8,0)
+#JMP($98361)
+Above me<END>
+
+//同じぐらい
+#FIXEDLENGTH(10,0)
+#JMP($9836A)
+About equal<END>
+
+//下の立場
+#FIXEDLENGTH(8,0)
+#JMP($98375)
+Below me<END>
+
+//います
+#FIXEDLENGTH(6,0)
+#JMP($9837E)
+Yes, I have<END>
+
+//いません
+#FIXEDLENGTH(8,0)
+#JMP($98385)
+No, I don't<END>
+
+//いる
+#FIXEDLENGTH(4,0)
+#JMP($98397)
+Have one<END>
+
+//いない
+#FIXEDLENGTH(6,0)
+#JMP($9839C)
+Don't have one<END>
+
+//募集中
+#FIXEDLENGTH(6,0)
+#JMP($983A3)
+Looking<END>
+
+//よろこんで
+#FIXEDLENGTH(10,0)
+#JMP($983AA)
+Gladly<END>
+
+//遠慮しときます
+#FIXEDLENGTH(14,0)
+#JMP($983B5)
+No thanks<END>
+
+//それじゃあ
+#FIXEDLENGTH(10,0)
+#JMP($983C4)
+In that case<END>
+
+//おまかせ
+#FIXEDLENGTH(8,0)
+#JMP($983D8)
+Up to you<END>
+
+//コトバを教える
+#FIXEDLENGTH(14,0)
+#JMP($983E1)
+Teach a word<END>
+
+//恋人が いるか どうか
+#FIXEDLENGTH(20,0)
+#JMP($983F0)
+Whether you have a lover<END>
+
+//じゃあイイや
+#FIXEDLENGTH(12,0)
+#JMP($98405)
+Never mind then<END>
+
+//もう１回
+#FIXEDLENGTH(8,0)
+#JMP($98412)
+Once more<END>
+
+//誕生日を聞こう！
+#FIXEDLENGTH(16,0)
+#JMP($9841B)
+Ask their birthday!<END>
+
+//やっぱ聞かないで
+#FIXEDLENGTH(16,0)
+#JMP($9842C)
+Actually, don't ask<END>
+
+//電話番号を聞こう！
+#FIXEDLENGTH(18,0)
+#JMP($9843D)
+Ask their phone number!<END>
+
+//恋人の有無を聞こう！
+#FIXEDLENGTH(20,0)
+#JMP($98450)
+Ask if they have a lover!<END>
+
+//質問の用意おわり
+#FIXEDLENGTH(16,0)
+#JMP($98465)
+Done with questions<END>
+
+//恋人の有無
+#FIXEDLENGTH(10,0)
+#JMP($98476)
+Has a lover or not<END>
+
+//○○って ××？
+#FIXEDLENGTH(15,0)
+#JMP($98481)
+Is ○○ ××?<END>
+
+//○○と×× どっちが…？
+#FIXEDLENGTH(23,0)
+#JMP($98491)
+Which is more ××, ○○ or ××?<END>
+
+//初めての人
+#FIXEDLENGTH(10,0)
+#JMP($984A9)
+Someone new<END>
+
+//初めての人へ
+#FIXEDLENGTH(12,0)
+#JMP($984B4)
+To someone new<END>
+
+//ともだちノートから
+#FIXEDLENGTH(18,0)
+#JMP($984C1)
+From the friend notebook<END>
+
+//はじめての人だね
+#FIXEDLENGTH(16,0)
+#JMP($984D4)
+You're someone I haven't met<END>
+
+//どうだった？
+#FIXEDLENGTH(12,0)
+#JMP($984E5)
+How was it?<END>
+
+//そっか
+#FIXEDLENGTH(6,0)
+#JMP($984F2)
+I see<END>
+
+//イイよ
+#FIXEDLENGTH(6,0)
+#JMP($984F9)
+Sure<END>
+
+//ご紹介ヤメ
+#FIXEDLENGTH(10,0)
+#JMP($98500)
+Cancel intro<END>
+
+//ご紹介 始める
+#FIXEDLENGTH(13,0)
+#JMP($9850B)
+Start intro<END>
+
+//質問を用意する
+#FIXEDLENGTH(14,0)
+#JMP($98519)
+Prepare questions<END>
+
+//小学生
+#FIXEDLENGTH(6,0)
+#JMP($98528)
+Elementary schooler<END>
+
+//中学生
+#FIXEDLENGTH(6,0)
+#JMP($9852F)
+Middle schooler<END>
+
+//高校生
+#FIXEDLENGTH(6,0)
+#JMP($98536)
+High schooler<END>
+
+//大学生
+#FIXEDLENGTH(6,0)
+#JMP($9853D)
+College student<END>
+
+//その他の学生
+#FIXEDLENGTH(12,0)
+#JMP($98544)
+Other student<END>
+
+//自宅
+#FIXEDLENGTH(4,0)
+#JMP($98551)
+Home<END>
+
+//その他の場所
+#FIXEDLENGTH(12,0)
+#JMP($98556)
+Other place<END>
+
+//なんて会社
+#FIXEDLENGTH(10,0)
+#JMP($98563)
+What company?<END>
+
+//なんてお店
+#FIXEDLENGTH(10,0)
+#JMP($9856E)
+What shop?<END>
+
+//どんな場所
+#FIXEDLENGTH(10,0)
+#JMP($98579)
+What place?<END>
+
+//もう結婚してる
+#FIXEDLENGTH(14,0)
+#JMP($98584)
+Already married<END>
+
+//まだしてない
+#FIXEDLENGTH(12,0)
+#JMP($98593)
+Not yet<END>
+
+//学生です
+#FIXEDLENGTH(8,0)
+#JMP($985A0)
+I'm a student<END>
+
+//学生じゃないよ
+#FIXEDLENGTH(14,0)
+#JMP($985A9)
+I'm not a student<END>
+
+//おさんぽ
+#FIXEDLENGTH(8,0)
+#JMP($985B8)
+A stroll<END>
+
+//ひるね
+#FIXEDLENGTH(6,0)
+#JMP($985C1)
+A nap<END>
+
+//しごと
+#FIXEDLENGTH(6,0)
+#JMP($985C8)
+Work<END>
+
+//おしごと
+#FIXEDLENGTH(8,0)
+#JMP($985CF)
+Work<END>
+
+//おはなし
+#FIXEDLENGTH(8,0)
+#JMP($985D8)
+Chatting<END>
+
+//仕事してる
+#FIXEDLENGTH(10,0)
+#JMP($985E1)
+I have a job<END>
+
+//バイトなら
+#FIXEDLENGTH(10,0)
+#JMP($985EC)
+Only a part-time job<END>
+
+//特にしてない
+#FIXEDLENGTH(12,0)
+#JMP($985F7)
+Not really<END>
+
+//たんけん
+#FIXEDLENGTH(8,0)
+#JMP($98604)
+Exploring<END>
+
+//もう入らないんだ…
+#FIXEDLENGTH(18,0)
+#JMP($9860D)
+It won't fit anymore…<END>
+
+//もちもの満杯？
+#FIXEDLENGTH(14,0)
+#JMP($98620)
+Is your bag full?<END>
+
+//日用雑貨
+#FIXEDLENGTH(8,0)
+#JMP($9862F)
+Household goods<END>
+
+//閉店セール中
+#FIXEDLENGTH(12,0)
+#JMP($98638)
+Closing-down sale<END>
+
+//毎日激安
+#FIXEDLENGTH(8,0)
+#JMP($98645)
+Cheap every day<END>
+
+//$_WORD用雑貨
+#FIXEDLENGTH(12,0)
+#JMP($9864E)
+$_WORD goods<END>
+
+//激安$_WORD
+#FIXEDLENGTH(10,0)
+#JMP($9865B)
+Bargain $_WORD<END>
+
+//ラクトアイス
+#FIXEDLENGTH(12,0)
+#JMP($98666)
+Lacto ice<END>
+
+//雷印
+#FIXEDLENGTH(4,0)
+#JMP($98673)
+Thunder brand<END>
+
+//ICE
+#FIXEDLENGTH(3,0)
+#JMP($98678)
+ICE<END>
+
+//$_WORDアイス
+#FIXEDLENGTH(12,0)
+#JMP($9867C)
+$_WORD ice<END>
+
+//$_WORD入荷
+#FIXEDLENGTH(10,0)
+#JMP($98689)
+$_WORD in stock<END>
+
+//宅配便
+#FIXEDLENGTH(6,0)
+#JMP($98694)
+Parcel delivery<END>
+
+//赤鯱便
+#FIXEDLENGTH(6,0)
+#JMP($9869B)
+Red Shachi Express<END>
+
+//メール便
+#FIXEDLENGTH(8,0)
+#JMP($986A2)
+Mail delivery<END>
+
+//$_WORD便
+#FIXEDLENGTH(8,0)
+#JMP($986AB)
+$_WORD delivery<END>
+
+//南奥多摩郵便局
+#FIXEDLENGTH(14,0)
+#JMP($986B4)
+South Okutama Post Office<END>
+
+//速見郵便局
+#FIXEDLENGTH(10,0)
+#JMP($986C3)
+Hayami Post Office<END>
+
+//田舎郵便局
+#FIXEDLENGTH(10,0)
+#JMP($986CE)
+Countryside Post Office<END>
+
+//$_WORD郵便局
+#FIXEDLENGTH(12,0)
+#JMP($986D9)
+$_WORD Post Office<END>
+
+//$_WORD局
+#FIXEDLENGTH(8,0)
+#JMP($986E6)
+$_WORD Office<END>
+
+//別格二輪教習所
+#FIXEDLENGTH(14,0)
+#JMP($986EF)
+Special Two-Wheel Driving School<END>
+
+//極楽浄土総合病院
+#FIXEDLENGTH(16,0)
+#JMP($986FE)
+Paradise General Hospital<END>
+
+//クネギ食堂
+#FIXEDLENGTH(10,0)
+#JMP($9870F)
+Kunegi Diner<END>
+
+//先客万来
+#FIXEDLENGTH(8,0)
+#JMP($9871A)
+Full of customers<END>
+
+//海千山千
+#FIXEDLENGTH(8,0)
+#JMP($98723)
+Wily veteran<END>
+
+//弱肉強食
+#FIXEDLENGTH(8,0)
+#JMP($9872C)
+Survival of the fittest<END>
+
+//$_WORD万来
+#FIXEDLENGTH(10,0)
+#JMP($98735)
+Full of $_WORD<END>
+
+//かも鍋
+#FIXEDLENGTH(6,0)
+#JMP($98740)
+Duck hotpot<END>
+
+//鹿丼大盛
+#FIXEDLENGTH(8,0)
+#JMP($98747)
+Big deer bowl<END>
+
+//ジンギスカン
+#FIXEDLENGTH(12,0)
+#JMP($98750)
+Genghis Khan grill<END>
+
+//かも汁
+#FIXEDLENGTH(6,0)
+#JMP($9875D)
+Duck soup<END>
+
+//エスプレッソ
+#FIXEDLENGTH(12,0)
+#JMP($98764)
+Espresso<END>
+
+//ダッカルビ
+#FIXEDLENGTH(10,0)
+#JMP($98771)
+Dak-galbi<END>
+
+//大盛り$_WORD
+#FIXEDLENGTH(12,0)
+#JMP($9877C)
+Large $_WORD<END>
+
+//激辛$_WORD
+#FIXEDLENGTH(10,0)
+#JMP($98789)
+Extra spicy $_WORD<END>
+
+//かも麺
+#FIXEDLENGTH(6,0)
+#JMP($98794)
+Duck noodles<END>
+
+//超究極絶世麺
+#FIXEDLENGTH(12,0)
+#JMP($9879B)
+Ultimate noodles<END>
+
+//ゴーヤチャンプル
+#FIXEDLENGTH(16,0)
+#JMP($987A8)
+Goya champuru<END>
+
+//$_WORDうどん
+#FIXEDLENGTH(12,0)
+#JMP($987B9)
+$_WORD udon<END>
+
+//かもパフェ
+#FIXEDLENGTH(10,0)
+#JMP($987C6)
+Duck parfait<END>
+
+//超特大横綱ぱふぇ
+#FIXEDLENGTH(16,0)
+#JMP($987D1)
+Giant yokozuna parfait<END>
+
+//すき焼き
+#FIXEDLENGTH(8,0)
+#JMP($987E2)
+Sukiyaki<END>
+
+//鳥の$_WORD肉
+#FIXEDLENGTH(12,0)
+#JMP($987EB)
+Chicken $_WORD meat<END>
+
+//牛の$_WORD肉
+#FIXEDLENGTH(12,0)
+#JMP($987F8)
+Beef $_WORD meat<END>
+
+//かもアイス
+#FIXEDLENGTH(10,0)
+#JMP($98805)
+Duck ice cream<END>
+
+//かもネギ
+#FIXEDLENGTH(8,0)
+#JMP($98810)
+Duck and leek<END>
+
+//もつ鍋
+#FIXEDLENGTH(6,0)
+#JMP($98819)
+Motsu hotpot<END>
+
+//$_WORD定食
+#FIXEDLENGTH(10,0)
+#JMP($98820)
+$_WORD set meal<END>
+
+//冷やしかも鍋
+#FIXEDLENGTH(12,0)
+#JMP($9882B)
+Chilled duck hotpot<END>
+
+//乙女チック
+#FIXEDLENGTH(10,0)
+#JMP($98838)
+Girly<END>
+
+//店長のヒミツ鍋
+#FIXEDLENGTH(14,0)
+#JMP($98843)
+Boss's secret hotpot<END>
+
+//$_WORDの応援
+#FIXEDLENGTH(12,0)
+#JMP($98852)
+$_WORD!<END>
+
+//手作り$_WORD
+#FIXEDLENGTH(12,0)
+#JMP($9885F)
+Hand-$_WORD<END>
+
+//$_WORD放映
+#FIXEDLENGTH(10,0)
+#JMP($9886C)
+$_WORD TV<END>
+
+//手作り弁当
+#FIXEDLENGTH(10,0)
+#JMP($9887F)
+Bento<END>
+
+//シェフのおまかせ
+#FIXEDLENGTH(16,0)
+#JMP($9888A)
+Chef's<END>
+
+//レディースセット
+#FIXEDLENGTH(16,0)
+#JMP($9889B)
+Ladies'<END>
+
+//年中無休
+#FIXEDLENGTH(8,0)
+#JMP($988AC)
+Open 24/7<END>
+
+//目指せ！ミリオン
+#FIXEDLENGTH(16,0)
+#JMP($988B5)
+Million!<END>
+
+//納期絶対死守
+#FIXEDLENGTH(12,0)
+#JMP($988C6)
+On time!<END>
+
+//$_WORD部
+#FIXEDLENGTH(8,0)
+#JMP($988D3)
+$_WORD Dept<END>
+
+//顧客管理
+#FIXEDLENGTH(8,0)
+#JMP($988DC)
+Clients<END>
+
+//売上本数
+#FIXEDLENGTH(8,0)
+#JMP($988E5)
+Sales<END>
+
+//発売日延期？
+#FIXEDLENGTH(12,0)
+#JMP($988EE)
+Delayed?<END>
+
+//$_WORD目標
+#FIXEDLENGTH(10,0)
+#JMP($988FB)
+$_WORD Goal<END>
+
+//$_WORD管理
+#FIXEDLENGTH(10,0)
+#JMP($98906)
+$_WORD Mgmt<END>
+
+//事務用品
+#FIXEDLENGTH(8,0)
+#JMP($98911)
+Supplies<END>
+
+//天地無用
+#FIXEDLENGTH(8,0)
+#JMP($9891A)
+This Up<END>
+
+//犬猫運送
+#FIXEDLENGTH(8,0)
+#JMP($98923)
+Pet Ship<END>
+
+//$_WORD在中
+#FIXEDLENGTH(10,0)
+#JMP($9892C)
+$_WORD In<END>
+
+//非常$_WORD
+#FIXEDLENGTH(10,0)
+#JMP($98937)
+Emerg.<END>
+
+//ボツネタ入
+#FIXEDLENGTH(10,0)
+#JMP($98942)
+Rejects<END>
+
+//クレーム書類
+#FIXEDLENGTH(12,0)
+#JMP($9894D)
+Claims<END>
+
+//$_WORD用品
+#FIXEDLENGTH(10,0)
+#JMP($9895A)
+$_WORD Gear<END>
+
+//$_WORD危険
+#FIXEDLENGTH(10,0)
+#JMP($98965)
+$_WORD!!<END>
+
+//火の用心
+#FIXEDLENGTH(8,0)
+#JMP($98970)
+Fire!<END>
+
+//悪霊退散
+#FIXEDLENGTH(8,0)
+#JMP($98979)
+Exorcism<END>
+
+//給水制限
+#FIXEDLENGTH(8,0)
+#JMP($98982)
+No Water<END>
+
+//$_WORD用心
+#FIXEDLENGTH(10,0)
+#JMP($9898B)
+Mind $_WORD<END>
+
+//$_WORD注意
+#FIXEDLENGTH(10,0)
+#JMP($98996)
+Care:$_WORD<END>
+
+//整理整頓
+#FIXEDLENGTH(8,0)
+#JMP($989A1)
+Tidy up<END>
+
+//ボトルキャップ
+#FIXEDLENGTH(14,0)
+#JMP($989AA)
+Bottle<END>
+
+//ゴミ分け厳守
+#FIXEDLENGTH(12,0)
+#JMP($989B9)
+Sort it<END>
+
+//$_WORDに協力を
+#FIXEDLENGTH(14,0)
+#JMP($989C6)
+Help $_WORD<END>
+
+//$_WORDは分別！
+#FIXEDLENGTH(14,0)
+#JMP($989D5)
+Sort $_WORD<END>
+
+//ふちかみ
+#FIXEDLENGTH(8,0)
+#JMP($989E4)
+Fuchikami<END>
+
+//あきこ
+#FIXEDLENGTH(6,0)
+#JMP($989ED)
+Akiko<END>
+
+//緑ヶ丘針灸治療院
+#FIXEDLENGTH(16,0)
+#JMP($98A05)
+Midori<END>
+
+//かも歯科
+#FIXEDLENGTH(8,0)
+#JMP($98A16)
+Kamo Dent<END>
+
+//南治商店
+#FIXEDLENGTH(8,0)
+#JMP($98A1F)
+Minamiji<END>
+
+//$_WORD治療院
+#FIXEDLENGTH(12,0)
+#JMP($98A28)
+$_WORD Clin<END>
+
+//$_WORD歯科
+#FIXEDLENGTH(10,0)
+#JMP($98A35)
+$_WORD Dent<END>
+
+//オイカワ時計
+#FIXEDLENGTH(12,0)
+#JMP($98A40)
+Oikawa<END>
+
+//ヤンバルクイナ
+#FIXEDLENGTH(14,0)
+#JMP($98A4D)
+Yanbaru<END>
+
+//ホリグチ電気
+#FIXEDLENGTH(12,0)
+#JMP($98A5C)
+Horiguchi<END>
+
+//$_WORD時計
+#FIXEDLENGTH(10,0)
+#JMP($98A69)
+$_WORD Time<END>
+
+//$_WORDメガネ
+#FIXEDLENGTH(12,0)
+#JMP($98A74)
+$_WORD Opt<END>
+
+//小笠原整骨院
+#FIXEDLENGTH(12,0)
+#JMP($98A81)
+Ogasawara<END>
+
+//骨整骨院
+#FIXEDLENGTH(8,0)
+#JMP($98A8E)
+Bone Clin<END>
+
+//タサカクリニック
+#FIXEDLENGTH(16,0)
+#JMP($98A97)
+Tasaka<END>
+
+//$_WORD整骨院
+#FIXEDLENGTH(12,0)
+#JMP($98AA8)
+$_WORD Bone<END>
+
+//$_WORD質店
+#FIXEDLENGTH(10,0)
+#JMP($98AB5)
+$_WORD Pawn<END>
+
+//オヤマデンキ
+#FIXEDLENGTH(12,0)
+#JMP($98AC0)
+Oyama<END>
+
+//やら歯科
+#FIXEDLENGTH(8,0)
+#JMP($98ACD)
+Yara Dent<END>
+
+//バーバー名越
+#FIXEDLENGTH(12,0)
+#JMP($98AD6)
+Nagoshi<END>
+
+//$_WORD電器
+#FIXEDLENGTH(10,0)
+#JMP($98AE3)
+$_WORD Elec<END>
+
+//$_WORD買取
+#FIXEDLENGTH(10,0)
+#JMP($98AEE)
+$_WORD Buy<END>
+
+//湯船にタオルを
+#FIXEDLENGTH(14,0)
+#JMP($98AF9)
+No towels<END>
+
+//湯船に入浴剤を
+#FIXEDLENGTH(14,0)
+#JMP($98B08)
+No salts<END>
+
+//湯船にリンスを
+#FIXEDLENGTH(14,0)
+#JMP($98B17)
+No rinse<END>
+
+//湯船に$_WORDを
+#FIXEDLENGTH(14,0)
+#JMP($98B26)
+No $_WORD<END>
+
+//入れないで下さい
+#FIXEDLENGTH(16,0)
+#JMP($98B35)
+in the tub<END>
+
+//お台場海浜公園
+#FIXEDLENGTH(14,0)
+#JMP($98B46)
+Odaiba<END>
+
+//殿堂夢物語
+#FIXEDLENGTH(10,0)
+#JMP($98B55)
+Dreams<END>
+
+//来夢来人
+#FIXEDLENGTH(8,0)
+#JMP($98B60)
+Dreamers<END>
+
+//$_WORD公園
+#FIXEDLENGTH(10,0)
+#JMP($98B69)
+$_WORD Park<END>
+
+//おっちょこちょい
+#FIXEDLENGTH(16,0)
+#JMP($98B74)
+Klutz<END>
+
+//サバノバビッチ
+#FIXEDLENGTH(14,0)
+#JMP($98B85)
+Sabanova<END>
+
+//世捨て人
+#FIXEDLENGTH(8,0)
+#JMP($98B94)
+Hermit<END>
+
+//省エネルック
+#FIXEDLENGTH(12,0)
+#JMP($98B9D)
+Eco Look<END>
+
+//平成百合カモメ
+#FIXEDLENGTH(14,0)
+#JMP($98BAA)
+Seagull<END>
+
+//坂本質店
+#FIXEDLENGTH(8,0)
+#JMP($98BB9)
+Sakamoto<END>
+
+//フェレット
+#FIXEDLENGTH(10,0)
+#JMP($98BC2)
+Ferret<END>
+
+//ジャンクパーツ
+#FIXEDLENGTH(14,0)
+#JMP($98BCD)
+Junk<END>
+
+//狩人
+#FIXEDLENGTH(4,0)
+#JMP($98BDC)
+Hunter<END>
+
+//あっちむいてホイ
+#FIXEDLENGTH(16,0)
+#JMP($98BE1)
+Look Hoi<END>
+
+//白百合男学院
+#FIXEDLENGTH(12,0)
+#JMP($98BF2)
+Lily Boys<END>
+
+//ボェ〜
+#FIXEDLENGTH(6,0)
+#JMP($98BFF)
+Boee～<END>
+
+//三段腹病院
+#FIXEDLENGTH(10,0)
+#JMP($98C06)
+Belly Hsp<END>
+
+//イダチ正宗眼科
+#FIXEDLENGTH(14,0)
+#JMP($98C11)
+Idachi<END>
+
+//ホテル青山一等地
+#FIXEDLENGTH(16,0)
+#JMP($98C20)
+Aoyama<END>
+
+//$_WORD美容整形
+#FIXEDLENGTH(14,0)
+#JMP($98C31)
+$_WORD Plas<END>
+
+//$_WORDエステ
+#FIXEDLENGTH(12,0)
+#JMP($98C40)
+$_WORD Spa<END>
+
+//あんきもぽん酢
+#FIXEDLENGTH(14,0)
+#JMP($98C4D)
+Ankimo<END>
+
+//強雨本新発売！
+#FIXEDLENGTH(14,0)
+#JMP($98C5C)
+New Rain!<END>
+
+//銘菓ぴよぴよ
+#FIXEDLENGTH(12,0)
+#JMP($98C6B)
+Piyopiyo<END>
+
+//産地直送$_WORD
+#FIXEDLENGTH(14,0)
+#JMP($98C78)
+Farm $_WORD<END>
+
+//パチンコラッキー
+#FIXEDLENGTH(16,0)
+#JMP($98C90)
+Lucky<END>
+
+//ローンズ野猿
+#FIXEDLENGTH(12,0)
+#JMP($98CA1)
+Yaen Loan<END>
+
+//居酒屋わが青春
+#FIXEDLENGTH(14,0)
+#JMP($98CAE)
+My Youth<END>
+
+//パチンコ$_WORD
+#FIXEDLENGTH(14,0)
+#JMP($98CBD)
+Pachi $_WORD<END>
+
+//$_WORDローン
+#FIXEDLENGTH(12,0)
+#JMP($98CCC)
+$_WORD Loan<END>
+
+//$_WORDの会
+#FIXEDLENGTH(10,0)
+#JMP($98CD9)
+$_WORD Club<END>
+
+//バイク買取
+#FIXEDLENGTH(10,0)
+#JMP($98CE4)
+Bike Buy<END>
+
+//別格大好評！
+#FIXEDLENGTH(12,0)
+#JMP($98CEF)
+Popular!<END>
+
+//大創業祭開催中
+#FIXEDLENGTH(14,0)
+#JMP($98CFC)
+Big Sale!<END>
+
+//せいりせいとん
+#FIXEDLENGTH(14,0)
+#JMP($98D0B)
+Tidy up<END>
+
+//清く正しく
+#FIXEDLENGTH(10,0)
+#JMP($98D1A)
+Be Good<END>
+
+//めざせ一等賞！
+#FIXEDLENGTH(14,0)
+#JMP($98D25)
+Be #1!<END>
+
+//日直
+#FIXEDLENGTH(4,0)
+#JMP($98D34)
+Duty<END>
+
+//当番
+#FIXEDLENGTH(4,0)
+#JMP($98D39)
+On Duty<END>
+
+//委員
+#FIXEDLENGTH(4,0)
+#JMP($98D3E)
+Panel<END>
+
+//$_WORD係
+#FIXEDLENGTH(8,0)
+#JMP($98D43)
+$_WORD Duty<END>
+
+//まるやま
+#FIXEDLENGTH(8,0)
+#JMP($98D4C)
+Maruyama<END>
+
+//なおし
+#FIXEDLENGTH(6,0)
+#JMP($98D55)
+Naoshi<END>
+
+//にし
+#FIXEDLENGTH(4,0)
+#JMP($98D5C)
+Nishi<END>
+
+//たさか
+#FIXEDLENGTH(6,0)
+#JMP($98D61)
+Tasaka<END>
+
+//ねいたん
+#FIXEDLENGTH(8,0)
+#JMP($98D68)
+Neitan<END>
+
+//せいの
+#FIXEDLENGTH(6,0)
+#JMP($98D71)
+Seino<END>
+
+//外で元気良く遊ぶ
+#FIXEDLENGTH(16,0)
+#JMP($98D78)
+Go Play!<END>
+
+//ふえは２本まで
+#FIXEDLENGTH(14,0)
+#JMP($98D89)
+2 Flutes<END>
+
+//とにかくがんばる
+#FIXEDLENGTH(16,0)
+#JMP($98D98)
+Try Hard<END>
+
+//元気良く$_WORD
+#FIXEDLENGTH(14,0)
+#JMP($98DA9)
+Fun $_WORD<END>
+
+//一日一$_WORD
+#FIXEDLENGTH(12,0)
+#JMP($98DB8)
+1 $_WORD/day<END>
+
+//$_WORDしない！
+#FIXEDLENGTH(14,0)
+#JMP($98DC5)
+No $_WORD!<END>
+
+//運動会まで３日
+#FIXEDLENGTH(14,0)
+#JMP($98DD4)
+3 Days!<END>
+
+//本日休校日
+#FIXEDLENGTH(10,0)
+#JMP($98DE3)
+Closed<END>
+
+//読書週間
+#FIXEDLENGTH(8,0)
+#JMP($98DEE)
+Reading<END>
+
+//創立10周年
+#FIXEDLENGTH(10,0)
+#JMP($98DF7)
+10th Ann.<END>
+
+//桜の花園
+#FIXEDLENGTH(8,0)
+#JMP($98E02)
+Blossoms<END>
+
+//オアシス運動
+#FIXEDLENGTH(12,0)
+#JMP($98E0B)
+Oasis<END>
+
+//$_WORD10周年
+#FIXEDLENGTH(12,0)
+#JMP($98E18)
+$_WORD 10yr<END>
+
+//$_WORD百回目
+#FIXEDLENGTH(12,0)
+#JMP($98E25)
+$_WORD #100<END>
+
+//祝テコンドー部
+#FIXEDLENGTH(14,0)
+#JMP($98E32)
+Congrats<END>
+
+//用務員のおじさん
+#FIXEDLENGTH(16,0)
+#JMP($98E41)
+Janitor<END>
+
+//祝山田太郎君
+#FIXEDLENGTH(12,0)
+#JMP($98E52)
+Congrats<END>
+
+//祝$_WORD部
+#FIXEDLENGTH(10,0)
+#JMP($98E5F)
+Congrats<END>
+
+//全国大会出場
+#FIXEDLENGTH(12,0)
+#JMP($98E6A)
+Going to<END>
+
+//絶賛登校中
+#FIXEDLENGTH(10,0)
+#JMP($98E77)
+On Way<END>
+
+//オリンピック出場
+#FIXEDLENGTH(16,0)
+#JMP($98E82)
+Olympics<END>
+
+//$_WORD大会出場
+#FIXEDLENGTH(14,0)
+#JMP($98E93)
+$_WORD Cup<END>
+
+//$_WORD大会優勝
+#FIXEDLENGTH(14,0)
+#JMP($98EA2)
+$_WORD Win<END>
+
+//$_WORD制覇
+#FIXEDLENGTH(10,0)
+#JMP($98EB1)
+$_WORD Won<END>
+
+//宇宙大王
+#FIXEDLENGTH(8,0)
+#JMP($98EBC)
+Space Kng<END>
+
+//闇の覇者
+#FIXEDLENGTH(8,0)
+#JMP($98EC5)
+Darkness<END>
+
+//愛の狩人
+#FIXEDLENGTH(8,0)
+#JMP($98ECE)
+Love Hunt<END>
+
+//激安セール
+#FIXEDLENGTH(10,0)
+#JMP($98ED7)
+Cheap!<END>
+
+//絶賛発売中！
+#FIXEDLENGTH(12,0)
+#JMP($98EE2)
+On Sale!<END>
+
+//３千円ポッキリ
+#FIXEDLENGTH(14,0)
+#JMP($98EEF)
+¥3000<END>
+
+//中古$_WORD
+#FIXEDLENGTH(10,0)
+#JMP($98EFE)
+Used $_WORD<END>
+
+//$_WORD８割引
+#FIXEDLENGTH(12,0)
+#JMP($98F09)
+$_WORD -80%<END>
+
+//$_WORD女学院
+#FIXEDLENGTH(12,0)
+#JMP($98F16)
+$_WORD Girls<END>
+
+//丸山精肉店
+#FIXEDLENGTH(10,0)
+#JMP($98F23)
+Maruyama<END>
+
+//自家用
+#FIXEDLENGTH(6,0)
+#JMP($98F2E)
+Private<END>
+
+//リサイクル加治
+#FIXEDLENGTH(14,0)
+#JMP($98F35)
+Recycle<END>
+
+//$_WORD精肉店
+#FIXEDLENGTH(12,0)
+#JMP($98F44)
+$_WORD Meat<END>
+
+//$_WORD不動産
+#FIXEDLENGTH(12,0)
+#JMP($98F51)
+$_WORD Est.<END>
+
+//$_WORD車検場
+#FIXEDLENGTH(12,0)
+#JMP($98F5E)
+$_WORD Insp<END>
+
+//桐田商事
+#FIXEDLENGTH(8,0)
+#JMP($98F6B)
+Kirita<END>
+
+//冥土ビル
+#FIXEDLENGTH(8,0)
+#JMP($98F74)
+Hades<END>
+
+//柴田タクシー
+#FIXEDLENGTH(12,0)
+#JMP($98F7D)
+Shibata<END>
+
+//$_WORD商事
+#FIXEDLENGTH(10,0)
+#JMP($98F8A)
+$_WORD Trad<END>
+
+//グランドオープン
+#FIXEDLENGTH(16,0)
+#JMP($98F95)
+Open!<END>
+
+//ファイナルセール
+#FIXEDLENGTH(16,0)
+#JMP($98FA6)
+Final!<END>
+
+//交通安全週間
+#FIXEDLENGTH(12,0)
+#JMP($98FB7)
+Safe Wk<END>
+
+//$_WORD最大級
+#FIXEDLENGTH(12,0)
+#JMP($98FC4)
+Top $_WORD<END>
+
+//大創業祭
+#FIXEDLENGTH(8,0)
+#JMP($98FD1)
+Big Sale<END>
+
+//夢の大殿堂
+#FIXEDLENGTH(10,0)
+#JMP($98FDA)
+Dream Hll<END>
+
+//激安！激安！
+#FIXEDLENGTH(12,0)
+#JMP($98FE5)
+Cheap!!<END>
+
+//大$_WORD祭
+#FIXEDLENGTH(10,0)
+#JMP($98FF2)
+$_WORD Fest<END>
+
+//わたあめ
+#FIXEDLENGTH(8,0)
+#JMP($98FFD)
+Fluff<END>
+
+//超駄菓子
+#FIXEDLENGTH(8,0)
+#JMP($99006)
+Candy<END>
+
+//クロネコあめ
+#FIXEDLENGTH(12,0)
+#JMP($9900F)
+Cat Candy<END>
+
+//$_WORD店
+#FIXEDLENGTH(8,0)
+#JMP($9901C)
+$_WORD Shop<END>
+
+//建立二十周年
+#FIXEDLENGTH(12,0)
+#JMP($99025)
+20 Years<END>
+
+//晴れ時々曇り
+#FIXEDLENGTH(12,0)
+#JMP($99032)
+Fair/Rain<END>
+
+//おみくじ
+#FIXEDLENGTH(8,0)
+#JMP($9903F)
+Fortunes<END>
+
+//$_WORD二十周年
+#FIXEDLENGTH(14,0)
+#JMP($99048)
+$_WORD 20yr<END>
+
+//家内安全
+#FIXEDLENGTH(8,0)
+#JMP($99057)
+Family<END>
+
+//労全律多
+#FIXEDLENGTH(8,0)
+#JMP($99060)
+Law<END>
+
+//合格祈願
+#FIXEDLENGTH(8,0)
+#JMP($99069)
+Pass Exam<END>
+
+//$_WORD祈願
+#FIXEDLENGTH(10,0)
+#JMP($99072)
+$_WORD Wish<END>
+
+//$_WORD交通安全
+#FIXEDLENGTH(14,0)
+#JMP($9907D)
+$_WORD Safe<END>
+
+//学業成就
+#FIXEDLENGTH(8,0)
+#JMP($9908C)
+Study<END>
+
+//意味不明
+#FIXEDLENGTH(8,0)
+#JMP($99095)
+???<END>
+
+//安産祈願
+#FIXEDLENGTH(8,0)
+#JMP($9909E)
+Birth<END>
+
+//$_WORD成就
+#FIXEDLENGTH(10,0)
+#JMP($990A7)
+$_WORD Win<END>
+
+//指差し確認
+#FIXEDLENGTH(10,0)
+#JMP($990B2)
+Point!<END>
+
+//天上点呼
+#FIXEDLENGTH(8,0)
+#JMP($990BD)
+Roll Call<END>
+
+//注意一秒ケガ一生
+#FIXEDLENGTH(16,0)
+#JMP($990C6)
+Careful<END>
+
+//$_WORDは事故の元
+#FIXEDLENGTH(16,0)
+#JMP($990D7)
+$_WORD Risk<END>
+
+//混ぜるな危険
+#FIXEDLENGTH(12,0)
+#JMP($990E8)
+No Mixing<END>
+
+//企業秘密
+#FIXEDLENGTH(8,0)
+#JMP($990F5)
+Secret<END>
+
+//上乗るな！
+#FIXEDLENGTH(10,0)
+#JMP($990FE)
+No Step<END>
+
+//$_WORD化合物
+#FIXEDLENGTH(12,0)
+#JMP($99109)
+$_WORD Mix<END>
+
+//いちご栽培中
+#FIXEDLENGTH(12,0)
+#JMP($99116)
+Berries<END>
+
+//冬虫夏草培養中
+#FIXEDLENGTH(14,0)
+#JMP($99123)
+Cordyceps<END>
+
+//エサをやらないで
+#FIXEDLENGTH(16,0)
+#JMP($99132)
+No Feed<END>
+
+//$_WORD栽培中
+#FIXEDLENGTH(12,0)
+#JMP($99143)
+$_WORD Farm<END>
+
+//$_WORDするな！
+#FIXEDLENGTH(14,0)
+#JMP($99150)
+No $_WORD!<END>
+
+//たまがわ号
+#FIXEDLENGTH(10,0)
+#JMP($9915F)
+Tamagawa<END>
+
+//燃男赤虎号
+#FIXEDLENGTH(10,0)
+#JMP($9916A)
+Red Tiger<END>
+
+//村内最速
+#FIXEDLENGTH(8,0)
+#JMP($99175)
+Fastest<END>
+
+//$_WORD号
+#FIXEDLENGTH(8,0)
+#JMP($9917E)
+$_WORD<END>
+
+//完全無農薬野菜
+#FIXEDLENGTH(14,0)
+#JMP($99187)
+Organic<END>
+
+//クマ注意
+#FIXEDLENGTH(8,0)
+#JMP($99196)
+Bears!<END>
+
+//野菜売ってマス
+#FIXEDLENGTH(14,0)
+#JMP($9919F)
+Veggies<END>
+
+//緑黄色$_WORD
+#FIXEDLENGTH(12,0)
+#JMP($991AE)
+Green $_WORD<END>
+
+//たけのこ族展
+#FIXEDLENGTH(12,0)
+#JMP($991BB)
+Bamboo<END>
+
+//世界の猫娘展
+#FIXEDLENGTH(12,0)
+#JMP($991C8)
+Catgirls<END>
+
+//王女様の秘宝展
+#FIXEDLENGTH(14,0)
+#JMP($991D5)
+Treasure<END>
+
+//$_WORD展
+#FIXEDLENGTH(8,0)
+#JMP($991E4)
+$_WORD Expo<END>
+
+//マタタビ
+#FIXEDLENGTH(8,0)
+#JMP($991ED)
+Catnip<END>
+
+//ランバダ
+#FIXEDLENGTH(8,0)
+#JMP($991F6)
+Lambada<END>
+
+//閉店
+#FIXEDLENGTH(4,0)
+#JMP($991FF)
+Closed<END>
+
+//きもだめしフェア
+#FIXEDLENGTH(16,0)
+#JMP($99204)
+Dare Fair<END>
+
+//学食フェア
+#FIXEDLENGTH(10,0)
+#JMP($99215)
+Cafeteria<END>
+
+//ブランドまつり
+#FIXEDLENGTH(14,0)
+#JMP($99220)
+Brands<END>
+
+//$_WORDフェア
+#FIXEDLENGTH(12,0)
+#JMP($9922F)
+$_WORD Fair<END>
+
+//$_WORD祭
+#FIXEDLENGTH(8,0)
+#JMP($9923C)
+$_WORD Fest<END>
+
+//まる飲みバーガー
+#FIXEDLENGTH(16,0)
+#JMP($99245)
+Burger<END>
+
+//ホット フード
+#FIXEDLENGTH(13,0)
+#JMP($99256)
+Hot Food<END>
+
+//うまいぞキッチン
+#FIXEDLENGTH(16,0)
+#JMP($99264)
+Kitchen<END>
+
+//$_WORDバーガー
+#FIXEDLENGTH(14,0)
+#JMP($99275)
+$_WORD Burg<END>
+
+//ラブリー$_WORD
+#FIXEDLENGTH(14,0)
+#JMP($99284)
+Cute $_WORD<END>
+
+//とんこつラーメン
+#FIXEDLENGTH(16,0)
+#JMP($99293)
+Ramen<END>
+
+//リグロンあります
+#FIXEDLENGTH(16,0)
+#JMP($992A4)
+Ligron<END>
+
+//うまいぞー
+#FIXEDLENGTH(10,0)
+#JMP($992B5)
+Yummy!<END>
+
+//たまのこし
+#FIXEDLENGTH(10,0)
+#JMP($992C0)
+Tamano<END>
+
+//満員御礼
+#FIXEDLENGTH(8,0)
+#JMP($992CB)
+Full!<END>
+
+//出玉絶好調
+#FIXEDLENGTH(10,0)
+#JMP($992D4)
+Payout!<END>
+
+//ＣＲ$_WORD
+#FIXEDLENGTH(10,0)
+#JMP($992DF)
+CR $_WORD<END>
+
+//さぬきうどん
+#FIXEDLENGTH(12,0)
+#JMP($992EA)
+Udon<END>
+
+//カツオそば
+#FIXEDLENGTH(10,0)
+#JMP($992F7)
+Soba<END>
+
+//熟女パブ
+#FIXEDLENGTH(8,0)
+#JMP($99302)
+Pub<END>
+
+//おかしなマスター
+#FIXEDLENGTH(16,0)
+#JMP($9930B)
+Master<END>
+
+//ウォー軒
+#FIXEDLENGTH(8,0)
+#JMP($9931C)
+Wor-Ken<END>
+
+//会員制$_WORD
+#FIXEDLENGTH(12,0)
+#JMP($99325)
+VIP $_WORD<END>
+
+//立ち入り禁止
+#FIXEDLENGTH(12,0)
+#JMP($99332)
+No Entry<END>
+
+//入店禁止
+#FIXEDLENGTH(8,0)
+#JMP($9933F)
+No Entry<END>
+
+//土砂崩れ注意
+#FIXEDLENGTH(12,0)
+#JMP($99348)
+Landslide<END>
+
+//$_WORD禁止
+#FIXEDLENGTH(10,0)
+#JMP($99355)
+No $_WORD<END>
+
+//精神鍛錬
+#FIXEDLENGTH(8,0)
+#JMP($99360)
+Training<END>
+
+//切磋琢磨
+#FIXEDLENGTH(8,0)
+#JMP($99369)
+Rivalry<END>
+
+//頑固一徹
+#FIXEDLENGTH(8,0)
+#JMP($99372)
+Stubborn<END>
+
+//$_WORD鍛錬
+#FIXEDLENGTH(10,0)
+#JMP($9937B)
+$_WORD Dojo<END>
+
+//諸行無常
+#FIXEDLENGTH(8,0)
+#JMP($99386)
+Anicca<END>
+
+//傍若無人
+#FIXEDLENGTH(8,0)
+#JMP($9938F)
+Rude<END>
+
+//明日にかけろ
+#FIXEDLENGTH(12,0)
+#JMP($99398)
+Tomorrow<END>
+
+//$_WORD無常
+#FIXEDLENGTH(10,0)
+#JMP($993A5)
+$_WORD Anic<END>
+
+//$_WORD退散
+#FIXEDLENGTH(10,0)
+#JMP($993B0)
+Shoo $_WORD<END>
+
+//天然水
+#FIXEDLENGTH(6,0)
+#JMP($993BB)
+Water<END>
+
+//やまん婆注意
+#FIXEDLENGTH(12,0)
+#JMP($993C2)
+Yamanba!<END>
+
+//世界制覇
+#FIXEDLENGTH(8,0)
+#JMP($993CF)
+Conquest<END>
+
+//天然$_WORD
+#FIXEDLENGTH(10,0)
+#JMP($993D8)
+Pure $_WORD<END>
+
+//事故ゼロ宣言
+#FIXEDLENGTH(12,0)
+#JMP($993E3)
+Zero Acc.<END>
+
+//一日一膳
+#FIXEDLENGTH(8,0)
+#JMP($993F0)
+1 Meal<END>
+
+//飲んだら休め
+#FIXEDLENGTH(12,0)
+#JMP($993F9)
+Don't Drv<END>
+
+//$_WORDゼロ宣言
+#FIXEDLENGTH(14,0)
+#JMP($99406)
+$_WORD Zero<END>
+
+//猫ブリーダー
+#FIXEDLENGTH(12,0)
+#JMP($99415)
+Breeder<END>
+
+//さすらいの旅人
+#FIXEDLENGTH(14,0)
+#JMP($99422)
+Wanderer<END>
+
+//夢追い人
+#FIXEDLENGTH(8,0)
+#JMP($99431)
+Dreamer<END>
+
+//$_WORDファン
+#FIXEDLENGTH(12,0)
+#JMP($9943A)
+$_WORD Fan<END>
+
+//小さい つづら
+#FIXEDLENGTH(13,0)
+#JMP($99447)
+Small wicker box<END>
+
+//大きい つづら
+#FIXEDLENGTH(13,0)
+#JMP($99455)
+Big wicker box<END>
+
+//ひと〜つ
+#FIXEDLENGTH(8,0)
+#JMP($99463)
+One～<END>
+
+//ふた〜つ
+#FIXEDLENGTH(8,0)
+#JMP($9946C)
+Two～<END>
+
+//みっつ
+#FIXEDLENGTH(6,0)
+#JMP($99475)
+Three<END>
+
+//よっつ
+#FIXEDLENGTH(6,0)
+#JMP($9947C)
+Four<END>
+
+//いつつ
+#FIXEDLENGTH(6,0)
+#JMP($99483)
+Five<END>
+
+//むっつ
+#FIXEDLENGTH(6,0)
+#JMP($9948A)
+Six<END>
+
+//ななつ
+#FIXEDLENGTH(6,0)
+#JMP($99491)
+Seven<END>
+
+//やっつ
+#FIXEDLENGTH(6,0)
+#JMP($99498)
+Eight<END>
+
+//ここのつ
+#FIXEDLENGTH(8,0)
+#JMP($9949F)
+Nine<END>
+
+//とお
+#FIXEDLENGTH(4,0)
+#JMP($994A8)
+Ten<END>
+
+//乗って
+#FIXEDLENGTH(6,0)
+#JMP($994AD)
+Ride<END>
+
+//行って
+#FIXEDLENGTH(6,0)
+#JMP($994B4)
+Go<END>
+
+//食べて
+#FIXEDLENGTH(6,0)
+#JMP($994BB)
+Eat<END>
+
+//食べる
+#FIXEDLENGTH(6,0)
+#JMP($994C2)
+Eat<END>
+
+//飲んで
+#FIXEDLENGTH(6,0)
+#JMP($994C9)
+Drink<END>
+
+//飲む
+#FIXEDLENGTH(4,0)
+#JMP($994D0)
+Drink<END>
+
+//してもらった
+#FIXEDLENGTH(12,0)
+#JMP($994D5)
+Had it done for me<END>
+
+//されてない
+#FIXEDLENGTH(10,0)
+#JMP($994E2)
+Haven't had it done<END>
+
+//した
+#FIXEDLENGTH(4,0)
+#JMP($994ED)
+Did<END>
+
+//してない
+#FIXEDLENGTH(8,0)
+#JMP($994F2)
+Didn't<END>
+
+//ある
+#FIXEDLENGTH(4,0)
+#JMP($994FB)
+Have<END>
+
+//コンビニ
+#FIXEDLENGTH(8,0)
+#JMP($99505)
+Convenience store<END>
+
+//デート
+#FIXEDLENGTH(6,0)
+#JMP($9950E)
+Date<END>
+
+//でーと
+#FIXEDLENGTH(6,0)
+#JMP($99515)
+Date<END>
+
+//まだ
+#FIXEDLENGTH(4,0)
+#JMP($9951C)
+Not yet<END>
+
+//ファーストキス？
+#FIXEDLENGTH(16,0)
+#JMP($99521)
+First kiss?<END>
+
+//そう答えたっけ
+#FIXEDLENGTH(14,0)
+#JMP($99532)
+Did I answer that?<END>
+
+//まだだよ
+#FIXEDLENGTH(8,0)
+#JMP($99541)
+Not yet<END>
+
+//しちゃった
+#FIXEDLENGTH(10,0)
+#JMP($9954A)
+Did it<END>
+
+//失恋？
+#FIXEDLENGTH(6,0)
+#JMP($99555)
+Heartbreak?<END>
+
+//失恋の練習？
+#FIXEDLENGTH(12,0)
+#JMP($9955C)
+Heartbreak practice?<END>
+
+//どんなの？
+#FIXEDLENGTH(10,0)
+#JMP($99569)
+What kind?<END>
+
+//モデルさん
+#FIXEDLENGTH(10,0)
+#JMP($99574)
+A model<END>
+
+//恋人？
+#FIXEDLENGTH(6,0)
+#JMP($9957F)
+A lover?<END>
+
+//買った
+#FIXEDLENGTH(6,0)
+#JMP($99586)
+Bought<END>
+
+//何も買ってない
+#FIXEDLENGTH(14,0)
+#JMP($9958D)
+Bought nothing<END>
+
+//お気に入り
+#FIXEDLENGTH(10,0)
+#JMP($9959C)
+Favorite<END>
+
+//後悔してる…
+#FIXEDLENGTH(12,0)
+#JMP($995A7)
+I regret it…<END>
+
+//抱かれたい
+#FIXEDLENGTH(10,0)
+#JMP($995B4)
+Want to be held<END>
+
+//には
+#FIXEDLENGTH(4,0)
+#JMP($995BF)
+To<END>
+
+//抱きしめられたい
+#FIXEDLENGTH(16,0)
+#JMP($995C4)
+Want to be hugged<END>
+
+//に
+#FIXEDLENGTH(2,0)
+#JMP($995D5)
+By<END>
+
+//抱きたい
+#FIXEDLENGTH(8,0)
+#JMP($995D8)
+Want to hold<END>
+
+//は
+#FIXEDLENGTH(2,0)
+#JMP($995E1)
+Subject marker<END>

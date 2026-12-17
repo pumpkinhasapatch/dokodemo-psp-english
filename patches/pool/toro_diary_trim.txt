@@ -1,0 +1,1569 @@
+// Shortened copies of the dev's longest diary entries.
+// The diary page appears to hold ~100 characters per entry; longer text is drawn a second time as a faint ghost.
+// Applied by pool_build.py after the dev's patch. Draft, unreviewed.
+
+//あけまして[LR]
+//おめでとうニャ。[LR]
+//１年のはじまりの日。[LR]
+//目標を決める日。[LR]
+//今年こそ人間になって[LR]
+//$_YOUといっしょに[LR]
+//$_W1する[LR] -- Toro wants to marry the player? "Marriage - That's the goal!"
+//それが目標！<END>
+#FIXEDLENGTH(126,0)
+#JMP($8E1D7)
+Happy New Year![LR]First day of the year.[LR]I'll become human[LR]this year, with $_YOU![LR]Goal: $_W1, meow!<END>
+
+//バレンタインの日♥[LR]
+//[LR]
+//徹夜でハート型の[LR]
+//$_W1を[LR]
+//作ったニャ！[LR]
+//こっそり $_YOUの[LR]
+//下駄箱に入れたら[LR]
+//ビックリするかニャ？<END>
+#FIXEDLENGTH(111,0)
+#JMP($8E263)
+Valentine's Day♥[LR]I stayed up making[LR]a heart-shaped $_W1[LR]and hid it in[LR]$_YOU's shoe closet.<END>
+
+//おひなさまのお祭り！[LR] -- https://en.wikipedia.org/wiki/Hinamatsuri
+//黒いのが[LR]
+//$_W1。[LR]
+//赤いのが[LR]
+//$_W2。[LR]
+//ふたりはラブラブで[LR]
+//コドモたちも[LR]
+//こんなに いるニャ♥<END>
+#FIXEDLENGTH(104,0)
+#JMP($8E2E5)
+Hinamatsuri![LR]The Emperor $_W1[LR]and Empress $_W2[LR]are in love.[LR]Many children, nya♥<END>
+
+//今日は コドモの日。[LR] -- https://en.wikipedia.org/wiki/Children%27s_Day_(Japan)
+//こいのぼりは[LR]
+//家族みんないっしょで[LR]
+//しあわせそう♥[LR]
+//お空の向こうに[LR]
+//何が見えるのかニャ？[LR]
+//$_W1まで[LR]
+//泳jいでくのかニャ？<END>
+#FIXEDLENGTH(132,0)
+#JMP($8E355)
+Children's Day.[LR]Carp streamers make[LR]everyone happy♥[LR]What's on the[LR]horizon? $_W1[LR]Going swimming?<END>
+
+//今日は たなばた。[LR] -- https://en.wikipedia.org/wiki/Tanabata
+//[LR]
+//お空の上では 今ごろ[LR]
+//$_W1と、[LR]
+//$_W2が[LR]
+//年に１度のデート♥[LR]
+//みんなで 応援[LR]
+//してあげなきゃニャ！<END>
+#FIXEDLENGTH(108,0)
+#JMP($8E3E8)
+Tanabata, the[LR]Star Festival.[LR]Up in the sky,[LR]$_W1 and $_W2[LR]have their yearly[LR]date. Nya!<END>
+
+//街中キラキラ♥[LR]
+//ジングルベル♪[LR]
+//サンタさんは[LR]
+//どこにいるのかニャ？[LR]
+//[LR]
+//プレゼントには[LR]
+//$_W1が[LR]
+//欲しいニャ♥<END>
+#FIXEDLENGTH(99,0)
+#JMP($8E45E)
+Town is sparkling.[LR]Jingle Bells ♪[LR]Where's Santa?[LR][LR]I want $_W1[LR]as a present, nya♥<END>
+
+//------------
+//ハッピーバースデー♪[LR]
+//$_YOUの お誕生日[LR]
+//おめでとう！[LR]
+//$_YOUが[LR]
+//いくつに なっても…[LR]
+//$_MEが[LR]
+//いくつに なっても…[LR]
+//いつまでもトモダチ♥<END>
+#FIXEDLENGTH(126,0)
+#JMP($8E4C2)
+Happy birthday ♪[LR]It's $_YOU's day, nya.[LR]$_YOU, no matter[LR]your age, $_ME and[LR]you: friends forever♥<END>
+
+//------------
+//わーい！[LR]
+//やっぱりお部屋が一番。[LR]
+//早く人間になりたいけど[LR]
+//$_YOUと離れるのは[LR]
+//さみしいから…[LR]
+//もう少しだけ…[LR]
+//このままで いても[LR]
+//いいよね…？<END>
+#FIXEDLENGTH(133,0)
+#JMP($8E541)
+Yay![LR]The room is the best.[LR]I'd be lonely[LR]leaving $_YOU…[LR]Can I stay a little[LR]longer?<END>
+
+//------------
+//今｡日でこのお部屋とも[LR]
+//お別れ…[LR]
+//$_YOUとも お別れ…[LR]
+//もうすぐ 人間に[LR]
+//なれると思うのに…[LR]
+//[LR]
+//なんだか やっぱり[LR]
+//さみしいのニャ…<END>
+#FIXEDLENGTH(119,0)
+#JMP($8E5C7)
+Goodbye to this room.[LR]Farewell, $_YOU…[LR]I'll become human soon…[LR][LR]I'm lonely, nya…<END>
+
+//------------
+//人間に なって[LR]
+//戻ってこよう！[LR]
+//$_YOUに会いに[LR]
+//戻ってこｱよう！[LR]
+//ユメは きっとかなう！[LR]
+//[LR]
+//だから もう平気…[LR]
+//もう 泣かないニャ！<END>
+#FIXEDLENGTH(118,0)
+#JMP($8E696)
+I'll see $_YOU again[LR]as a human![LR]My dream will come[LR]true! So I won't[LR]cry anymore!<END>
+
+//------------
+//きっと また…[LR]
+//$_YOUと会える。[LR]
+//いつか どこかで[LR]
+//$_YOUと友達に。[LR]
+//[LR]
+//今は お別れだけど…[LR]
+//「さようなら」よりも[LR]
+//「ありがとう」を言おう！<END>
+#FIXEDLENGTH(128,0)
+#JMP($8E70D)
+I'll meet $_YOU again,[LR]someday, somewhere.[LR]Friends forever.[LR]Instead of "goodbye",[LR]I say "thank you!"<END>
+
+//------------
+//はじめての日記。[LR] - First diary entry after 1 day of playing
+//$_YOUは すごく[LR]
+//やさしそうな人♥[LR]
+//ホッとしたｽ♥[LR]
+//[LR]
+//礼儀正しくしないと[LR]
+//キラわれちゃうから…[LR]
+//おじぎ おじぎ。<END>
+#FIXEDLENGTH(118,0)
+#JMP($8E78E)
+My first day.[LR]$_YOU seems like[LR]a nice person.[LR]I'm relieved ♥[LR][LR]I must be[LR]polite or get[LR]scolded…<END>
+
+//$_FMEといっしょに[LR]
+//お風呂に行った♥[LR]
+//$_FMEは[LR]
+//お湯に潜ったまま[LR]
+//$_W1が[LR]
+//出来るのニャ！[LR]
+//すごい！ すごい！[LR]
+//カエルって すごい！<END> - カエル = frog; Likely related to Ricky, the Frog Pokepi
+#FIXEDLENGTH(119,0)
+#JMP($8E88D)
+Went to the bath[LR]with $_FME ♥[LR]$_FME can $_W1[LR]while in hot water![LR]Frogs are amazing!<END>
+
+//------------
+//$_FMEといっしょに[LR]
+//お風呂に行った♥[LR]
+//[LR]
+//$_W1を [LR]
+//温めすぎると熱暴走[LR]
+//しちゃうらしいニャ…[LR]
+//[LR]
+//機械の体って 大変。<END> - Suzuki the Robot?
+#FIXEDLENGTH(104,0)
+#JMP($8E962)
+Bath with $_FME ♥[LR][LR]If $_W1 gets[LR]too warm, it'll[LR]overheat, meow…[LR]A mechanical body[LR]is tough.<END>
+
+//$_FMEといっしょに[LR]
+//お風呂に行った♥[LR]
+//[LR]
+//お湯につかりながら[LR]
+//$_W1の[LR]
+//おはなししたり…[LR]
+//ふたりいっしょだと[LR]
+//すごく楽しい♥<END>
+#FIXEDLENGTH(112,0)
+#JMP($8E9D7)
+Bath with $_FME.[LR][LR]I talked to $_W1[LR]while soaking.[LR]So much fun ♥<END>
+
+//おシャレなお店で[LR]
+//$_FMEとカンパイ！[LR]
+//こういうお店は[LR]
+//慣れていない…[LR]
+//ちょっとドキドキ…[LR]
+//$_W1の[LR]
+//お値段見て[LR]
+//もっとドキドキ…<END>
+#FIXEDLENGTH(118,0)
+#JMP($8EA4D)
+A stylish restaurant.[LR]Cheers with $_FME![LR]I'm not used to it…[LR]The price of $_W1[LR]made me nervous…<END>
+
+//おシャレなお店で[LR]
+//$_FMEとカンパイ！[LR]
+//[LR]
+//年代モノの[LR]
+//$_W1[LR]
+//なんだって…[LR]
+//よく味 わかんない…[LR]
+//おいしい気もする…<END>
+#FIXEDLENGTH(103,0)
+#JMP($8EAC9)
+A fancy shop.[LR]Cheers with $_FME![LR]Vintage $_W1…[LR]What's that? Looks[LR]delicious…<END>
+
+//おシャレなお店で[LR]
+//$_FMEとカンパイ！[LR]
+//[LR]
+//$_W1が[LR]
+//カウンターを シャー！[LR]
+//「あちらのお客さま[LR]
+//  からです。」[LR]
+//お行儀悪い？<END>
+#FIXEDLENGTH(111,0)
+#JMP($8EB36)
+A fancy shop.[LR]Cheers with $_FME![LR]$_W1 stomps[LR]the counter![LR]"From that customer"[LR]Bad manners?<END>
+
+//おシャレなお店で[LR]
+//$_FMEとカンパイ！[LR]
+//$_FMEは こういう[LR]
+//お店に くわしい…。[LR]
+//$_MEは、[LR]
+//$_W1屋さん[LR]
+//ぐらいしか知らない。[LR]
+//ちょっとジェラシー。<END>
+#FIXEDLENGTH(133,0)
+#JMP($8EC15)
+Stylish restaurant[LR]with $_FME![LR]$_FME knows these[LR]places well…[LR]I only know $_W1.[LR]A bit jealous.<END>
+
+//$_FMEと[LR]
+//電車でおでかけ。[LR]
+//[LR]
+//駅の売店で[LR]
+//$_W1を[LR]
+//買ってたら…[LR]
+//あと少しで[LR]
+//乗り遅れる所だった…<END>
+#FIXEDLENGTH(88,0)
+#JMP($8ECA8)
+Out by train with $_FME.[LR]I was buying $_W1[LR]at the station kiosk.[LR]I almost missed it…<END>
+
+//------------
+//$_FMEと[LR]
+//電車を見に行った。[LR]
+//電車の走りに合わせて[LR]
+//右ストレート！[LR]
+//$_FMEの必殺技、[LR]
+//$_FME電車パンチ、[LR]
+//[LR]
+//教わっちゃった。<END>
+#FIXEDLENGTH(114,0)
+#JMP($8ED01)
+Out to see trains[LR]with $_FME.[LR]$_FME's special move:[LR]the $_FME train punch.[LR]I learned it.<END>
+
+//------------
+//$_FMEと[LR]
+//電車でおでかけ。[LR]
+//この電車、[LR]
+//$_W1に[LR]
+//行くのかニャ？[LR]
+//よく わかんないけど。[LR]
+//すいてるから乗ろう！[LR]
+//いちばん前に乗ろう！<END>
+#FIXEDLENGTH(121,0)
+#JMP($8ED74)
+By train with $_FME.[LR]Does this go to $_W1?[LR]Not sure. It's empty,[LR]so let's get on![LR]Front car!<END>
+
+//$_FMEと[LR]
+//電車でおでかけ。[LR]
+//$_W1が[LR]
+//いっぱい乗る電車。[LR]
+//もし 重くて電車が[LR]
+//動かなかったら、[LR]
+//$_FMEが電車と合体[LR]
+//引っぱってくれる。<END>
+#FIXEDLENGTH(122,0)
+#JMP($8EDFB)
+By train with $_FME.[LR]$_W1 is packed.[LR]If the train can't[LR]move, $_FME will[LR]combine and pull it.<END>
+
+//$_FMEと[LR]
+//電車でおでかけ。[LR]
+//あちこちの有名な[LR]
+//$_W1屋さんを[LR]
+//食べ歩いた。[LR]
+//でも、Aスケジュールが[LR]
+//きつきつで、[LR]
+//乗り換えが大変ニャ。<END>
+#FIXEDLENGTH(122,0)
+#JMP($8EE7F)
+By train with $_FME.[LR]We ate at all the[LR]famous $_W1 places.[LR]Tight schedule,[LR]annoying transfers.<END>
+
+//$_FMEと[LR]
+//川辺で一休み。[LR]
+//この広い空の向こうに[LR]
+//$_W1って[LR]
+//国があるらしい。[LR]
+//$_FMEには きっと[LR]
+//$_W1が[LR]
+//見えたんだニャ。<END>
+#FIXEDLENGTH(110,0)
+#JMP($8EF03)
+Resting by the river[LR]with $_FME.[LR]Beyond this sky is[LR]a country, $_W1.[LR]$_FME has seen $_W1.<END>
+
+//$_FMEと[LR]
+//川辺で一休み。[LR]
+//$_FMEが大きな声で[LR]
+//「バカヤロー」[LR]
+//「バカって言う方が[LR]
+// バカなのﾌニャ～！」[LR]
+//大きな声出すと [LR]
+//ちょっとスッとする♥<END>
+#FIXEDLENGTH(131,0)
+#JMP($8EF75)
+By the river, $_FME[LR]yelled "You idiot!"[LR]"Whoever says idiot[LR]is the idiot!"[LR]Feels a bit better ♥<END>
+
+//$_FMEと 川辺で[LR]
+//空を見てた。[LR]
+//$_W1の[LR]
+//形をした雲発見。[LR]
+//きっと $_YOUも[LR]
+//あの雲を見てる。[LR]
+//だって お空は[LR]
+//つながってるから。<END>
+#FIXEDLENGTH(116,0)
+#JMP($8F000)
+By the river with $_FME,[LR]looking at the sky.[LR]A cloud like $_W1.[LR]$_YOU must be[LR]watching clouds too.<END>
+
+//------------
+//$_FMEと[LR]
+//川辺で一休み。[LR]
+//水面に小石を投げた。[LR]
+//入射角が… 初速が…[LR]
+//$_FMEは いっぱい[LR]
+//計算して小石投げた。[LR]
+//だけど ３回しか[LR]
+//はねなかった…<END>
+#FIXEDLENGTH(132,0)
+#JMP($8F075)
+At the river, $_FME[LR]and I skipped pebbles.[LR]$_FME calculated[LR]the angle, but it[LR]bounced only thrice…<END>
+
+//$_FMEと[LR]
+//川辺で一休み。[LR]
+//$_W1を[LR]
+//歌ってくれた。[LR]
+//風に乗って[LR]
+//どこまでも届きそうな[LR]
+//キレイな歌声。[LR]
+//うっとり♥<END>
+#FIXEDLENGTH(102,0)
+#JMP($8F109)
+By the river with $_FME.[LR]They sang $_W1.[LR]A beautiful voice on[LR]the wind. Enchanting ♥<END>
+
+//$_FMEと[LR]
+//待ち合わせした。[LR]
+//[LR]
+//けど、時間になっても[LR]
+//来なかった…[LR]
+//$_W1事故[LR]
+//でもあったのかニャ？[LR]
+//ちょっと かなり心配。<END>
+#FIXEDLENGTH(111,0)
+#JMP($8F175)
+Date with $_FME.[LR]The time came, but[LR]they didn't…[LR]Did $_W1 have[LR]an accident?[LR]A bit worried.<END>
+
+//$_FMEと[LR]
+//待ち合わせした。[LR]
+//「$_W1」[LR]
+//見に行く約束。[LR]
+//[LR]
+//「さ、行くのニャ」[LR]
+//「……券、忘れた。」[LR]
+//まったくもーニャ…<END>
+#FIXEDLENGTH(108,0)
+#JMP($8F1F4)
+Date with $_FME.[LR]"$_W1"[LR]We promised to see it.[LR]"Let's go."[LR]"…Forgot the ticket."[LR]What the…<END>
+
+//$_FMEと[LR]
+//待ち合わせした。[LR]
+//遅刻しちゃった…[LR]
+//$_FME 怒ってた…[LR]
+//[LR]
+//$_W1を[LR]
+//おごったら[LR]
+//許してくれるかニャ？<END>
+#FIXEDLENGTH(98,0)
+#JMP($8F268)
+Date with $_FME.[LR]I was late…[LR]$_FME was angry…[LR]Will $_W1[LR]make up for it?<END>
+
+//------------
+//$_FMEと[LR]
+//待ち合わせした。[LR]
+//少し早く来すぎたから[LR]
+//銅像のフリをして[LR]
+//遊んでた。[LR]
+//[LR]
+//$_FMEに見られた…[LR]
+//恥ずかしかった…<END>
+#FIXEDLENGTH(109,0)
+#JMP($8F2CB)
+Date with $_FME.[LR]I came early and[LR]played statue.[LR]$_FME saw me…[LR]So embarrassing…<END>
+
+//------------
+//$_FMEと[LR]
+//待ち合わせした。[LR]
+//なかなか来ない…[LR]
+//[LR]
+//「あ、$_FME～」[LR]
+//「ごっめ～ん、今…[LR]
+//$_W1中で[LR]
+//もう忙しくってさ！」<END>
+#FIXEDLENGTH(107,0)
+#JMP($8F339)
+Meeting $_FME.[LR]They took a while…[LR]"Oh, $_FME～"[LR]"Sorry, I'm in $_W1[LR]now. Busy!"<END>
+
+//$_W1を[LR]
+//$_FMEに紹介した。[LR]
+//$_FMEが すごく[LR]
+//真剣に読んでた。[LR]
+//うれしくなったので、[LR]
+//$_W1を[LR]
+//じゃんじゃん[LR]
+//持ってきてあげた。<END>
+#FIXEDLENGTH(116,0)
+#JMP($8F3B6)
+I showed $_W1 to $_FME.[LR]$_FME read it seriously.[LR]I was so happy[LR]I bought more.<END>
+
+//$_FMEと[LR]
+//お部屋のお片付け。[LR]
+//でも $_FMEは、[LR]
+//$_W1を[LR]
+//読んでばかり…[LR]
+//「まだ読んでないヤツ[LR]
+//  そこ置いてケロ♪」[LR]
+//手伝ってほしかった…<END>
+#FIXEDLENGTH(126,0)
+#JMP($8F43C)
+Tidying my room with[LR]$_FME. But $_FME just[LR]read $_W1…[LR]"Still reading!"[LR]I wanted help…<END>
+
+//$_FMEと[LR]
+//人間になる方法を[LR]
+//$_W1を[LR]
+//読んで調べた。[LR]
+//[LR]
+//面白かったけど…。[LR]
+//人間になる方法は[LR]
+//見つからなかった…。<END>
+#FIXEDLENGTH(104,0)
+#JMP($8F4CC)
+I read $_W1[LR]and researched how to[LR]become human.[LR]Interesting, but[LR]no answer found…<END>
+
+//$_W1を[LR]
+//$_FMEに紹介した。[LR]
+//[LR]
+//「ふむふむ、これが…[LR]
+//$_W2性[LR]
+//特殊理論ロボ！」[LR]
+//あれぇ？[LR]
+//そんな内容だっけ？<END>
+#FIXEDLENGTH(98,0)
+#JMP($8F544)
+I showed $_W1[LR]to $_FME.[LR]"Hmm, this is…[LR]$_W2-ness.[LR]Special theory robot!"[LR]Is that what it was?<END>
+
+//$_W1を[LR]
+//$_FMEに紹介した。[LR]
+//[LR]
+//「この続き、どれ？[LR]
+//$_W2とか[LR]
+//食べたいウサ～[LR]
+//持ってきてピョン！」[LR]
+//ちょっと つかれた…。<END>
+#FIXEDLENGTH(111,0)
+#JMP($8F5BF)
+I showed $_W1 to $_FME.[LR]"Which is next?[LR]$_W2! I want to[LR]eat it! Bring it!"[LR]I'm a bit tired…<END>
+
+//------------
+//$_FMEの[LR]
+//お気に入りのバーに[LR]
+//連れてってもらった。[LR]
+//ボトルキープしてた。[LR]
+//すこし うらやましい。[LR]
+//$_MEも…[LR]
+//$_W1とか[LR]
+//キープしたいニャ。<END>
+#FIXEDLENGTH(127,0)
+#JMP($8F688)
+At $_FME's favorite bar.[LR]They keep a bottle.[LR]A bit jealous.[LR]$_ME wants to keep[LR]$_W1 too, meow.<END>
+
+//$_FMEと[LR]
+//滝を見に行った。[LR]
+//でも…[LR]
+//写真は撮らない方が…[LR]
+//滝の中から 青白い [LR]
+//$_W1が…[LR]
+//ぶわ～っと出てる時が[LR]
+//あるらしい…<END>
+#FIXEDLENGTH(114,0)
+#JMP($8F70B)
+With $_FME at a[LR]waterfall.[LR]Better not take[LR]pictures…[LR]$_W1 sometimes[LR]seem to come out…<END>
+
+//$_FMEと[LR]
+//公園をおさんぽ。[LR]
+//もうすぐ日が暮れる。[LR]
+//何だかさみしい…。[LR]
+//[LR]
+//楽しｵい時間や[LR]
+//$_W1の[LR]
+//時間はあっという間。<END>
+#FIXEDLENGTH(106,0)
+#JMP($8F783)
+With $_FME in the park.[LR]The sun is setting.[LR]A fun day.[LR]With $_W1,[LR]time flies.<END>
+
+//春のニオイ見つけた。[LR]
+//$_W1が[LR]
+//横を通っても[LR]
+//気が付かない。[LR]
+//でも、がんばって[LR]
+//春を届けてる。[LR]
+//$_MEも[LR]
+//負けずにがんばろう。<END>
+#FIXEDLENGTH(115,0)
+#JMP($8F7F5)
+The smell of spring.[LR]A $_W1 passes by[LR]unaware, yet enjoys[LR]spring. $_ME won't[LR]give up either.<END>
+
+//------------
+//雨の花を見つけた。[LR]
+//雨が降ると お外で[LR]
+//$_W1が[LR]
+//出来ない…[LR]
+//でも、雨が降ると[LR]
+//お花がキレイに咲く。[LR]
+//キライに なるより[LR]
+//イイトコを 探そう！<END>
+#FIXEDLENGTH(130,0)
+#JMP($8F869)
+A rain flower.[LR]When it rains, $_W1[LR]can't go out…[LR]But flowers bloom.[LR]Let's find the[LR]good parts!<END>
+
+//------------
+//花火ドーン！[LR]
+//流れ星にお願いすると[LR]
+//かなうらしいから…[LR]
+//花火にお願いしても[LR]
+//きっと かなう。[LR]
+//お願いしてみよう！[LR]
+//$_W1が[LR]
+//食べたい 食べたい！<END>
+#FIXEDLENGTH(133,0)
+#JMP($8F8EC)
+Fireworks![LR]Wish on a shooting[LR]star or fireworks and[LR]it comes true.[LR]I want to eat $_W1!<END>
+
+//------------
+//秋を見つけに行った。[LR]
+//葉っぱが紅い所、[LR]
+//秋は そこにある。[LR]
+//[LR]
+//落ち葉を見てたら、[LR]
+//$_W1を[LR]
+//ごちｿそうになった。[LR]
+//これが 秋の味。<END>
+#FIXEDLENGTH(117,0)
+#JMP($8F972)
+Autumn, red leaves.[LR]Looking at fallen[LR]leaves, $_W1[LR]was a feast.[LR]The taste of autumn.<END>
+
+//------------
+//田んぼの中にカカシ。[LR]
+//広い田んぼの中…[LR]
+//ひとりの カカシ。[LR]
+//さみしそう。[LR]
+//$_W1を[LR]
+//なでなでしてあげた。[LR]
+//ひとりじゃないニャ。[LR]
+//きっと誰か待ってる。<END>
+#FIXEDLENGTH(138,0)
+#JMP($8F9E8)
+A scarecrow in a[LR]wide rice field.[LR]Alone, lonely.[LR]I patted $_W1.[LR]He's not alone.[LR]Someone's waiting.<END>
+
+//長い階段 発見！[LR]
+//一番上まで登ろう！[LR]
+//空の上まで行こう！[LR]
+//途中で振り返ったら、[LR]
+//$_W1が[LR]
+//すごく小さく見えた。[LR]
+//怖くなったから、[LR]
+//途中で引き返した。<END>
+#FIXEDLENGTH(138,0)
+#JMP($8FA76)
+A long staircase![LR]Let's climb it![LR]Halfway, $_W1 looked[LR]tiny. I got scared[LR]and turned back.<END>
+
+//------------
+//鍋って おいしい！[LR]
+//$_W1を[LR]
+//いっしょに入れたら[LR]
+//もっと  おいしくなる。[LR]
+//きっと 食べモノも…[LR]
+//ひとりぼっちより[LR]
+//みんないっしょが[LR]
+//うれしい。<END>
+#FIXEDLENGTH(131,0)
+#JMP($8FB01)
+Hot pot is delicious![LR]With $_W1 in it,[LR]it's even better.[LR]Together beats alone.<END>
+
+//------------
+//焼き肉 食べた。[LR]
+//モリモリ食べて、[LR]
+//スタミナ付けよう。[LR]
+//これで 明日から[LR]
+//モリモリと[LR]
+//$_W1[LR]
+//できるのニャ。[LR]
+//でも、太るのが心配…<END>
+#FIXEDLENGTH(119,0)
+#JMP($8FB85)
+I ate grilled meat.[LR]Eat lots, build[LR]stamina. Tomorrow I[LR]can do lots of $_W1.[LR]But I might get fat…<END>
+
+//------------
+//おいしい魚 食べた。[LR]
+//お魚の[LR]
+//$_W1には[LR]
+//栄養たっぷり。[LR]
+//残さず食べるのニャ！[LR]
+//でも、丸かじりダメ。[LR]
+//人間のように[LR]
+//ハシで食べるのニャ！<END>
+#FIXEDLENGTH(126,0)
+#JMP($8FBFD)
+I ate tasty fish.[LR]$_W1 is full[LR]of nutrients.[LR]Eat it all, meow![LR]Use chopsticks!<END>
+
+//おいしい ゴハン[LR]
+//食べさせてくれる人。[LR]
+//ステキなお仕事♥[LR]
+//$_W1も、[LR]
+//$_W2も、[LR]
+//みんな笑顔になる。[LR]
+//「ごちそうさま」は[LR]
+//ありがとうのキモチ♥<END>
+#FIXEDLENGTH(130,0)
+#JMP($8FC8A)
+Delicious food.[LR]Thanks to whoever[LR]feeds me ♥[LR]$_W1, $_W2…[LR]Everyone smiles.[LR]"Thanks for the food"<END>
+
+//ハンバーガー食べた。[LR]
+//パンとパンの間に[LR]
+//$_W1や[LR]
+//$_W2を[LR]
+//いっぱい挟んでる♥[LR]
+//口を大きく開けて[LR]
+//いっしょに食べる。[LR]
+//いっしょは幸せの味♥<END>
+#FIXEDLENGTH(127,0)
+#JMP($8FD14)
+I ate a hamburger.[LR]Lots of $_W1 and[LR]$_W2 between the[LR]buns ♥[LR]Mouth wide open.[LR]The taste of joy ♥<END>
+
+//お茶した。[LR]
+//混んでたので相席。[LR]
+//知らない人と同じｶ席、[LR]
+//ちょっとドキドキ。[LR]
+//とりあえず 正座。[LR]
+//$_W1を[LR]
+//注文してみた。[LR]
+//お上品に飲まないと。<END>
+#FIXEDLENGTH(130,0)
+#JMP($8FD9B)
+I had tea.[LR]Crowded, so I shared[LR]a table. A bit nervous.[LR]I ordered $_W1.[LR]Must drink elegantly.<END>
+
+//お風呂屋さんで[LR]
+//体重はかった。[LR]
+//ガー[ン、太った…。[LR]
+//寝る前に食べた[LR]
+//$_W1が[LR]
+//ヤバかった？[LR]
+//そーっと乗れば[LR]
+//元に戻るかも…<END>
+#FIXEDLENGTH(113,0)
+#JMP($8FEA7)
+At the bathhouse I[LR]was weighed.[LR]I've gained weight…[LR]Was $_W1 before bed[LR]the problem?<END>
+
+//------------
+//ピカピカのトイレ。[LR]
+//キモチイイ。[LR]
+//きっと[LR]
+//使う人のコト考えて[LR]
+//お掃除してくれてる。[LR]
+//誰かが喜んでくれる[LR]
+//そういう お仕事[LR]
+//見つけたいニャ。<END>
+#FIXEDLENGTH(130,0)
+#JMP($8FF19)
+A sparkling toilet.[LR]Feels good.[LR]Surely cleaned with[LR]the user in mind.[LR]Great job, meow.<END>
+
+//ひとりで お茶した。[LR]
+//少しオトナな気分ｪ…[LR]
+//窓の外の[LR]
+//$_W1を[LR]
+//しばらく眺めてた…[LR]
+//おはなし出来ないって[LR]
+//つまんにゃい。[LR]
+//オトナはまだイイや。<END>
+#FIXEDLENGTH(130,0)
+#JMP($8FFA5)
+Tea alone.[LR]Feeling grown-up…[LR]I gazed at $_W1[LR]outside the window.[LR]Boring. Adult's fine.<END>
+
+//気になってたお店。[LR]
+//$_W1の[LR]
+//おいしそうなニオイに[LR]
+//フラフラと誘われた…[LR]
+//ちょっと お値段に[LR]
+//ビックリしたけど、[LR]
+//ランチタイムだった。[LR]
+//ホッ、助かった～<END>
+#FIXEDLENGTH(142,0)
+#JMP($90035)
+A restaurant caught[LR]my eye. The $_W1[LR]smelled delicious.[LR]The price shocked[LR]me, but phew～<END>
+
+//ステキなお店発見！[LR]
+//おもちゃ箱みたい。[LR]
+//$_W1[LR]
+//あるかな？[LR]
+//$_W2[LR]
+//あるかな？[LR]
+//宝さがしみたい！[LR]
+//きっとどこかにある！<END>
+#FIXEDLENGTH(107,0)
+#JMP($900CB)
+A great restaurant![LR]Like a toy box.[LR]$_W1? Is it here?[LR]$_W2? Do they[LR]have that?[LR]A treasure hunt!<END>
+
+//結婚式 見ちゃった♥[LR]
+//すごくドキドキ♥[LR]
+//おヨメさん キレイ！[LR]
+//まるで[LR]
+//$_W1♥[LR]
+//こんな風に 新しく[LR]
+//家族になれるんだ…。[LR]
+//人間って ステキ♥<END>
+#FIXEDLENGTH(127,0)
+#JMP($90140)
+I saw a wedding ♥[LR]Pretty bride![LR]Like $_W1 ♥[LR]This is how we[LR]become family…[LR]Humans are great<END>
+
+//マッサージ屋さん。[LR]
+//$_W1を[LR]
+//グイグイギュー！[LR]
+//痛たたたた、だけど[LR]
+//キモチイイ～[LR]
+//この ふにゅふにゅの[LR]
+//マクラがまた何とも…[LR]
+//ぐー ぐー…<END>
+#FIXEDLENGTH(127,0)
+#JMP($901C7)
+Massage parlor.[LR]Squeezing $_W1.[LR]Pushing! It hurts,[LR]but feels nice～[LR]This soft pillow…[LR]Ahh…<END>
+
+//歯医者さんに行った。[LR]
+//ドリル ぎゅい～ん…[LR]
+//うひー！ こ、怖い…[LR]
+//[LR]
+//「まな板の上の[LR]
+//  $_W1」[LR]
+//[LR]
+//って こんなキモチ？<END>
+#FIXEDLENGTH(106,0)
+#JMP($9024C)
+At the dentist.[LR]The drill squeals…[LR]I'm scared…[LR]"$_W1 on the[LR]chopping board."[LR]Is this it?<END>
+
+//------------
+//お医者さんに行ったｽ。[LR]
+//人間になるために[LR]
+//$_W1を[LR]
+//いっぱい食べたの。[LR]
+//でも…[LR]
+//食べても 食べても[LR]
+//人間になれないの。[LR]
+//胃腸薬もらったニャ。<END>
+#FIXEDLENGTH(128,0)
+#JMP($902B7)
+I ate lots of $_W1[LR]to become human.[LR]It didn't work,[LR]however much I ate.[LR]I needed medicine.<END>
+
+//------------
+//オバケ魚 発見…。[LR]
+//あ、コドモが危ない。[LR]
+//「その子を離すニャ！[LR]
+//離さないと…[LR]
+//$_W1を[LR]
+//ポカポカ叩くニャ！」[LR]
+//返事がない。[LR]
+//$_MEの勝ちニャ。<END>
+#FIXEDLENGTH(130,0)
+#JMP($90338)
+I found a ghost fish…[LR]A child's in danger.[LR]"Stay away or I'll[LR]attack with $_W1!"[LR]$_ME wins, meow.<END>
+
+//おまいり おまいり。[LR]
+//ネコのお願いも[LR]
+//聞いてもらえる？[LR]
+//お供えモノには[LR]
+//$_W1。[LR]
+//おさいせんには[LR]
+//$_W2。[LR]
+//よろしくお願いニャ。<END>
+#FIXEDLENGTH(116,0)
+#JMP($903CF)
+Prayer, prayer.[LR]Will the cat's wish[LR]be heard? Please[LR]make me human. I[LR]offered $_W1 and $_W2.<END>
+
+//------------
+//ぐるぐる ＵＦＯ発見！[LR]
+//ぐるぐる ぐるぐる[LR]
+//目が回る～[LR]
+//$_W1も回る～[LR]
+//もっと速く回れば[LR]
+//きっと空を飛べる！[LR]
+//雲の上まで行ける！ <END>
+#FIXEDLENGTH(119,0)
+#JMP($90444)
+I found a UFO, spinning![LR]I'm dizzy～[LR]$_W1 spins too～[LR]If I spin faster,[LR]I'll fly past the clouds!<END>
+
+//ちょっとﾆ ひとやすみ。[LR]
+//はぁ～お茶がうまい。[LR]
+//のんびり行こう。[LR]
+//そんなに あせって[LR]
+//$_W1[LR]
+//しなくてイイ。[LR]
+//ゆっくり ゆっくり[LR]
+//人間になればイイ。<END>
+#FIXEDLENGTH(134,0)
+#JMP($904C1)
+A little break.[LR]Ah～ the tea is good.[LR]No rush with $_W1.[LR]Slowly, slowly.[LR]Becoming human is good.<END>
+
+//何か物音がした…[LR]
+//だぁれ？ 誰かいるの？[LR]
+//$_W1？[LR]
+//$_W2？[LR]
+//いるなら 返事して～[LR]
+//ホントに返事されても[LR]
+//困るケド～[LR]
+//誰もいない。真っ暗…<END>
+#FIXEDLENGTH(125,0)
+#JMP($90560)
+I heard a noise…[LR]Who's there?[LR]$_W1? $_W2?[LR]Please reply～[LR]No one. Pitch black…<END>
+
+//本屋さんへ行った。[LR]
+//「$_W1」[LR]
+//「週刊ネコにもわかる $_W2」[LR]
+//どっちも読みたい…[LR]
+//でも ２冊も買えない…[LR]
+//どっちにしよう…<END>
+#FIXEDLENGTH(113,0)
+#JMP($905FA)
+At the bookstore.[LR]"$_W1" and[LR]"$_W2".[LR]I want both, but I[LR]can't buy two…[LR]Which one…<END>
+
+//夜の街は キラキラ。[LR]
+//この光のどれかが[LR]
+//$_W1の光[LR]
+//みんな 温かい光。[LR]
+//でも きっと [LR]
+//$_YOUの光が[LR]
+//いちばん 明るくて[LR]
+//いちばん 温かい。<END>
+#FIXEDLENGTH(124,0)
+#JMP($90679)
+All the lights warm[LR]the night city.[LR]One is $_W1's.[LR]But $_YOU's is[LR]the brightest.<END>
+
+//------------
+//知らない道、探検！[LR]
+//どこへ出る道かニャ？[LR]
+//$_W1へ[LR]
+//出るのかニャ？[LR]
+//まっすぐ まっすぐ[LR]
+//歩いて行こう！[LR]
+//きっと…[LR]
+//新しい場所に着ける！<END>
+#FIXEDLENGTH(124,0)
+#JMP($906F6)
+Exploring new roads![LR]Where does it lead?[LR]To $_W1? Let's[LR]walk straight ahead![LR]A new place awaits!<END>
+
+//雨あがりの街角に[LR]
+//電気スタンド発見！[LR]
+//こんなの欲しいニャ。[LR]
+//$_W1に[LR]
+//売ってるのかニャ？[LR]
+//お値段いくらかニャ？[LR]
+//あ、値段書いてある。[LR]
+//４円だって、安いッ！<END>
+#FIXEDLENGTH(145,0)
+#JMP($9077A)
+After the rain, I[LR]found a lamp![LR]I want one. Does $_W1[LR]sell them?[LR]Oh, the price. Cheap,[LR]only 4 yen!<END>
+
+//------------
+//ヒミツ基地に潜入！[LR]
+//メーターの調子ＯＫ！[LR]
+//$_W1、[LR]
+//応答せよ、応答せよ。[LR]
+//こちら $_ME。[LR]
+//宇宙船 $_ME号、[LR]
+//$_W2に[LR]
+//向けて発進しますニャ！<END>
+#FIXEDLENGTH(127,0)
+#JMP($9080C)
+Infiltrate the base![LR]Meter OK! $_W1,[LR]respond. This is $_ME.[LR]Spaceship $_ME[LR]leaves for $_W2!<END>
+
+//------------
+//芝生の上でゴロゴロ。[LR]
+//芝生のニオイ[LR]
+//うっとり♥[LR]
+//仕事中に一休みしｵてる[LR]
+//$_W1って[LR]
+//こんな感じかニャ？[LR]
+//いつのまにか[LR]
+//ぐーぐー 寝てた。<END>
+#FIXEDLENGTH(124,0)
+#JMP($9088C)
+Rolling in the grass.[LR]The grass smells[LR]enchanting ♥[LR]Is $_W1 like this[LR]on break?[LR]I fell asleep.<END>
+
+//ナゾのうずまき出現！[LR]
+//宇宙から来た[LR]
+//$_W1が[LR]
+//着陸する場所。[LR]
+//吸い込まれそうニャ～[LR]
+//あ、中に誰かいる？[LR]
+//$_W1の[LR]
+//乗組員かもしれない！<END>
+#FIXEDLENGTH(123,0)
+#JMP($90914)
+A mysterious whirlpool![LR]Where $_W1 from[LR]space lands.[LR]I'll be sucked in…[LR]Maybe $_W1's crew!<END>
+
+//------------
+//商店街をお散歩。[LR]
+//$_W1屋さんに[LR]
+//$_W2屋さん。[LR]
+//いろんなお店がｪある。[LR]
+//[LR]
+//人間にしてくれる店も[LR]
+//この辺に あるかも。<END>
+#FIXEDLENGTH(105,0)
+#JMP($90990)
+Shopping street walk.[LR]A $_W1 store,[LR]a $_W2 store.[LR]Maybe one here turns[LR]you human.<END>
+
+//------------
+//赤や黄色のお魚、[LR]
+//みんな どこから[LR]
+//泳いできたのかニャ？[LR]
+//$_W1から[LR]
+//来たのかニャ？[LR]
+//[LR]
+//きっと ここは…[LR]
+//お魚たちの高速道路。<END>
+#FIXEDLENGTH(115,0)
+#JMP($909FA)
+Red and yellow fish.[LR]Where did you swim[LR]from? From $_W1?[LR]This must be a[LR]highway for fish.<END>
+
+//屋根の上の道。[LR]
+//ネコの道。[LR]
+//屋根の上で[LR]
+//$_W1や[LR]
+//$_W2。[LR]
+//人間になったら[LR]
+//もう出来なくなﾈる。[LR]
+//ちょっと 残念ニャ。<END>
+#FIXEDLENGTH(104,0)
+#JMP($90A79)
+Rooftop road.[LR]Cat road.[LR]On the roof: $_W1[LR]and $_W2.[LR]As a human I can't[LR]do this. A bit sad.<END>
+
+//お買い物に行った。[LR]
+//人間の道具いろいろ。[LR]
+//これ 何かニャ…？[LR]
+//$_MEに[LR]
+//ぴったりのサイズ。[LR]
+//ネコ用の 乗りモノ？[LR]
+//$_W1より[LR]
+//速いかニャ？<END>
+#FIXEDLENGTH(125,0)
+#JMP($90AEB)
+Went shopping.[LR]Human tools.[LR]What's this…?[LR]A vehicle for $_ME?[LR]Cat-sized. Faster[LR]than $_W1?<END>
+
+//広いおうちを 見学。[LR]
+//ろうか長い長い、[LR]
+//障子いっぱい。[LR]
+//$_W1が[LR]
+//100人住んでも平気。[LR]
+//でも…[LR]
+//ひとりで住むのは[LR]
+//きっと さびしい。 <END>
+#FIXEDLENGTH(121,0)
+#JMP($90B72)
+A big house.[LR]Long, with lots of[LR]shoji. $_W1.[LR]Fit for 100 people.[LR]But living alone[LR]would be lonely.<END>
+
+//------------
+//ステキなお部屋。[LR]
+//新しいタタミのニオイ[LR]
+//なつかしい感じする。[LR]
+//[LR]
+//こんなお部屋で[LR]
+//$_YOUと いっしょに[LR]
+//$_W1、[LR]
+//してみたいニャ♥<END>
+#FIXEDLENGTH(117,0)
+#JMP($90BEC)
+A lovely room.[LR]New tatami smell,[LR]nostalgic.[LR]I'd live in a room[LR]like this with[LR]$_YOU and $_W1 ♥<END>
+
+//------------
+//ネコ人形の団体さん。[LR]
+//おいでおいでしてる…[LR]
+//ちょっと怖い…[LR]
+//[LR]
+//$_MEは[LR]
+//人間になるんだから…[LR]
+//そっちの世界には[LR]
+//絶対 行かない！<END>
+#FIXEDLENGTH(118,0)
+#JMP($90C62)
+A group of cat dolls.[LR]Come over… Scary…[LR]$_ME is becoming[LR]human… I'll never[LR]go to that world!<END>
+
+//------------
+//かわいいお花。[LR]
+//$_YOUにプレゼント[LR]
+//しようと思った。[LR]
+//でも…[LR]
+//ひとりだけ摘まれて[LR]
+//連れてかれるのは[LR]
+//イヤだと思ったから…[LR]
+//そのままにしたニャ。<END>
+#FIXEDLENGTH(134,0)
+#JMP($90CD9)
+A cute flower.[LR]I wanted to give it[LR]to $_YOU, but I[LR]didn't want to pick[LR]it, so I left it.<END>
+
+//------------
+//ゴーカな ゴハン。[LR]
+//$_W1に[LR]
+//$_W2。[LR]
+//お皿がいっぱい[LR]
+//持ち帰って[LR]
+//$_YOUと食べよう♥[LR]
+//え？ 持ち帰っちゃ[LR]
+//ダメにゃの…？<END>
+#FIXEDLENGTH(108,0)
+#JMP($90D60)
+A delicious meal.[LR]$_W1, $_W2.[LR]Plate full. Take it[LR]home? Eat with $_YOU♥[LR]Eh? Can't take it?<END>
+
+//------------
+//新鮮な野菜を買った！[LR]
+//おいしい料理作ろう！[LR]
+//最近 $_YOU、[LR]
+//お疲れのようだから…[LR]
+//これ食べて[LR]
+//$_W1、[LR]
+//ツヤツヤ、モリモリ、[LR]
+//元気出してもらおう！<END>
+#FIXEDLENGTH(135,0)
+#JMP($90DCD)
+Fresh vegetables![LR]You look tired, $_YOU,[LR]so eat this $_W1.[LR]Shine, sprout,[LR]and cheer you up!<END>
+
+//------------
+//イヌ好きのおじさん。[LR]
+//ネコ好きの銅像は？[LR]
+//ネコと いっしょに[LR]
+//$_W1した[LR]
+//人とかの 銅像は[LR]
+//ないのかニャ？[LR]
+//$_YOUの銅像[LR]
+//作ってﾄほしいニャ♥<END>
+#FIXEDLENGTH(128,0)
+#JMP($90E55)
+An old dog lover.[LR]Statues of cat lovers?[LR]Of people who $_W1?[LR]I want one of[LR]$_YOU, meow ♥<END>
+
+//かけっこした。[LR]
+//$_ME １位！[LR]
+//早く走るコツは…[LR]
+//うしろから[LR]
+//$_W1が[LR]
+//追いかけてくるのを[LR]
+//想像して、[LR]
+//必死で逃げるのニャ！<END>
+#FIXEDLENGTH(112,0)
+#JMP($90EDD)
+We ran a race.[LR]I got 1st place![LR]Trick: imagine $_W1[LR]chasing you and[LR]run as fast as you can!<END>
+
+//小学生の団体さん。[LR]
+//ランドセルしょって[LR]
+//こっそり混ざれば[LR]
+//学校に入れるかも…[LR]
+//でも、[LR]
+//$_W1とか[LR]
+//まだ下手だし…[LR]
+//やっぱ あきらめた。<END>
+#FIXEDLENGTH(124,0)
+#JMP($90F57)
+Schoolkids with[LR]backpacks.[LR]If I sneak in, I[LR]might get in…[LR]But $_W1 is hard.[LR]I gave up.<END>
+
+//鳥、ネコ、イヌ…[LR]
+//えっと、一番下が[LR]
+//$_W1？[LR]
+//動物の音楽隊。[LR]
+//役立たずって言われて[LR]
+//捨てられても…[LR]
+//泣いたりしないで[LR]
+//がんばった動物たち♥<END>
+#FIXEDLENGTH(129,0)
+#JMP($90FDB)
+Birds, cats, dogs…[LR]The bottom one is a[LR]$_W1? Animal band.[LR]Told useless, they[LR]didn't cry ♥<END>
+
+//何だか すごく[LR]
+//走りたい気分。[LR]
+//$_W1に[LR]
+//向かって走ろう！[LR]
+//$_W2を[LR]
+//目指して走ろう！[LR]
+//ダイエットにも[LR]
+//なるしｵニャ。<END>
+#FIXEDLENGTH(104,0)
+#JMP($91067)
+I feel like running.[LR]Run toward $_W1![LR]Run toward $_W2![LR]It also helps you[LR]lose weight, meow.<END>
+
+//------------
+//何をしてるのニャ？[LR]
+//人間のために[LR]
+//仕事してるんだって。[LR]
+//$_W1を[LR]
+//運ぶんだって。[LR]
+//動物のままでも[LR]
+//働けるんだニャ…[LR]
+//見習わなくっちゃ。<END>
+#FIXEDLENGTH(125,0)
+#JMP($91131)
+What are you doing?[LR]He works for people,[LR]carrying $_W1.[LR]Works like an animal…[LR]I must learn.<END>
+
+//ベンチでひとやすみ。[LR]
+//いろんな人がいる。[LR]
+//$_W1も[LR]
+//ひとやすみ。[LR]
+//$_W2も[LR]
+//ひとやすみ。[LR]
+//$_MEだけ、ネコ？[LR]
+//ちょっと さみしい…<END>
+#FIXEDLENGTH(116,0)
+#JMP($911B6)
+Resting on a bench.[LR]All kinds of people.[LR]$_W1 and $_W2[LR]rest too.[LR]Am I the only cat?[LR]A bit lonely…<END>
+
+//カッコイイ車 発見！[LR]
+//こんな車で[LR]
+//$_W1とか[LR]
+//$_W2とか[LR]
+//ドライブ行きたい。[LR]
+//$_YOUとドライブ、[LR]
+//いっしょに行きたい♥<END>
+#FIXEDLENGTH(106,0)
+#JMP($9122E)
+A cool car today![LR]It goes to $_W1[LR]and $_W2.[LR]I'd like a drive[LR]with $_YOU. ♥<END>
+
+//------------
+//$_W1に[LR]
+//なれますように♥[LR]
+//ユメをかなえるのは[LR]
+//自分だから…[LR]
+//他の人にお願いしても[LR]
+//ダメだけど…[LR]
+//不安になった時は。[LR]
+//お願いしてもイイ？<END>
+#FIXEDLENGTH(127,0)
+#JMP($91299)
+I hope I become $_W1.[LR]I make my dreams[LR]come true. I can't[LR]ask others. But when[LR]I'm anxious, you?<END>
+
+//------------
+//ひなたぼっこ。[LR]
+//$_W1を[LR]
+//しなくちゃって…[LR]
+//毎日アセアセだけど…[LR]
+//たまには こんな風に[LR]
+//のんびりしたい。[LR]
+//時間を気にせず[LR]
+//のんびりポカポカ♥<END>
+#FIXEDLENGTH(130,0)
+#JMP($91319)
+Basking in the sun.[LR]I have to do $_W1.[LR]Nervous every day.[LR]Sometimes I want[LR]to relax like this. ♥<END>
+
+//------------
+//動物園すごいニャ！[LR]
+//鼻が長いのが、[LR]
+//ゾウさん。[LR]
+//首が長いのが、[LR]
+//キリンさん。[LR]
+//$_W1が[LR]
+//長いのは…[LR]
+//$_W2？<END>
+#FIXEDLENGTH(97,0)
+#JMP($9139C)
+The zoo is amazing![LR]Long nose: elephant.[LR]Long neck: giraffe.[LR]$_W1 is the longer[LR]one… $_W2?<END>
+
+//電車の窓の外は[LR]
+//夜の$_W1[LR]
+//夜景がキラキラ。[LR]
+//宇宙みたい。[LR]
+//ひょっとしたら[LR]
+//この電車は宇宙船!?[LR]
+//このまま、月まで[LR]
+//乗って行こう！<END>
+#FIXEDLENGTH(119,0)
+#JMP($91403)
+Outside the train[LR]window: $_W1.[LR]The night view sparkles.[LR]Like space. Maybe[LR]it's a spaceship!<END>
+
+//遊園地ギュイーン！[LR]
+//ジェットコースター[LR]
+//速い速い！怖い怖い！[LR]
+//$_W1より[LR]
+//$_W2より[LR]
+//速い速い！うひゃあ！[LR]
+//替えのパンツ、[LR]
+//無いと大変ニャ！<END>
+#FIXEDLENGTH(129,0)
+#JMP($9148A)
+Amusement park![LR]Roller coasters are[LR]fast and scary![LR]More than $_W1,[LR]more than $_W2![LR]Pants, please!<END>
+
+//夜道を歩いてたら…[LR]
+//白い影が ふわふわ～[LR]
+//もしかして、[LR]
+//$_W1？[LR]
+//それとも、[LR]
+//$_W2？[LR]
+//オバケじゃない。[LR]
+//…といいニャ。<END>
+#FIXEDLENGTH(108,0)
+#JMP($91517)
+Walking home at night…[LR]A white shadow.[LR]Could it be $_W1?[LR]Or $_W2?[LR]Not a ghost.[LR]…I say so.<END>
+
+//公園でボール遊び。[LR]
+//犬にボール取られた…[LR]
+//返して～ 返して～[LR]
+//「こら轣I[LR]
+//$_W1、[LR]
+//ヤメなさい！」[LR]
+//$_W1って[LR]
+//名前の犬だった…<END>
+#FIXEDLENGTH(114,0)
+#JMP($91589)
+Ball in the park.[LR]A dog took my ball…[LR]"Hey, $_W1, stop!"[LR]There was a dog[LR]named $_W1…<END>
+
+//海の中でお魚発見。[LR]
+//そんなユメを見た。[LR]
+//あれは お刺身～[LR]
+//これは 塩焼き ～[LR]
+//まとめて、ダシ取って[LR]
+//$_W1鍋！[LR]
+//食べる前に、[LR]
+//目が覚めちゃった…<END>
+#FIXEDLENGTH(132,0)
+#JMP($91607)
+A fish in the ocean,[LR]in a dream.[LR]Sashimi! Salt! Broth:[LR]$_W1 hotpot![LR]I woke before eating…<END>
+
+//おいしい お魚、[LR]
+//ごちそうに なった。[LR]
+//人間には[LR]
+//ゴハンくれる人とﾆ[LR]
+//くれない人がいる。[LR]
+//食後には[LR]
+//$_W1♥[LR]
+//ごちそうさま。<END>
+#FIXEDLENGTH(111,0)
+#JMP($9168C)
+Delicious fish.[LR]A feast. Some people[LR]feed you, some don't.[LR]After dinner: $_W1[LR]Thanks for the food.<END>
+
+//ボートに乗って[LR]
+//お魚を釣ってみよう！[LR]
+//たくさん釣って[LR]
+//$_YOUと食べよう♥[LR]
+//焼き魚がイイかニャ？[LR]
+//お刺身がイイかニャ？[LR]
+//あれれ？[LR]
+//またエサ 取られた…<END>
+#FIXEDLENGTH(139,0)
+#JMP($916FC)
+Fishing from a boat![LR]Catch lots, eat[LR]with $_YOU♥[LR]Grilled or sashimi?[LR]They took my bait…<END>
+
+//赤い風船、お気に入り[LR]
+//屋根の上から[LR]
+//ネコさんが狙ってる…[LR]
+//このままでﾅは[LR]
+//$_W1を[LR]
+//ガブリと かまれる…[LR]
+//おろおろしてたら、[LR]
+//風船、飛んでった…<END>
+#FIXEDLENGTH(132,0)
+#JMP($91788)
+My red balloon.[LR]The cat's after it…[LR]$_W1 will get bitten.[LR]If I panic, the[LR]balloon flies away…<END>
+
+//お買い物カート♥[LR]
+//お買い物専用自動車！[LR]
+//$_W1や[LR]
+//$_W2を[LR]
+//ポイポイてんこもり♥[LR]
+//なんだか シアワセ～[LR]
+//あ、サイフ忘れた…[LR]
+//全部戻さなくっちゃ…<END>
+#FIXEDLENGTH(132,0)
+#JMP($9181A)
+A shopping cart![LR]$_W1 and $_W2,[LR]all together ♥[LR]So happy～[LR]Oh, no wallet…[LR]Put it all back…<END>
+
+//ボタンを付けよう。[LR]
+//白シャツにﾉ赤いボタン[LR]
+//お花に見えるかも♥[LR]
+//$_W1にも[LR]
+//$_W2にも[LR]
+//赤いボタン付けよう。[LR]
+//そしたら きっと[LR]
+//お花畑に見えるニャ♥<END>
+#FIXEDLENGTH(134,0)
+#JMP($918AC)
+Red buttons on a[LR]white shirt look like[LR]flowers ♥[LR]Buttons on $_W1[LR]and $_W2: a flower field!<END>
+
+//歩道橋を渡った。[LR]
+//橋の下には、[LR]
+//車がビュンビュン。[LR]
+//$_W1も[LR]
+//ビュンビュン。[LR]
+//上を歩いちゃうなんて[LR]
+//なんだかキモチいい♥[LR]
+//人間ってアタマいい♥<END>
+#FIXEDLENGTH(133,0)
+#JMP($91933)
+We crossed a footbridge.[LR]Cars whizzing by.[LR]$_W1 passes too.[LR]Walking is nice.[LR]Humans are smart ♥<END>
+
+//天気のイイ日は[LR]
+//おにぎり持って[LR]
+//公園のベンチでお昼。[LR]
+//ポカポカきもちイイ～[LR]
+//[LR]
+//$_W1を[LR]
+//持って 今度は[LR]
+//$_YOUと来よう！<END>
+#FIXEDLENGTH(109,0)
+#JMP($919B9)
+Lunch in the park.[LR]Holding rice balls,[LR]warm and good～[LR]Take $_W1.[LR]Next time, come[LR]with $_YOU!<END>
+
+//夕暮れの駐車場に[LR]
+//キラリと光る目！[LR]
+//クロネコさんの集会。[LR]
+//今日の議題は？[LR]
+//「$_W1の[LR]
+// $_W2が[LR]
+//値上がりしたみャ～」[LR]
+//うにゃあ 大変だ…<END>
+#FIXEDLENGTH(125,0)
+#JMP($91A30)
+Parking lot at dusk.[LR]Sparkling eyes![LR]Kuros gather.[LR]"$_W1 in $_W2[LR]went up in price."[LR]Meow, tough…<END>
+
+//中トロ～ しゃこ～[LR]
+//なっとうまきも[LR]
+//おみやげに イイの？[LR]
+//$_YOUにも[LR]
+//食べさせてあげる！[LR]
+//[LR]
+//なんだか なつかしい[LR]
+//ユメを見ちゃった…<END>
+#FIXEDLENGTH(121,0)
+#JMP($91AAE)
+Shako～ Fatty tuna～[LR]A good souvenir?[LR]I'll feed $_YOU too![LR]Feeling nostalgic,[LR]I had a dream…<END>
+
+//今日は[LR]
+//$_W1まで[LR]
+//お散歩してきた。[LR]
+//$_W2が[LR]
+//クタクタになった。[LR]
+//ふにゃ～ やっぱり[LR]
+//おうちが いちばん[LR]
+//落ち着くニャ♥<END>
+#FIXEDLENGTH(109,0)
+#JMP($91B33)
+Today I walked to[LR]$_W1. $_W2.[LR]I'm exhausted.[LR]Meow～ Home is[LR]the best. Calm ♥<END>
+
+//$_YOUのマクラ[LR]
+//こっそり ギュッ♥[LR]
+//$_YOUのニオイ[LR]
+//シアワセのニオイ♥[LR]
+//いいユメが見れそう。[LR]
+//パパとママ、$_YOU[LR]
+//みんなが いる。[LR]
+//そばに いてくれる♥<END>
+#FIXEDLENGTH(139,0)
+#JMP($91BA1)
+I secretly hug[LR]$_YOU's pillow ♥[LR]I'll have good dreams.[LR]Mom and Dad,[LR]$_YOU is by my side ♥<END>
+
+//植木に水を あげた。[LR]
+//早くお花、[LR]
+//咲かないかニャ？[LR]
+//お水より、[LR]
+//$_W1の方が 喜んでくれる？[LR]
+//$_W2も土に 入れた方がイイ？<END>
+#FIXEDLENGTH(112,0)
+#JMP($91C2D)
+I watered the flowers.[LR]Will they bloom soon?[LR]Is $_W1 happier?[LR]Put $_W2 in the[LR]soil too?<END>
+
+//ダンボール箱の中に…[LR]
+//[LR]
+//お空が見える。[LR]
+//お空しｵか見えない。[LR]
+//雨音が聞こえる。[LR]
+//雨音しか聞こえない。[LR]
+//[LR]
+//箱の中には何もない…<END>
+#FIXEDLENGTH(115,0)
+#JMP($91C9E)
+In the cardboard box…[LR]I see the sky.[LR]I hear the rain.[LR]The box is empty…<END>
+
+//$_W1を[LR]
+//聞きながら お散歩。[LR]
+//[LR]
+//$_W2で[LR]
+//リズムを取りながら[LR]
+//♪にゃにゃにゃ～ん[LR]
+//[LR]
+//ノリノリで お散歩！<END>
+#FIXEDLENGTH(93,0)
+#JMP($91D21)
+Walking to $_W1.[LR]Keeping the rhythm[LR]with $_W2.[LR]♪ Meow meow meow[LR]Walk with spirit!<END>
+
+//うぃ～ ひぃっく！[LR]
+//先につぶれた方が[LR]
+//負けにゃろりゃ～♪[LR]
+//$_W1と[LR]
+//$_W2、[LR]
+//じゃんにゃん[LR]
+//持ってきてニャ～[LR]
+//まだまだ平気にゃろ♪<END>
+#FIXEDLENGTH(118,0)
+#JMP($91E03)
+Whee～ hiccup![LR]First to collapse[LR]loses～ $_W1 and[LR]$_W2, bring it,[LR]meow～ I'm still OK ♪<END>
+
+//ブクブク、泡風呂♥[LR]
+//$_W1が[LR]
+//くすぐったい♥[LR]
+//イルカと カモの[LR]
+//おもちゃもブクブク～[LR]
+//今度は[LR]
+//$_W2人形[LR]
+//持ってこよっと♥<END>
+#FIXEDLENGTH(110,0)
+#JMP($91E83)
+Bubble bath ♥[LR]$_W1 is ticklish.[LR]Dolphin and duck toys[LR]bubble too～[LR]Next: a $_W2 doll ♥<END>
+
+//回転寿司でバイト。[LR]
+//おスシが目の前を[LR]
+//ぐるぐる～[LR]
+//食べたいけどガマン。[LR]
+//ぐるぐる～[LR]
+//$_W1寿司[LR]
+//$_W2寿司[LR]
+//おあずけ、もうイヤ…<END>
+#FIXEDLENGTH(117,0)
+#JMP($91EF2)
+Conveyor sushi job.[LR]Sushi spins by～[LR]I'll hold back.[LR]$_W1 and $_W2[LR]sushi going round.[LR]Can't wait…<END>
+
+//塀の上を歩こう！[LR]
+//ネコだから平気♪[LR]
+//$_W1で[LR]
+//バランスを取って[LR]
+//すいすい歩くニャ。[LR]
+//人間になったら[LR]
+//もう歩けないから[LR]
+//いっぱい歩いとこう♥<END>
+#FIXEDLENGTH(129,0)
+#JMP($91F68)
+Wall walking![LR]I'm a cat, so fine ♪[LR]At $_W1 I keep[LR]balance, meow.[LR]I can't as a human,[LR]so I'll play lots<END>
+
+//「$_W1」[LR]
+//見に行った。[LR]
+//大きな画面いっぱいに[LR]
+//$_W2が[LR]
+//飛んだり跳ねたり。[LR]
+//大迫力！[LR]
+//おやつ食べるのも[LR]
+//忘れて見てた。<END>
+#FIXEDLENGTH(109,0)
+#JMP($92002)
+"$_W1"[LR]I went to see it.[LR]The big screen is full[LR]of $_W2 jumping.[LR]Impressive! I forgot[LR]my snacks.<END>
+
+//今は山なか 今は川♪[LR]
+//[LR]
+//おなかが すいたら[LR]
+//$_W2弁当[LR]
+//旅行のだいご味ニャ！[LR]
+//[LR]
+//$_W1には[LR]
+//まだ着かなﾈいのニャ？<END>
+#FIXEDLENGTH(99,0)
+#JMP($92070)
+Mountains, then river♪[LR]When hungry: $_W2[LR]bento. Best part of[LR]travel, meow![LR]Not at $_W1 yet?<END>
+
+//人間になった夢見た。[LR]
+//顔は[LR]
+//$_W1♥[LR]
+//体は[LR]
+//$_W2♥[LR]
+//目が覚めたら[LR]
+//ネコのままだった。[LR]
+//ちょっと ガッカリ…<END>
+#FIXEDLENGTH(96,0)
+#JMP($920F0)
+I dreamed I was human.[LR]My face: $_W1 ♥[LR]My body: $_W2 ♥[LR]I woke up a cat.[LR]A bit disappointed…<END>
+
+//$_OYOU お元気ですニャ？[LR]
+//まだネコだけど $_OMEは元気。[LR]
+//前の子から[LR]
+//絵ハガキ…[LR]
+//$_MEよりも[LR]
+//好きなのかニャ…[LR]
+//[LR]
+//見せたくないから<$E7>[LR]
+//こっそり[LR]
+//しまっておこう…<END>
+#FIXEDLENGTH(146,0)
+#JMP($92151)
+Postcard from Pokepi:[LR]$_OYOU, how are you?[LR]$_OME is still a cat,[LR]but well. How is $_ME?[LR]Stashing this…<END>
+
+//ハァイ $_OYOU、元気？[LR]
+//$_OMEは元気！心配しないでネ★[LR]
+//前の子から[LR]
+//絵ハガキ…[LR]
+//$_MEよりも[LR]
+//好きなのかニャ…[LR]
+//[LR]
+//見せたくないから[LR]
+//こっそり[LR]
+//しまっておこう…<END>
+#FIXEDLENGTH(145,0)
+#JMP($921E4)
+Postcard from Pokepi:[LR]Hi $_OYOU! $_OME is[LR]well ★ How are things[LR]with $_ME?[LR]I'll keep it safe…<END>
+
+//$_OYOU、お元気かしら？[LR]
+//$_OMEはとーても元気だわン！[LR]
+//前の子から[LR]
+//絵ハガキ…[LR]
+//$_MEよりも<$E0>[LR]
+//好きなのかニャ…[LR]
+//[LR]
+//見せたくないから[LR]
+//こっそり[LR]
+//しまっておこう…<END>
+#FIXEDLENGTH(144,0)
+#JMP($92276)
+Postcard from Pokepi:[LR]$_OYOU, how are you?[LR]$_OME is great![LR]Like $_ME more[LR]than me?[LR]I'll stash this…<END>
+
+//$_OYOU！ガンバってるケロ？[LR]
+//オラも毎日 ガンバってるダスよ！[LR]
+//前の子から[LR]
+//絵ハガキ…[LR]
+//$_MEよりも[LR]
+//好きなのかニャ…[LR]
+//[LR]
+//見せたくないから[LR]
+//こっそり[LR]
+//しまっておこう…<END>
+#FIXEDLENGTH(152,0)
+#JMP($92307)
+Postcard from Pokepi:[LR]$_OYOU! Trying hard?[LR]Me too, every day![LR]Like $_ME more[LR]than me?[LR]Keep it safe…<END>
+
+//$_OYOUよ元気か？[LR]
+//$_OMEは元気だ♪[LR]
+//前の子かｩら[LR]
+//絵ハガキ…[LR]
+//$_MEよりも[LR]
+//好きなのかニャ…[LR]
+//[LR]
+//見せたくないから[LR]
+//こっそり[LR]
+//しまっておこう…<END>
+#FIXEDLENGTH(126,0)
+#JMP($923A0)
+Postcard from Pokepi:[LR]$_OYOU, how are you?[LR]$_OME is well ♪[LR]How are things with[LR]$_ME?[LR]I'll stash this…<END>
