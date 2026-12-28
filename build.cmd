@@ -88,7 +88,12 @@ if "!gameiso!"=="" (
 "!sevenzip!" x -o"build" "!gameiso!"
 
 :: Write build date to game title
-FOR /f "delims=" %%G in ('powershell Get-Date -format "yyyy-MM-dd HH:mm"') do @set _datetime=%%G
+set "_datetime="
+FOR /f "delims=" %%G in ('powershell.exe -NoProfile -Command "Get-Date -Format yyyy-MM-dd"') do @set "_datetime=%%G"
+if not defined _datetime (
+    echo Could not determine the build date.
+    goto End
+)
 
 echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 
