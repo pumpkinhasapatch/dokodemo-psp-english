@@ -29,7 +29,8 @@ Do not assume you can test end-to-end. See "Testing" below.
 | `weblate/` | Weblate setup script and the optional byte-limit check. Not part of the build. |
 | `textures/GUI/` | English UI textures as `.png`, in per-menu folders. Exported from private vector sources, not edited in place. |
 | `xmb/` | Game icon and background shown in the XMB / PPSSPP menu. |
-| `scripts/` | Python and batch helpers for translators. Not part of the build. **All project-written Python goes here.** |
+| `scripts/pool_build.py` | Last build step, run by `build.sh`/`build.cmd`: long-text pool, `NEKO.DIC` words, 16-character word limit. Python 3 standard library only, no new dependencies. |
+| `scripts/` | Python and batch helpers (`ksc_pool.py`, `check_patches.py`, ...). See `docs/`. **All project-written Python goes here.** |
 | `tools/` | Third-party programs. Vendored, licensed separately, do not modify. Never put project scripts here. |
 | `shiftjis.tbl` | Shift-JIS character table used by Atlas for text encoding. |
 | `build/`, `extract/`, `insert/` | Generated at build time. Gitignored. |

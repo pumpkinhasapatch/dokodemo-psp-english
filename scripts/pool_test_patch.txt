@@ -1,0 +1,53 @@
+// Visible test lines for the pool hook. Each is longer than the Japanese it replaces.
+// A-D are the opening monologue (a new game / the scene with the 'become human' speech bubble).
+#SETTARGETFILE("insert/NEKO.KSC")
+#VAR(Table, TABLE)
+#ADDTBL("shiftjis.tbl", Table)
+#ACTIVETBL(Table)
+
+#JMP($7BD10)
+#FIXEDLENGTH(31,0)
+POOL TEST B:[LR]Becoming human is my[LR]big dream, nya ♥[LR]<END>
+
+#JMP($7BD3A)
+#FIXEDLENGTH(35,0)
+POOL TEST C:[LR]I have been travelling[LR]to find a way to become[LR]human, and then...[LR]<END>
+
+#JMP($7BCB0)
+#FIXEDLENGTH(19,0)
+POOL TEST A:[LR]Nice to meet you![LR]I'm Toro, and this line[LR]is far longer than the[LR]Japanese it replaces.[LR]<END>
+
+#JMP($7BE33)
+#FIXEDLENGTH(42,0)
+POOL TEST D:[LR]On my way to find how[LR]to become human, I...[LR]met somebody on the road.[LR]<END>
+
+#JMP($C634)
+#FIXEDLENGTH(35,0)
+POOL TEST 1:[LR]Nice to meet you![LR]I am Toro, and this[LR]line is much longer[LR]than the Japanese.[LR]<END>
+
+#JMP($468A)
+#FIXEDLENGTH(19,0)
+POOL TEST 2:[LR]Pleased to meet you,[LR]I hope we get on well![LR]<END>
+
+#JMP($29EA)
+#FIXEDLENGTH(18,0)
+POOL TEST 3:[LR]You know, you know,[LR]this is a long line![LR]<END>
+
+#JMP($2A09)
+#FIXEDLENGTH(18,0)
+POOL TEST 4:[LR]Well, well, well,[LR]a long line again![LR]<END>
+
+#JMP($2A28)
+#FIXEDLENGTH(15,0)
+POOL TEST 5:[LR]Ah, hey hey hey,[LR]long line number five![LR]<END>
+
+#JMP($2A44)
+#FIXEDLENGTH(17,0)
+POOL TEST 6:[LR]Um, um, um, um,[LR]long line number six![LR]<END>
+
+
+// Diary test: the first diary entry ("Enikki" in the Notebook). The body is a string-table entry,
+// so this tests the data-section pointer rewrite, not the 0x4B hook.
+#JMP($8E78E)
+#FIXEDLENGTH(118,0)
+POOL TEST 7:[LR]This diary entry[LR]is longer than the[LR]Japanese one it[LR]replaces, so it[LR]only shows if the[LR]pointer was moved.[LR]Hello, nya!<END>
