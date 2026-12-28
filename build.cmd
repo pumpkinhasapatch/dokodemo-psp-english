@@ -9,6 +9,18 @@ set "baseDir=%~dp0"
 :: Change to the directory where the batch file is stored
 cd /d "%baseDir%"
 
+:: Python 3 applies the IME patch to BOOT.BIN (scripts\apply_xdelta.py). The bundled xdelta3.exe does not work on Windows 10.
+:: Check for it now so the build does not fail halfway.
+set "py="
+python -c "import sys" >nul 2>nul && set "py=python"
+if not defined py py -3 -c "import sys" >nul 2>nul && set "py=py -3"
+if not defined py (
+    echo Python 3 was not found. It is needed to apply the IME patch ^(scripts\apply_xdelta.py^).
+    echo Install it from https://www.python.org/downloads and tick "Add python.exe to PATH", then run this script again.
+    pause
+    exit /b 1
+)
+
 :: Clear folder from previous builds
 if exist build rmdir /S /Q build
 mkdir build
@@ -18,7 +30,6 @@ set "atlas=tools\Atlas\Atlas.exe"
 set "bpar=tools\bpar\bpar_cosmo.com"
 set "gimconv=tools\GimConv\GimConv.exe"
 set "pngquant=tools\pngquant\pngquant.exe"
-set "xdelta=tools\xdelta3\xdelta3.exe"
 set "databp=build\PSP_GAME\USRDIR\data\DATA.BP"
 :: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
 set "findexe=%SystemRoot%\System32\find.exe"
@@ -91,19 +102,28 @@ echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 
 Doko Demo Issyo PSP English Fan Translation (build %_datetime%)^<END^>>patches\param.txt
 
-:: English IME: patch BOOT.BIN with xdelta and put the two dictionaries into DATA.BP
+:: English IME: apply the xdelta patch to BOOT.BIN (in Python) and put the two dictionaries into DATA.BP
 echo Apply IME patch
 if not exist "extract" mkdir "extract"
 copy /Y "build\PSP_GAME\SYSDIR\BOOT.BIN" "extract\BOOT.BIN" >nul
-"%xdelta%" decode -f -s "extract\BOOT.BIN" "patches\ime\boot_ime_patch.xdelta" "build\PSP_GAME\SYSDIR\BOOT.BIN"
+%py% scripts\apply_xdelta.py "extract\BOOT.BIN" "patches\ime\boot_ime_patch.xdelta" "build\PSP_GAME\SYSDIR\BOOT.BIN"
 if errorlevel 1 (
     echo The IME patch could not be applied to BOOT.BIN.
     pause
     goto End
 )
+:: bpar finds the file inside DATA.BP by the name it is given, and on Windows the name has to start with .\
+:: Without it bpar asks a question that is never shown, and waits for ever.
 pushd patches\ime
-"%baseDir%%bpar%" id "%baseDir%%databp%" "GUI\DIC\NJBASE.A"
-"%baseDir%%bpar%" id "%baseDir%%databp%" "GUI\DIC\NJLEARN.A"
+for %%D in (NJBASE.A NJLEARN.A) do (
+    "%baseDir%%bpar%" id "%baseDir%%databp%" ".\GUI\DIC\%%D"
+    if errorlevel 2 (
+        popd
+        echo Could not put %%D into DATA.BP.
+        pause
+        goto End
+    )
+)
 popd
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
