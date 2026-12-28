@@ -101,9 +101,18 @@ if errorlevel 1 (
     pause
     goto End
 )
+:: bpar finds the file inside DATA.BP by the name it is given, and on Windows the name has to start with .\
+:: Without it bpar asks a question that is never shown, and waits for ever.
 pushd patches\ime
-"%baseDir%%bpar%" id "%baseDir%%databp%" "GUI\DIC\NJBASE.A"
-"%baseDir%%bpar%" id "%baseDir%%databp%" "GUI\DIC\NJLEARN.A"
+for %%D in (NJBASE.A NJLEARN.A) do (
+    "%baseDir%%bpar%" id "%baseDir%%databp%" ".\GUI\DIC\%%D"
+    if errorlevel 2 (
+        popd
+        echo Could not put %%D into DATA.BP.
+        pause
+        goto End
+    )
+)
 popd
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
