@@ -20,6 +20,7 @@ set "gimconv=tools\GimConv\GimConv.exe"
 set "pngquant=tools\pngquant\pngquant.exe"
 set "xdelta=tools\xdelta3\xdelta3.exe"
 set "databp=build\PSP_GAME\USRDIR\data\DATA.BP"
+set "armips=tools\armips\armips.exe"
 :: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
 set "findexe=%SystemRoot%\System32\find.exe"
 
@@ -91,16 +92,18 @@ echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
 
 Doko Demo Issyo PSP English Fan Translation (build %_datetime%)^<END^>>patches\param.txt
 
-:: English IME: patch BOOT.BIN with xdelta and put the two dictionaries into DATA.BP
+:: English IME: patch BOOT.BIN with armips and put the two dictionaries into DATA.BP
 echo Apply IME patch
 if not exist "extract" mkdir "extract"
-copy /Y "build\PSP_GAME\SYSDIR\BOOT.BIN" "extract\BOOT.BIN" >nul
-"%xdelta%" decode -f -s "extract\BOOT.BIN" "patches\ime\boot_ime_patch.xdelta" "build\PSP_GAME\SYSDIR\BOOT.BIN"
+copy /Y build\PSP_GAME\SYSDIR\BOOT.BIN .
+"%armips%" patches\ime\boot_ime_patch.asm
 if errorlevel 1 (
     echo The IME patch could not be applied to BOOT.BIN.
     pause
     goto End
 )
+move /Y BOOT.patched.BIN build\PSP_GAME\SYSDIR\BOOT.BIN
+del BOOT.BIN
 :: bpar finds the file inside DATA.BP by the name it is given, and on Windows the name has to start with .\
 :: Without it bpar asks a question that is never shown, and waits for ever.
 pushd patches\ime
