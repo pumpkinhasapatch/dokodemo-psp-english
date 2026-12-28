@@ -56,7 +56,7 @@ You can get the latest xdelta patch from the translation project [Releases page]
 
 This is the easiest way to play Doko Demo Issyo in English, but it is difficult to make changes to the .xdelta files before applying them to your game without the use of extra software. If you would like to help edit translations or improve the code, see the [Building](#building) section below.
 
-<img src="https://www.romhacking.net/utilities/screenshots/598screenshot1.png" align=right width=35%>
+<img width="270" height="253" src="https://github.com/user-attachments/assets/8cf5ef69-3913-40d9-986d-1b3f69a688f0" align=right width=35%>
 
 - [Online xdelta patcher](https://kotcrab.github.io/xdelta-wasm/) (Web Browser)
 - [Xdelta UI](https://www.romhacking.net/utilities/598/) (Windows)
