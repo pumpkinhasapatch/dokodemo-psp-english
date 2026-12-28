@@ -1,0 +1,517 @@
+// Follow-up questions and chatter that the dev's extractor missed (strings that start with a [WORD]/[VAR] code).
+// Draft machine translation, unreviewed.
+
+//[WORD2]って…[LR]どんなコト？
+#FIXEDLENGTH(24,0)
+#JMP($5A29)
+[WORD2]…[LR]What kind of thing is that?<END>
+
+//[WORD2]って…[LR]人にするコト？
+#FIXEDLENGTH(26,0)
+#JMP($5B65)
+[WORD2]…[LR]Is that something you do to people?<END>
+
+//[WORD2]って…[LR]どんな団体？
+#FIXEDLENGTH(24,0)
+#JMP($5CAD)
+[WORD2]…[LR]What kind of group is that?<END>
+
+//[WORD2]って…[LR]どんな お店？
+#FIXEDLENGTH(25,0)
+#JMP($5DAD)
+[WORD2]…[LR]What kind of shop is that?<END>
+
+//[WORD2]って…[LR]どんな所？
+#FIXEDLENGTH(22,0)
+#JMP($5FA6)
+[WORD2]…[LR]What kind of place is that?<END>
+
+//[WORD2]って…[LR]どっち？
+#FIXEDLENGTH(20,0)
+#JMP($684E)
+[WORD2]…[LR]Which one is it?<END>
+
+//[WORD2]って…[LR]どんな あいさつ？
+#FIXEDLENGTH(29,0)
+#JMP($69DE)
+[WORD2]…[LR]What kind of greeting is that?<END>
+
+//[WORD2]って…[LR]どんな コトバ？
+#FIXEDLENGTH(27,0)
+#JMP($6B84)
+[WORD2]…[LR]What kind of word is that?<END>
+
+//[WORD2]って…[LR]乗りモノ？[LR]ロボット？
+#FIXEDLENGTH(33,0)
+#JMP($6C29)
+[WORD2]…[LR]A vehicle?[LR]A robot?<END>
+
+//[WORD1]って…[LR]どっち？
+#FIXEDLENGTH(20,0)
+#JMP($6FB0)
+[WORD1]…[LR]Which one is it?<END>
+
+//[WORD2]って…[LR]男の仕事？[LR]女の仕事？
+#FIXEDLENGTH(33,0)
+#JMP($738D)
+[WORD2]…[LR]A man's job?[LR]A woman's job?<END>
+
+//[WORD2]って…[LR]男のコト？[LR]女のコト？
+#FIXEDLENGTH(33,0)
+#JMP($73C8)
+[WORD2]…[LR]Is it for men?[LR]Is it for women?<END>
+
+//[WORD2]って…[LR]男ロボット？[LR]女ロボット？
+#FIXEDLENGTH(37,0)
+#JMP($7414)
+[WORD2]…[LR]A male robot?[LR]A female robot?<END>
+
+//大変 大変！
+#FIXEDLENGTH(11,0)
+#JMP($97C8)
+It's awful! Awful!<END>
+
+//コワイ[NYA]〜[LR]コワイ[NYA]〜
+#FIXEDLENGTH(23,0)
+#JMP($9814)
+I'm scared, [NYA]～[LR]I'm scared, [NYA]～<END>
+
+//[WORD0] コワイ[NYA]〜
+#FIXEDLENGTH(17,0)
+#JMP($9841)
+[WORD0] is scary, [NYA]～<END>
+
+//[WORD0]も コワイよね？
+#FIXEDLENGTH(20,0)
+#JMP($9926)
+Is [WORD0] scary to you too?<END>
+
+//コワイよね？[LR]コワイよね？
+#FIXEDLENGTH(25,0)
+#JMP($999A)
+Scary, right?[LR]Scary, right?<END>
+
+//○○の部分を 自由に決めて[NYA]？
+#FIXEDLENGTH(30,0)
+#JMP($B138)
+Pick whatever you like for the blank, [NYA]?<END>
+
+//[WORD0]に ついて なんか [WORD1]に 質問しようよ？
+#FIXEDLENGTH(44,0)
+#JMP($B219)
+Why don't we ask [WORD1] something about [WORD0]?<END>
+
+//[WORD0]から [WORD1]に…[LR]質問を あずかってるの[NYA]！
+#FIXEDLENGTH(46,0)
+#JMP($B306)
+[WORD0] asked me to ask[LR][WORD1] a question, [NYA]!<END>
+
+//[WORD0]から [WORD1]に…[LR]質問が あるの[NYA]！
+#FIXEDLENGTH(38,0)
+#JMP($B34F)
+[WORD0] has a[LR]question for [WORD1], [NYA]!<END>
+
+//[WORD0]が [WORD1]に…[LR]聞きたいコトが あるんだって！
+#FIXEDLENGTH(47,0)
+#JMP($B390)
+[WORD0] says they[LR]want to ask [WORD1] something!<END>
+
+//[WORD0]に 質問[NYA]！
+#FIXEDLENGTH(17,0)
+#JMP($B418)
+A question for [WORD0], [NYA]!<END>
+
+//[WORD0]に 質問が あります[NYA]！
+#FIXEDLENGTH(28,0)
+#JMP($B451)
+I have a question for [WORD0], [NYA]!<END>
+
+//って [WORD0]に 聞くね〜
+#FIXEDLENGTH(21,0)
+#JMP($B70B)
+I'll ask [WORD0] that～<END>
+
+//「[VAR4]の方」だって〜
+#FIXEDLENGTH(19,0)
+#JMP($B815)
+"The [VAR4] one," they said～<END>
+
+//それでも イイ？
+#FIXEDLENGTH(15,0)
+#JMP($BE94)
+Is that okay?<END>
+
+//新しいトモダチが [VAR0]人 増えちゃったの[NYA]！
+#FIXEDLENGTH(42,0)
+#JMP($BEC2)
+You've made [VAR0] new friends, [NYA]!<END>
+
+//新しいコトバを [VAR0]個 覚えちゃった[NYA]！
+#FIXEDLENGTH(38,0)
+#JMP($BF32)
+You've learned [VAR0] new words, [NYA]!<END>
+
+//どっちがイイ？
+#FIXEDLENGTH(14,0)
+#JMP($BFAB)
+Which do you like?<END>
+
+//[WORD0]の ヒミツを 聞いちゃったん だけど〜
+#FIXEDLENGTH(40,0)
+#JMP($C020)
+I heard one of [WORD0]'s secrets～<END>
+
+//最近の [WORD0]の 様子はね〜
+#FIXEDLENGTH(25,0)
+#JMP($C080)
+About how [WORD0] has been lately～<END>
+
+//あ、[WORD0]が 言ったなんて ヒミツね！
+#FIXEDLENGTH(35,0)
+#JMP($C0E1)
+Oh, don't tell anyone [WORD0] said that!<END>
+
+//[WORD0] なんだ〜
+#FIXEDLENGTH(14,0)
+#JMP($C18A)
+[WORD0], huh～<END>
+
+//[WORD0]と [WORD1]は どんな ご関係？
+#FIXEDLENGTH(31,0)
+#JMP($C39E)
+How are [WORD0] and [WORD1][LR]connected?<END>
+
+//[WORD0]は [WORD1]と 比べたら どんな人？
+#FIXEDLENGTH(35,0)
+#JMP($C3FD)
+Compared to [WORD1],[LR]what is [WORD0] like?<END>
+
+//[WORD0]には 恋人 います[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($C42B)
+Does [WORD0] have a sweetheart, [NYA]?<END>
+
+//どんな おはなし する[NYA]？
+#FIXEDLENGTH(25,0)
+#JMP($C7A9)
+What should we talk about, [NYA]?<END>
+
+//もう１回 聞くの？
+#FIXEDLENGTH(17,0)
+#JMP($C9B5)
+Ask again?<END>
+
+//[WORD0]に 何を聞こうか？
+#FIXEDLENGTH(22,0)
+#JMP($C9D1)
+What should we ask [WORD0]?<END>
+
+//じゃあ 他に…[LR]なにを聞こうか[NYA]？
+#FIXEDLENGTH(33,0)
+#JMP($CA2C)
+Then what else[LR]should we ask, [NYA]?<END>
+
+//なんか ある？
+#FIXEDLENGTH(13,0)
+#JMP($CA7E)
+Anything?<END>
+
+//[WORD0]に聞くコト…[LR]用意できるの ひとつだけなの[NYA]！
+#FIXEDLENGTH(50,0)
+#JMP($CA96)
+About asking [WORD0]…[LR]I can only prepare one, [NYA]!<END>
+
+//だれへの質問？
+#FIXEDLENGTH(14,0)
+#JMP($CAD3)
+Who is it for?<END>
+
+//「[VAR0]」って なーんだ？
+#FIXEDLENGTH(22,0)
+#JMP($CAEC)
+"[VAR0]" - what's that?<END>
+
+//次の３つの中で ちがうモノは ど〜れだ？
+#FIXEDLENGTH(38,0)
+#JMP($CBC5)
+Which of these three is different?<END>
+
+//♪パンパカパーン
+#FIXEDLENGTH(16,0)
+#JMP($CCB4)
+♪Ta-da!<END>
+
+//ご紹介？
+#FIXEDLENGTH(8,0)
+#JMP($10D01)
+An introduction?<END>
+
+//ケッコン してたりする？
+#FIXEDLENGTH(23,0)
+#JMP($1139D)
+Are you married or something?<END>
+
+//[WORD0]は 学校とかに 行ってる？
+#FIXEDLENGTH(29,0)
+#JMP($11580)
+Does [WORD0] go to school or something?<END>
+
+//[WORD0]も 行きた〜い！[LR]
+#FIXEDLENGTH(21,0)
+#JMP($115D5)
+I want to go too, [WORD0]![LR]<END>
+
+//[WORD1]は なんか お仕事 してる？
+#FIXEDLENGTH(30,0)
+#JMP($118AD)
+Does [WORD1] have a job or something?<END>
+
+//何て 地名？
+#FIXEDLENGTH(11,0)
+#JMP($11AC8)
+What's the place called?<END>
+
+//誰か 呼んだ？
+#FIXEDLENGTH(13,0)
+#JMP($11F12)
+Did someone call?<END>
+
+//どっちに しようか[NYA]〜？
+#FIXEDLENGTH(24,0)
+#JMP($12055)
+Which one should I pick, [NYA]～?<END>
+
+//部屋に 届けといてやるみャ〜
+#FIXEDLENGTH(27,0)
+#JMP($12095)
+I'll deliver it to your room, meow～<END>
+
+//これ以上は 部屋に 入らないし[NYA]〜
+#FIXEDLENGTH(33,0)
+#JMP($12347)
+There's no more room, [NYA]～<END>
+
+//これ以上 お部屋に モノを 増やせないの[NYA]〜
+#FIXEDLENGTH(42,0)
+#JMP($123B7)
+I can't fit any more things[LR]in your room, [NYA]～<END>
+
+//どこに おでかけ[NYA]？
+#FIXEDLENGTH(20,0)
+#JMP($131BA)
+Where are we going, [NYA]?<END>
+
+//[WORD2]が 大好きな するコトって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($13BC0)
+What does [WORD2] love to do?<END>
+
+//[WORD2]に 何を してあげたら よろこんでくれる？
+#FIXEDLENGTH(44,0)
+#JMP($13EDA)
+What would make [WORD2] happy if I did it?<END>
+
+//はじめてのデートの 相手は だぁれ？
+#FIXEDLENGTH(34,0)
+#JMP($140EB)
+Who was your first date with?<END>
+
+//[WORD3]の 初恋の相手って だぁれ？
+#FIXEDLENGTH(31,0)
+#JMP($14310)
+Who was [WORD3]'s first love?<END>
+
+//きっと 甘ずっぱい [WORD4]の味が するんだ[NYA]！[LR]
+#FIXEDLENGTH(44,0)
+#JMP($143B8)
+It must taste sweet and sour, like [WORD4], [NYA]![LR]<END>
+
+//今 デートするなら お相手は誰がイイ？
+#FIXEDLENGTH(36,0)
+#JMP($1441C)
+Who would you want to go on a date with now?<END>
+
+//ファーストキスは もう しちゃった？
+#FIXEDLENGTH(34,0)
+#JMP($1458C)
+Have you had your first kiss yet?<END>
+
+//ファーストキスは 誰とする 予定か[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($14690)
+Who will your first kiss be with, [NYA]?<END>
+
+//[WORD3]は ファーストキス もう しちゃったんだよね…
+#FIXEDLENGTH(48,0)
+#JMP($147AE)
+[WORD3] already had a first kiss, didn't they…<END>
+
+//[WORD2]の味した？
+#FIXEDLENGTH(15,0)
+#JMP($14800)
+Did it taste like [WORD2]?<END>
+
+//[WORD3]は ファーストキス まだだったよね…
+#FIXEDLENGTH(39,0)
+#JMP($148D2)
+[WORD3] hasn't had a first kiss yet, right…<END>
+
+//あれから キス してみた？
+#FIXEDLENGTH(24,0)
+#JMP($1490C)
+Have you kissed anyone since then?<END>
+
+//ひどい[NYA]！[LR]ひどい[NYA]！[LR]
+#FIXEDLENGTH(24,0)
+#JMP($149C3)
+Meanie, [NYA]![LR]Meanie, [NYA]![LR]<END>
+
+//だぁれ？[LR]失恋の お相手は 誰なの〜？
+#FIXEDLENGTH(35,0)
+#JMP($14B35)
+Who is it?[LR]Who was the one who broke your heart?<END>
+
+//[WORD5]は 失恋って したコト あるんだよね…
+#FIXEDLENGTH(40,0)
+#JMP($14D23)
+[WORD5] has had a broken heart before, right…<END>
+
+//[WORD5]は 失恋したコト ないんだよね…
+#FIXEDLENGTH(35,0)
+#JMP($14D59)
+[WORD5] has never had a broken heart, right…<END>
+
+//[WORD3]に 恋人って いる？
+#FIXEDLENGTH(23,0)
+#JMP($14EDE)
+Do you have a sweetheart, [WORD3]?<END>
+
+//何てお名前の人？
+#FIXEDLENGTH(16,0)
+#JMP($14F23)
+What's their name?<END>
+
+//じゃあ 今 つきあいたい人って いる？
+#FIXEDLENGTH(35,0)
+#JMP($14F9E)
+Then is there anyone you want to date now?<END>
+
+//[WORD3]は 恋人いるんだよね…
+#FIXEDLENGTH(26,0)
+#JMP($15179)
+[WORD3] has a sweetheart, right…<END>
+
+//[WORD3]は 恋人いないんだよね…
+#FIXEDLENGTH(28,0)
+#JMP($1527D)
+[WORD3] doesn't have a sweetheart, right…<END>
+
+//さいきん なんか お買い物した？
+#FIXEDLENGTH(30,0)
+#JMP($1535E)
+Have you bought anything lately?<END>
+
+//なぁに？[LR]何を買ったの[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($153A3)
+What is it?[LR]What did you buy, [NYA]?<END>
+
+//どうだった？[LR][WORD2]は お気に入り？
+#FIXEDLENGTH(33,0)
+#JMP($15414)
+How was it?[LR]Do you like [WORD2]?<END>
+
+//なんか 買う予定のモノって ある？
+#FIXEDLENGTH(32,0)
+#JMP($15585)
+Are you planning to buy anything?<END>
+
+//なぁに？[LR]何を買うのか[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($155C0)
+What is it?[LR]What will you buy, [NYA]?<END>
+
+//何を買いに 行きたい？
+#FIXEDLENGTH(21,0)
+#JMP($157A2)
+What do you want to go buy?<END>
+
+//[WORD2]は…[LR]どこに 行けば 買えるの？
+#FIXEDLENGTH(34,0)
+#JMP($15815)
+[WORD2]…[LR]Where can I buy that?<END>
+
+//[WORD1]が 愛してる人って だぁれ？
+#FIXEDLENGTH(31,0)
+#JMP($15939)
+Who does [WORD1] love?<END>
+
+//[WORD3]の とくいなコト おしえて〜
+#FIXEDLENGTH(31,0)
+#JMP($15CA6)
+Tell me what [WORD3] is good at～<END>
+
+//[WORD3]の お気に入りの 宝モノ、って なぁに？
+#FIXEDLENGTH(42,0)
+#JMP($15E18)
+What's [WORD3]'s favorite treasure?<END>
+
+//[WORD3]だったら 何が欲しい？
+#FIXEDLENGTH(26,0)
+#JMP($16027)
+If you were [WORD3], what would you want?<END>
+
+//[WORD5]には どんなお仕事が 似合うと思う？
+#FIXEDLENGTH(39,0)
+#JMP($161B8)
+What kind of job would suit [WORD5]?<END>
+
+//ひとりぼっちで さみしい時って 何してる？
+#FIXEDLENGTH(40,0)
+#JMP($1638C)
+What do you do when you're lonely?<END>
+
+//なんだか さみしい夜って あるよね…
+#FIXEDLENGTH(34,0)
+#JMP($16412)
+Some nights just feel lonely, don't they…<END>
+
+//[WORD3]は うれしい？
+#FIXEDLENGTH(18,0)
+#JMP($16680)
+Is [WORD3] happy?<END>
+
+//あこがれの 職業って なにか[NYA]？
+#FIXEDLENGTH(31,0)
+#JMP($168B2)
+What's your dream job, [NYA]?<END>
+
+//ふひゃあ…[LR]やるコト いっぱい[NYA]…
+#FIXEDLENGTH(33,0)
+#JMP($169E7)
+Fyaa…[LR]So much to do, [NYA]…<END>
+
+//体の一部って どんなのが あるのか[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($16A95)
+What parts does a body have, [NYA]?<END>
+
+//すごく 大事な部分って どこ？
+#FIXEDLENGTH(28,0)
+#JMP($16BD1)
+Which part is really important?<END>
+
+//[WORD3]の体で 弱点って どこ？
+#FIXEDLENGTH(27,0)
+#JMP($16EA4)
+Where is [WORD3]'s weak spot?<END>
+
+//今 いそがしい？
+#FIXEDLENGTH(15,0)
+#JMP($16FEC)
+Are you busy now?<END>
+
+//何してるの？
+#FIXEDLENGTH(12,0)
+#JMP($17016)
+What are you doing?<END>

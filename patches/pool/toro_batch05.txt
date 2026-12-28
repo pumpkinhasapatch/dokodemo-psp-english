@@ -1,0 +1,747 @@
+// Batch 5 of lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//[WORD1]って 燃えるゴミ？[LR]燃えないゴミ？
+#FIXEDLENGTH(37,0)
+#JMP($2DC80)
+Is [WORD1] burnable trash or not?<END>
+
+//[WORD1]を ポケットに 入れたまま おせんたく しちゃった[NYA]〜
+#FIXEDLENGTH(56,0)
+#JMP($2DDEA)
+I left [WORD1] in my pocket and washed it, [NYA]～<END>
+
+//[WORD0] なでなで してくれる？
+#FIXEDLENGTH(27,0)
+#JMP($2DEA6)
+Will you pat [WORD0]?<END>
+
+//ひっくり返しちゃった〜
+#FIXEDLENGTH(22,0)
+#JMP($2DFBE)
+I knocked it over～<END>
+
+//同時に [WORD1]って 出来ないか[NYA]〜？
+#FIXEDLENGTH(34,0)
+#JMP($2E0B1)
+Can't I [WORD1] at the same time, [NYA]～?<END>
+
+//[WORD2]が 好きな 芸能人 って だぁれ？
+#FIXEDLENGTH(35,0)
+#JMP($2E19F)
+Which celebrity does [WORD2] like?<END>
+
+//困るよね！
+#FIXEDLENGTH(10,0)
+#JMP($2E431)
+That's a problem, right!<END>
+
+//[WORD2]、ちょっと やせた？
+#FIXEDLENGTH(24,0)
+#JMP($2E571)
+[WORD2], did you lose a little weight?<END>
+
+//[WORD4]、元気がない気がするの…
+#FIXEDLENGTH(29,0)
+#JMP($2E68C)
+[WORD4], you don't seem energetic…<END>
+
+//[VAR0]月病[NYA]！
+#FIXEDLENGTH(12,0)
+#JMP($2E77D)
+The month-[VAR0] blues, [NYA]!<END>
+
+//[VAR0]月病かぁ
+#FIXEDLENGTH(11,0)
+#JMP($2E78E)
+The month-[VAR0] blues, huh<END>
+
+//[WORD2]が 好きな 食べモノ おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($2E813)
+Tell me a food [WORD2] likes～<END>
+
+//青いおサカナを 食べると アタマが 良くなるんだって〜
+#FIXEDLENGTH(51,0)
+#JMP($2E89F)
+Blue-backed fish makes you smarter, they say～<END>
+
+//なんと、[WORD1]が たったの [VAR4]00円[NYA]！
+#FIXEDLENGTH(37,0)
+#JMP($2EA5D)
+Wow, [WORD1] is only [VAR4]00 yen, [NYA]!<END>
+
+//[WORD1]を買いに [WORD2]へ 行ってみたの[NYA]…
+#FIXEDLENGTH(39,0)
+#JMP($2ECD3)
+I went to [WORD2] to buy [WORD1], [NYA]…<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($2ECFC)
+[WORD1]?<END>
+
+//行ってみたの[NYA]…
+#FIXEDLENGTH(17,0)
+#JMP($2EE76)
+I went there, [NYA]…<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($2EE89)
+[WORD1]?<END>
+
+//[WORD1]が [WORD0]に なっちゃうユメ、見ちゃった〜
+#FIXEDLENGTH(44,0)
+#JMP($2EF8D)
+I had a dream where [WORD1] turned into [WORD0]～<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($2EFBF)
+Into [WORD0]?<END>
+
+//[WORD2]が 今、いちばん 行ってみたい場所 って、どこ？
+#FIXEDLENGTH(50,0)
+#JMP($2F043)
+Where does [WORD2] want to go most right now?<END>
+
+//ユメも いっぱい 見られて お得だよね〜
+#FIXEDLENGTH(37,0)
+#JMP($2F0C3)
+You get to see lots of dreams, so it's a good deal～<END>
+
+//[WORD2]が 大事に 使ってるモノ って どんなモノ？
+#FIXEDLENGTH(45,0)
+#JMP($2F2D8)
+What do you treasure and use with care, [WORD2]?<END>
+
+//何も なかった？
+#FIXEDLENGTH(15,0)
+#JMP($2F3B3)
+There was nothing?<END>
+
+//[WORD2] 大さわぎだった[NYA]！
+#FIXEDLENGTH(25,0)
+#JMP($2F522)
+[WORD2] made a huge fuss, [NYA]!<END>
+
+//[WORD2]の 身近な 男の人って だぁれ？
+#FIXEDLENGTH(34,0)
+#JMP($2F5D3)
+Who's the man close to [WORD2]?<END>
+
+//[WORD2]の 身近な 女の人って だぁれ？
+#FIXEDLENGTH(34,0)
+#JMP($2F633)
+Who's the woman close to [WORD2]?<END>
+
+//[WORD2]が カワイイって 思う人、だぁれ？
+#FIXEDLENGTH(37,0)
+#JMP($2F78D)
+Who does [WORD2] think is cute?<END>
+
+//[WORD2]、 人間に なったら 美容院に 行くの[NYA]！
+#FIXEDLENGTH(44,0)
+#JMP($2F828)
+[WORD2], when I become human I'll go to a salon, [NYA]!<END>
+
+//泣きたくなった時って ある？
+#FIXEDLENGTH(27,0)
+#JMP($2F908)
+Do you ever feel like crying?<END>
+
+//[WORD1]とかで イイのか[NYA]？
+#FIXEDLENGTH(25,0)
+#JMP($2FAE5)
+Would [WORD1] be okay, [NYA]?<END>
+
+//[WORD2]が 使ってるモノで…[LR]無いと 困るモノって なぁに？
+#FIXEDLENGTH(53,0)
+#JMP($2FC08)
+What do you use that you can't do without, [WORD2]?<END>
+
+//まとめ買いしとくの[NYA]〜
+#FIXEDLENGTH(23,0)
+#JMP($2FCA7)
+I'll buy in bulk, [NYA]～<END>
+
+//[WORD1]って おねだん高い？
+#FIXEDLENGTH(24,0)
+#JMP($2FD45)
+Is [WORD1] expensive?<END>
+
+//じゃあ、[WORD1] ガマン しなくちゃ[NYA]…[LR]
+#FIXEDLENGTH(37,0)
+#JMP($2FDA3)
+Then I'll have to give up [WORD1], [NYA]…[LR]<END>
+
+//[WORD2]の お部屋に あるモノって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($2FFF9)
+What's in [WORD2]'s room?<END>
+
+//すぐに 散らかっちゃうの[NYA]…
+#FIXEDLENGTH(28,0)
+#JMP($300A3)
+It gets messy right away, [NYA]…<END>
+
+//すごい やる気が 出ちゃう日 って あるよね？
+#FIXEDLENGTH(42,0)
+#JMP($30252)
+Some days you feel super motivated, right?<END>
+
+//もぅ クタクタに なるまで [WORD1]しちゃったりね！[LR]
+#FIXEDLENGTH(47,0)
+#JMP($302A6)
+Like [WORD1]ing until you're totally exhausted![LR]<END>
+
+//[WORD2]が 利用する 食べ物屋さん おしえて〜？
+#FIXEDLENGTH(42,0)
+#JMP($30731)
+Tell me a place to eat that [WORD2] uses～?<END>
+
+//「[VAR3] はじめました」って ポスターが あった[NYA]！
+#FIXEDLENGTH(47,0)
+#JMP($307C1)
+There was a poster saying "Now serving [VAR3]", [NYA]!<END>
+
+//[WORD1]は 二度寝 しちゃう方？
+#FIXEDLENGTH(27,0)
+#JMP($30866)
+Do you go back to sleep, [WORD1]?<END>
+
+//寝坊しちゃったコト ある？
+#FIXEDLENGTH(25,0)
+#JMP($309E9)
+Have you ever overslept?<END>
+
+//[WORD0]で？
+#FIXEDLENGTH(9,0)
+#JMP($30D35)
+In [WORD0]?<END>
+
+//朝 なかなか おフトンから 出られないよね〜
+#FIXEDLENGTH(41,0)
+#JMP($30E22)
+It's hard to get out of the futon in the morning～<END>
+
+//[WORD2]は おでかけ する時 何を 身に付けてくの？
+#FIXEDLENGTH(45,0)
+#JMP($30F5C)
+What does [WORD2] wear when going out?<END>
+
+//おフトンの中で [WORD1]を 身に付けちゃえば イイの[NYA]！
+#FIXEDLENGTH(51,0)
+#JMP($30FE6)
+You could just put on [WORD1] inside the futon, [NYA]!<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($3101B)
+[WORD1]?<END>
+
+//[WORD1]は 出前って たのんだコト ある？
+#FIXEDLENGTH(36,0)
+#JMP($310B1)
+Have you ever ordered delivery, [WORD1]?<END>
+
+//って思うよね…
+#FIXEDLENGTH(14,0)
+#JMP($312BF)
+You think so, right…<END>
+
+//おいしい [WORD2]でも 飲んで…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($31313)
+Have a nice [WORD2] or something…[LR]<END>
+
+//おいしい [WORD2]でも 飲めば〜[LR]
+#FIXEDLENGTH(28,0)
+#JMP($31399)
+If you have a nice [WORD2]～[LR]<END>
+
+//[WORD2]に とって 胸キュン、って なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($313FA)
+What makes [WORD2]'s heart flutter?<END>
+
+//ステキな [WORD1]のユメが 見られるんだって〜
+#FIXEDLENGTH(41,0)
+#JMP($314A2)
+You get to dream a lovely [WORD1], they say～<END>
+
+//[WORD1]の？
+#FIXEDLENGTH(9,0)
+#JMP($314CD)
+[WORD1]'s?<END>
+
+//[WORD2]を 冷やしちゃ ダメなの[NYA]！
+#FIXEDLENGTH(32,0)
+#JMP($31642)
+Don't let your [WORD2] get cold, [NYA]!<END>
+
+//自分に あった マクラが 大事なんだって〜
+#FIXEDLENGTH(39,0)
+#JMP($31724)
+A pillow that fits you is important, they say～<END>
+
+//血圧ってのを はかっとくと イイらしい[NYA]〜
+#FIXEDLENGTH(41,0)
+#JMP($3186C)
+Measuring blood pressure is good, [NYA]～<END>
+
+//はげしい [WORD1]を した時 たおれちゃうんだって〜！[LR]
+#FIXEDLENGTH(49,0)
+#JMP($318C6)
+You can collapse after a hard [WORD1], they say～![LR]<END>
+
+//カゼ ひきにくく なるんだって！
+#FIXEDLENGTH(30,0)
+#JMP($319E3)
+You get fewer colds, they say!<END>
+
+//冷たい [WORD1]？
+#FIXEDLENGTH(14,0)
+#JMP($31A06)
+Cold [WORD1]?<END>
+
+//[WORD0]に？
+#FIXEDLENGTH(9,0)
+#JMP($31A16)
+To [WORD0]?<END>
+
+//ちゃんと しまって おかないと[NYA]！
+#FIXEDLENGTH(33,0)
+#JMP($31B29)
+You have to put it away properly, [NYA]!<END>
+
+//戸じまりは ちゃんと しないと[NYA]！
+#FIXEDLENGTH(33,0)
+#JMP($31C41)
+You have to lock up properly, [NYA]!<END>
+
+//[WORD2]が [WORD1]を 持ってっちゃうかも しれない[NYA]〜
+#FIXEDLENGTH(48,0)
+#JMP($31C8E)
+[WORD2] might take [WORD1] away, [NYA]～<END>
+
+//[WORD2]が キライな人って、どんな 人のコト？
+#FIXEDLENGTH(41,0)
+#JMP($31D78)
+What kind of people does [WORD2] dislike?<END>
+
+//夜道は 気を つけないと[NYA]〜
+#FIXEDLENGTH(27,0)
+#JMP($31E08)
+Be careful on night streets, [NYA]～<END>
+
+//[WORD1]を グリグリ すると、キモチ いいらしい[NYA]〜
+#FIXEDLENGTH(47,0)
+#JMP($31FB2)
+Rubbing [WORD1] feels good, I hear, [NYA]～<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($31FE3)
+[WORD1]?<END>
+
+//ムリして 眠ろうとしても なかなか 眠れないの[NYA]〜
+#FIXEDLENGTH(48,0)
+#JMP($32061)
+Forcing sleep doesn't work, [NYA]～<END>
+
+//のんびり [WORD0]でも すれば…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($320DA)
+Relax with some [WORD0] or something…[LR]<END>
+
+//[WORD1]を ペタペタ ぬって…
+#FIXEDLENGTH(25,0)
+#JMP($32183)
+Pat on some [WORD1]…<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($3219E)
+[WORD1]?<END>
+
+//そしたら [WORD0]の 毛穴に つまった 汚れが 取れるんだって〜
+#FIXEDLENGTH(56,0)
+#JMP($321E0)
+It clears dirt from your [WORD0] pores, they say～<END>
+
+//[WORD0]の？
+#FIXEDLENGTH(9,0)
+#JMP($3221A)
+[WORD0]'s?<END>
+
+//[WORD1] しちゃうのは 火事の元 なの[NYA]…
+#FIXEDLENGTH(37,0)
+#JMP($322F2)
+[WORD1]ing is a cause of fires, [NYA]…<END>
+
+//[VAR0]よう日だ[NYA]〜
+#FIXEDLENGTH(16,0)
+#JMP($323C8)
+It's [VAR0]day, [NYA]～<END>
+
+//[VAR0]曜日だね
+#FIXEDLENGTH(11,0)
+#JMP($323DA)
+It's [VAR0]day, huh<END>
+
+//忘れずに [WORD1]しないと…
+#FIXEDLENGTH(24,0)
+#JMP($323F4)
+I must remember to [WORD1]…<END>
+
+//[WORD2]は どんな人と 遊んだりする？
+#FIXEDLENGTH(33,0)
+#JMP($324F4)
+What kind of people does [WORD2] play with?<END>
+
+//って言うのか[NYA]〜？
+#FIXEDLENGTH(19,0)
+#JMP($325ED)
+Is that what they call it, [NYA]～?<END>
+
+//大切に しまうんだよね〜
+#FIXEDLENGTH(23,0)
+#JMP($3274B)
+You put it away carefully, right～<END>
+
+//コロコロ 転がすと 楽しいの[NYA]〜
+#FIXEDLENGTH(31,0)
+#JMP($327C2)
+Rolling it around is fun, [NYA]～<END>
+
+//夜 寝る前に するとね〜[LR]いいコト 聞いたの[NYA]！
+#FIXEDLENGTH(45,0)
+#JMP($329E4)
+Do it before bed～ Good tip, [NYA]!<END>
+
+//つるつるの ピカピカの [WORD1]に なるの[NYA]！[LR]
+#FIXEDLENGTH(42,0)
+#JMP($32A8E)
+It becomes a smooth, shiny [WORD1], [NYA]![LR]<END>
+
+//ゆっくりと する方が イイんだって！
+#FIXEDLENGTH(34,0)
+#JMP($32B4A)
+Slowly is better, they say!<END>
+
+//[VAR1]なので！
+#FIXEDLENGTH(11,0)
+#JMP($32C76)
+Because it's [VAR1]!<END>
+
+//[VAR2]に 行きたい[NYA]〜
+#FIXEDLENGTH(19,0)
+#JMP($32C9A)
+I want to go to [VAR2], [NYA]～<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($32E0E)
+[WORD0]?<END>
+
+//[WORD2]が よくしてる 好きなコト おしえて〜
+#FIXEDLENGTH(40,0)
+#JMP($32E85)
+Tell me something [WORD2] often does for fun～<END>
+
+//やっぱ 近所めいわくか[NYA]…？
+#FIXEDLENGTH(28,0)
+#JMP($32EFE)
+Would that bother the neighbors, [NYA]…?<END>
+
+//[WORD3]、なんか 疲れてない？
+#FIXEDLENGTH(26,0)
+#JMP($330C5)
+[WORD3], aren't you tired?<END>
+
+//[WORD2]が 使ってるモノ って どんなのが あるの〜
+#FIXEDLENGTH(45,0)
+#JMP($331AA)
+What things does [WORD2] use～?<END>
+
+//サイズの 合ったモノを えらばないと ダメなの[NYA]！
+#FIXEDLENGTH(48,0)
+#JMP($33236)
+You have to pick one that fits your size, [NYA]!<END>
+
+//[WORD0]が 痛くなっちゃうの[NYA]〜
+#FIXEDLENGTH(29,0)
+#JMP($33327)
+My [WORD0] starts to hurt, [NYA]～<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($33346)
+Your [WORD0]?<END>
+
+//ついつい 指を入れちゃうよね〜
+#FIXEDLENGTH(29,0)
+#JMP($33421)
+You can't help sticking your finger in, right～<END>
+
+//すごく 便利だよね〜？
+#FIXEDLENGTH(21,0)
+#JMP($33616)
+It's super convenient, right～?<END>
+
+//ちゃんと サイズを 測らないと[NYA]〜
+#FIXEDLENGTH(33,0)
+#JMP($337A1)
+You have to measure the size properly, [NYA]～<END>
+
+//[WORD1]の？
+#FIXEDLENGTH(9,0)
+#JMP($337C4)
+[WORD1]'s?<END>
+
+//サイズの 合わない [WORD1]を 身に付けてると〜[LR]
+#FIXEDLENGTH(43,0)
+#JMP($337DC)
+If you wear [WORD1] that doesn't fit～[LR]<END>
+
+//おでかけ しちゃった…
+#FIXEDLENGTH(21,0)
+#JMP($338A2)
+I went out…<END>
+
+//身に付けて おでかけ しちゃった〜
+#FIXEDLENGTH(32,0)
+#JMP($339BF)
+I wore it and went out～<END>
+
+//値札を つけたままの [WORD0]を 身に付けて 外出したコトが ある
+#FIXEDLENGTH(58,0)
+#JMP($33A45)
+I've gone out wearing [WORD0] with the price tag still on<END>
+
+//おでかけ したんだけど…
+#FIXEDLENGTH(23,0)
+#JMP($33B98)
+I went out, but…<END>
+
+//大きな アナが 開いてたの[NYA]〜
+#FIXEDLENGTH(29,0)
+#JMP($33BD7)
+There was a big hole, [NYA]～<END>
+
+//[WORD4]まで おでかけ したんだけど〜
+#FIXEDLENGTH(33,0)
+#JMP($33D53)
+I went all the way to [WORD4], but～<END>
+
+//[WORD1]で？
+#FIXEDLENGTH(9,0)
+#JMP($33D76)
+At [WORD1]?<END>
+
+//[WORD4]へ？
+#FIXEDLENGTH(9,0)
+#JMP($33D81)
+To [WORD4]?<END>
+
+//何でも イイから [WORD2]の 大好きなモノ おしえて〜
+#FIXEDLENGTH(47,0)
+#JMP($33E3F)
+Tell me anything [WORD2] loves～<END>
+
+//ねんれいより 若く 見えるよね？
+#FIXEDLENGTH(30,0)
+#JMP($33EB5)
+You look younger than your age, right?<END>
+
+//[WORD1]を 大好きでいるから 若さを保っていられる
+#FIXEDLENGTH(45,0)
+#JMP($33F47)
+I stay young because I love [WORD1]<END>
+
+//[WORD2]が よく見る テレビ番組 おしえて〜
+#FIXEDLENGTH(38,0)
+#JMP($33FF9)
+Tell me a TV show [WORD2] often watches～<END>
+
+//って 言う人に かぎって…
+#FIXEDLENGTH(24,0)
+#JMP($340BA)
+It's always the ones who say that…<END>
+
+//って 気分に なる[NYA]！
+#FIXEDLENGTH(21,0)
+#JMP($3427C)
+That's the feeling you get, [NYA]!<END>
+
+//にゃんと？
+#FIXEDLENGTH(10,0)
+#JMP($3430F)
+What the meow?<END>
+
+//[WORD0]して あげた時[NYA]！
+#FIXEDLENGTH(23,0)
+#JMP($34412)
+When I did [WORD0] for them, [NYA]!<END>
+
+//[WORD0]かぁ
+#FIXEDLENGTH(9,0)
+#JMP($3442B)
+[WORD0], huh<END>
+
+//いけないコトか[NYA]？
+#FIXEDLENGTH(19,0)
+#JMP($344E3)
+Is that a no-no, [NYA]?<END>
+
+//人の [WORD0]を見て 欲しくなっても ガマンする
+#FIXEDLENGTH(42,0)
+#JMP($34585)
+I hold back even when I see someone's [WORD0] and want it<END>
+
+//人の [WORD0]を見ると すぐに 欲しくなる
+#FIXEDLENGTH(36,0)
+#JMP($34619)
+I want it right away when I see someone's [WORD0]<END>
+
+//[WORD1]には 何が あうか[NYA]？
+#FIXEDLENGTH(26,0)
+#JMP($346A3)
+What goes well with [WORD1], [NYA]?<END>
+
+//[WORD1]に ポケットが いっぱい あったら 便利だよね〜
+#FIXEDLENGTH(49,0)
+#JMP($3481E)
+It's handy if [WORD1] has lots of pockets, right～<END>
+
+//[WORD1]に？
+#FIXEDLENGTH(9,0)
+#JMP($34851)
+On [WORD1]?<END>
+
+//そろそろ [VAR2]物の [WORD1]が ほしい[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($34983)
+I want a [VAR2] [WORD1] soon, [NYA]～<END>
+
+//[VAR2]物の？
+#FIXEDLENGTH(9,0)
+#JMP($349A9)
+[VAR2] items?<END>
+
+//もう 冬物の [WORD1]だと〜[LR]
+#FIXEDLENGTH(24,0)
+#JMP($349FA)
+If it's a winter [WORD1] already～[LR]<END>
+
+//[WORD1]の 厚さぐらい あったら 太りすぎだって〜
+#FIXEDLENGTH(44,0)
+#JMP($34C0B)
+Thick as [WORD1] means too fat, they say～<END>
+
+//[WORD0]が？
+#FIXEDLENGTH(9,0)
+#JMP($34C39)
+[WORD0]?<END>
+
+//[WORD1]の厚さ？
+#FIXEDLENGTH(13,0)
+#JMP($34C44)
+Thickness of [WORD1]?<END>
+
+//[WORD2]の 身近にいる人 おしえて？
+#FIXEDLENGTH(31,0)
+#JMP($34DCA)
+Tell me someone close to [WORD2]?<END>
+
+//[WORD2]の 好きな お洋服って なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($34E25)
+What clothes does [WORD2] like?<END>
+
+//[WORD4]を買いに [WORD5]に 行ってみたん だけど…
+#FIXEDLENGTH(43,0)
+#JMP($34E96)
+I went to [WORD5] to buy [WORD4], but…<END>
+
+//[WORD2]の 好きな お洋服って なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($35009)
+What clothes does [WORD2] like?<END>
+
+//ちょっと 恥ずかしい[NYA]…
+#FIXEDLENGTH(24,0)
+#JMP($350A7)
+That's a little embarrassing, [NYA]…<END>
+
+//転んだら [WORD3] 丸見えだよ？
+#FIXEDLENGTH(27,0)
+#JMP($3510F)
+If you fall, [WORD3] will be on full display, you know?<END>
+
+//いっしょに おせんたく したら ダメなの[NYA]！
+#FIXEDLENGTH(42,0)
+#JMP($3525C)
+You can't wash them together, [NYA]!<END>
+
+//[VAR4]と白の？
+#FIXEDLENGTH(11,0)
+#JMP($35288)
+[VAR4] and white?<END>
+
+//[WORD2]は せんたくモノ ためてる？
+#FIXEDLENGTH(31,0)
+#JMP($353B5)
+Is [WORD2] saving up laundry?<END>
+
+//ついつい おしいれ いっぱいに 
+#FIXEDLENGTH(29,0)
+#JMP($35496)
+I can't help filling the closet with <END>
+
+//今は もう ちがうの[NYA]〜
+#FIXEDLENGTH(23,0)
+#JMP($35584)
+It's different now, [NYA]～<END>
+
+//ティッシュを 広げて 見ちゃうよね〜？
+#FIXEDLENGTH(36,0)
+#JMP($356D0)
+You open up the tissue and look, right～?<END>
+
+//鼻を かんだら 必ず ティッシュを 広げて見る
+#FIXEDLENGTH(42,0)
+#JMP($35752)
+After blowing my nose I always open the tissue and look<END>
+
+//なんだか ラッキーな １日に 
+#FIXEDLENGTH(27,0)
+#JMP($3584B)
+It somehow turns into a lucky day <END>
+
+//海の中で おしっこしたコトある？
+#FIXEDLENGTH(31,0)
+#JMP($358CE)
+Have you ever peed in the ocean?<END>
+
+//海の中で おしっこしたコトがある
+#FIXEDLENGTH(31,0)
+#JMP($35902)
+I've peed in the ocean<END>
+
+//テレビの通信販売で…[LR] 
+#FIXEDLENGTH(22,0)
+#JMP($35A42)
+On a TV shopping show…[LR]<END>
+
+//[WORD1]産の [WORD0] 詰め合わせ
+#FIXEDLENGTH(26,0)
+#JMP($35A6E)
+[WORD0] assortment from [WORD1]<END>
+
+//80年代 レトロ調 [WORD0]
+#FIXEDLENGTH(21,0)
+#JMP($35A99)
+80s retro-style [WORD0]<END>

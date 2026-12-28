@@ -1,0 +1,16 @@
+// Last two string-table leftovers
+
+//人間
+#FIXEDLENGTH(4,0)
+#JMP($91062)
+Humans<END>
+
+//$_WORD派遣
+#FIXEDLENGTH(10,0)
+#JMP($95A3C)
+$_WORD dispatch<END>
+
+//個 覚えたんだ
+#FIXEDLENGTH(13,0)
+#JMP($10C77)
+ words known<END>

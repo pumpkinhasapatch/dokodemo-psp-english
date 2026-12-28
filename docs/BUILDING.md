@@ -43,8 +43,8 @@ It is safe to run twice: it always starts from the original files, never from it
 | Option | Effect |
 |--------|--------|
 | `--word-max N` | Typed-word limit, 8 to 16. Default 16 (the original game: 8). |
-| `--no-base` | Leave out the optional base layers `patches/pool_base*` (only present with the translation files). |
-| `--no-base-long` | Leave out only `patches/pool_base_long`. |
+| `--no-base` | Leave out both machine-translated base layers (untranslated Japanese remains where only they cover it). |
+| `--no-base-long` | Leave out only the base layer that makes `NEKO.KSC` larger. |
 | `--no-dic` | Do not touch `NEKO.DIC`. |
 | `--hooks` | Old long-text method with two `BOOT.BIN` handlers. Do not combine with the IME patch. |
 | `--build DIR`, `--extract DIR` | Use other folders than `build/` and `extract/`. |
@@ -66,7 +66,7 @@ Starting other programs goes through one helper, `scripts/run_tool.py`. It runs 
 
 ```
 python3 scripts/check_patches.py patches/*.txt --summary
-python3 scripts/check_patches.py --pool patches/pool/*.txt --summary
+python3 scripts/check_patches.py --pool patches/pool/*.txt patches/pool_base*/*.txt --summary
 ```
 
 The first checks Atlas files (length overflow, overlap, dropped `[WORDn]` codes). `--pool` is for files used by `pool_build.py`, where long text is expected and only the other checks apply.

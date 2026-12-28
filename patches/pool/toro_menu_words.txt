@@ -1,0 +1,1117 @@
+// Toro's word-category and choice menus in the string table (0x97439-0x982FF).
+// Draft machine translation, unreviewed. Entries marked done by the developer (the starred ones) are left alone.
+
+//この前
+#FIXEDLENGTH(6,0)
+#JMP($97439)
+Lately<END>
+
+//さっき
+#FIXEDLENGTH(6,0)
+#JMP($97440)
+Earlier<END>
+
+//ちょっと前
+#FIXEDLENGTH(10,0)
+#JMP($97447)
+A bit ago<END>
+
+//昨日
+#FIXEDLENGTH(4,0)
+#JMP($97452)
+Yesterday<END>
+
+//２、３日前
+#FIXEDLENGTH(10,0)
+#JMP($97457)
+A few days ago<END>
+
+//ダサい
+#FIXEDLENGTH(6,0)
+#JMP($97462)
+Lame<END>
+
+//つまんナイ
+#FIXEDLENGTH(10,0)
+#JMP($97469)
+Boring<END>
+
+//ハズカシイ
+#FIXEDLENGTH(10,0)
+#JMP($97474)
+Embarrassing<END>
+
+//サムい
+#FIXEDLENGTH(6,0)
+#JMP($9747F)
+Cringe<END>
+
+//ロマンチック
+#FIXEDLENGTH(12,0)
+#JMP($97486)
+Romantic<END>
+
+//おとめチック
+#FIXEDLENGTH(12,0)
+#JMP($97493)
+Girly<END>
+
+//ステキ
+#FIXEDLENGTH(6,0)
+#JMP($974A0)
+Lovely<END>
+
+//ス・テ・キ
+#FIXEDLENGTH(10,0)
+#JMP($974A7)
+Lo-ve-ly<END>
+
+//キュート
+#FIXEDLENGTH(8,0)
+#JMP($974B2)
+Cute<END>
+
+//ラブリー
+#FIXEDLENGTH(8,0)
+#JMP($974BB)
+Lovable<END>
+
+//胸キュン
+#FIXEDLENGTH(8,0)
+#JMP($974C4)
+Swoony<END>
+
+//ドリーミー
+#FIXEDLENGTH(10,0)
+#JMP($974CD)
+Dreamy<END>
+
+//ウットリ
+#FIXEDLENGTH(8,0)
+#JMP($974D8)
+Smitten<END>
+
+//イヤ〜ン
+#FIXEDLENGTH(8,0)
+#JMP($974E1)
+Eww<END>
+
+//げんなり
+#FIXEDLENGTH(8,0)
+#JMP($974EA)
+Bummed<END>
+
+//ギャフン
+#FIXEDLENGTH(8,0)
+#JMP($974F3)
+Gah<END>
+
+//とっても
+#FIXEDLENGTH(8,0)
+#JMP($974FC)
+Very<END>
+
+//すっごく
+#FIXEDLENGTH(8,0)
+#JMP($97505)
+Super<END>
+
+//しぬほど
+#FIXEDLENGTH(8,0)
+#JMP($9750E)
+Insanely<END>
+
+//むっちゃ
+#FIXEDLENGTH(8,0)
+#JMP($97517)
+Crazy<END>
+
+//超
+#FIXEDLENGTH(2,0)
+#JMP($97520)
+Uber<END>
+
+//まったく もう〜ってぐらい
+#FIXEDLENGTH(25,0)
+#JMP($97523)
+Like, seriously～<END>
+
+//男ロボット
+#FIXEDLENGTH(10,0)
+#JMP($97588)
+Male robot<END>
+
+//女ロボット
+#FIXEDLENGTH(10,0)
+#JMP($97593)
+Girl robot<END>
+
+//めいし交換した 人の名前
+#FIXEDLENGTH(23,0)
+#JMP($9759E)
+Card swap contact<END>
+
+//ご紹介で会った 人の名前
+#FIXEDLENGTH(23,0)
+#JMP($975B6)
+Introduced person<END>
+
+//人の名前
+#FIXEDLENGTH(8,0)
+#JMP($975E1)
+Name<END>
+
+//人をあらわすコトバ
+#FIXEDLENGTH(18,0)
+#JMP($975EA)
+Words for people<END>
+
+//男の人の お仕事
+#FIXEDLENGTH(15,0)
+#JMP($975FD)
+Men's jobs<END>
+
+//女の人の お仕事
+#FIXEDLENGTH(15,0)
+#JMP($9760D)
+Women's jobs<END>
+
+//お仕事
+#FIXEDLENGTH(6,0)
+#JMP($9761D)
+Jobs<END>
+
+//男の人への ほめコトバ
+#FIXEDLENGTH(21,0)
+#JMP($97624)
+Praise for men<END>
+
+//女の人への ほめコトバ
+#FIXEDLENGTH(21,0)
+#JMP($9763A)
+Praise for women<END>
+
+//ほめコトバ
+#FIXEDLENGTH(10,0)
+#JMP($97650)
+Praise<END>
+
+//男の人への けなしコトバ
+#FIXEDLENGTH(23,0)
+#JMP($9765B)
+Insults for men<END>
+
+//女の人への けなしコトバ
+#FIXEDLENGTH(23,0)
+#JMP($97673)
+Insults for women<END>
+
+//けなしコトバ
+#FIXEDLENGTH(12,0)
+#JMP($9768B)
+Insults<END>
+
+//1人でするコト
+#FIXEDLENGTH(13,0)
+#JMP($976A1)
+Doing solo<END>
+
+//2人でするコト
+#FIXEDLENGTH(13,0)
+#JMP($976AF)
+Doing as two<END>
+
+//グループでするコト
+#FIXEDLENGTH(18,0)
+#JMP($976BD)
+Group activities<END>
+
+//スポーツ
+#FIXEDLENGTH(8,0)
+#JMP($976D0)
+Sports<END>
+
+//しなきゃイケナイコト
+#FIXEDLENGTH(20,0)
+#JMP($976D9)
+Must-dos<END>
+
+//しちゃイケナイコト
+#FIXEDLENGTH(18,0)
+#JMP($976EE)
+Don'ts<END>
+
+//人にするコト
+#FIXEDLENGTH(12,0)
+#JMP($97701)
+To others<END>
+
+//技
+#FIXEDLENGTH(2,0)
+#JMP($9770E)
+Move<END>
+
+//人にしたり されたりするコト
+#FIXEDLENGTH(27,0)
+#JMP($97711)
+Doing and being done to<END>
+
+//人にされるコト
+#FIXEDLENGTH(14,0)
+#JMP($9772D)
+Done to you<END>
+
+//人に しなきゃイケナイコト
+#FIXEDLENGTH(25,0)
+#JMP($9773C)
+Must do to others<END>
+
+//人に しちゃイケナイコト
+#FIXEDLENGTH(23,0)
+#JMP($97756)
+Mustn't do to others<END>
+
+//が住んでる場所
+#FIXEDLENGTH(14,0)
+#JMP($97779)
+Residence<END>
+
+//食べ物屋さん
+#FIXEDLENGTH(12,0)
+#JMP($97788)
+Restaurants<END>
+
+//ブランド屋さん
+#FIXEDLENGTH(14,0)
+#JMP($97795)
+Brand shops<END>
+
+//地名
+#FIXEDLENGTH(4,0)
+#JMP($977A4)
+Area<END>
+
+//外国
+#FIXEDLENGTH(4,0)
+#JMP($977A9)
+Abroad<END>
+
+//イベント
+#FIXEDLENGTH(8,0)
+#JMP($977AE)
+Events<END>
+
+//スポーツチーム
+#FIXEDLENGTH(14,0)
+#JMP($977B7)
+Sports teams<END>
+
+//団体
+#FIXEDLENGTH(4,0)
+#JMP($977C6)
+Org<END>
+
+//食べモノ
+#FIXEDLENGTH(8,0)
+#JMP($977CB)
+Food<END>
+
+//動物
+#FIXEDLENGTH(4,0)
+#JMP($977E5)
+Animal<END>
+
+//植物
+#FIXEDLENGTH(4,0)
+#JMP($977EA)
+Plant<END>
+
+//曲名
+#FIXEDLENGTH(4,0)
+#JMP($97801)
+Song<END>
+
+//映画
+#FIXEDLENGTH(4,0)
+#JMP($9780F)
+Film<END>
+
+//ネット
+#FIXEDLENGTH(6,0)
+#JMP($97814)
+Net<END>
+
+//アニメ
+#FIXEDLENGTH(6,0)
+#JMP($9781B)
+Anime<END>
+
+//ドラマ
+#FIXEDLENGTH(6,0)
+#JMP($97822)
+Drama<END>
+
+//バラエティー
+#FIXEDLENGTH(12,0)
+#JMP($97829)
+Variety<END>
+
+//テレビ
+#FIXEDLENGTH(6,0)
+#JMP($97836)
+TV<END>
+
+//マンガ
+#FIXEDLENGTH(6,0)
+#JMP($97846)
+Manga<END>
+
+//雑誌
+#FIXEDLENGTH(4,0)
+#JMP($9784D)
+Magazine<END>
+
+//本
+#FIXEDLENGTH(2,0)
+#JMP($97852)
+Book<END>
+
+//使うモノ
+#FIXEDLENGTH(8,0)
+#JMP($97855)
+Tools<END>
+
+//身に付けるモノ
+#FIXEDLENGTH(14,0)
+#JMP($9785E)
+Wearables<END>
+
+//電気で動くモノ
+#FIXEDLENGTH(14,0)
+#JMP($9786D)
+Electronics<END>
+
+//はじまりのあいさつ
+#FIXEDLENGTH(18,0)
+#JMP($97883)
+Opening greetings<END>
+
+//おわりのあいさつ
+#FIXEDLENGTH(16,0)
+#JMP($97896)
+Parting greeting<END>
+
+//おやすみのあいさつ
+#FIXEDLENGTH(18,0)
+#JMP($978BA)
+Goodnight greeting<END>
+
+//あいさつ
+#FIXEDLENGTH(8,0)
+#JMP($978CD)
+Greeting<END>
+
+//ギャグ
+#FIXEDLENGTH(6,0)
+#JMP($978D6)
+Gag<END>
+
+//座右の銘
+#FIXEDLENGTH(8,0)
+#JMP($978DD)
+Motto<END>
+
+//飲みモノ
+#FIXEDLENGTH(8,0)
+#JMP($978E6)
+Drinks<END>
+
+//乗りモノ
+#FIXEDLENGTH(8,0)
+#JMP($978EF)
+Vehicles<END>
+
+//病気
+#FIXEDLENGTH(4,0)
+#JMP($97901)
+Illness<END>
+
+//元気がいちばん
+#FIXEDLENGTH(14,0)
+#JMP($97918)
+Health is best<END>
+
+//いいコトある予感
+#FIXEDLENGTH(16,0)
+#JMP($97927)
+Feels like luck<END>
+
+//愛って何だろう？
+#FIXEDLENGTH(16,0)
+#JMP($97947)
+What is love?<END>
+
+//ポケピ
+#FIXEDLENGTH(6,0)
+#JMP($979AC)
+Pokepi<END>
+
+//ネコ
+#FIXEDLENGTH(4,0)
+#JMP($979B3)
+Cat<END>
+
+//ウサギ
+#FIXEDLENGTH(6,0)
+#JMP($979B8)
+Rabbit<END>
+
+//イヌ
+#FIXEDLENGTH(4,0)
+#JMP($979BF)
+Dog<END>
+
+//カエル
+#FIXEDLENGTH(6,0)
+#JMP($979C4)
+Frog<END>
+
+//でこピン
+#FIXEDLENGTH(8,0)
+#JMP($979CB)
+Flick<END>
+
+//なでなで
+#FIXEDLENGTH(8,0)
+#JMP($979D4)
+Pat pat<END>
+
+//受け継いだ？
+#FIXEDLENGTH(12,0)
+#JMP($97A83)
+Carried on?<END>
+
+//そっか…
+#FIXEDLENGTH(8,0)
+#JMP($97A90)
+I see…<END>
+
+//残してったんだ
+#FIXEDLENGTH(14,0)
+#JMP($97A99)
+Left behind<END>
+
+//そのとおり
+#FIXEDLENGTH(10,0)
+#JMP($97B0D)
+Exactly<END>
+
+//そうです
+#FIXEDLENGTH(8,0)
+#JMP($97B18)
+Yes<END>
+
+//読み方ちがうよ…
+#FIXEDLENGTH(16,0)
+#JMP($97B21)
+Wrong reading…<END>
+
+//今すぐ なおす
+#FIXEDLENGTH(13,0)
+#JMP($97B32)
+Fix now<END>
+
+//あとで なおす
+#FIXEDLENGTH(13,0)
+#JMP($97B40)
+Fix later<END>
+
+//ねこ
+#FIXEDLENGTH(4,0)
+#JMP($97B4E)
+Cat<END>
+
+//猫
+#FIXEDLENGTH(2,0)
+#JMP($97B53)
+Cat<END>
+
+//職業
+#FIXEDLENGTH(4,0)
+#JMP($97B91)
+Job<END>
+
+//人をあらわす
+#FIXEDLENGTH(12,0)
+#JMP($97BA1)
+Person words<END>
+
+//ふつうにする
+#FIXEDLENGTH(12,0)
+#JMP($97BAE)
+Do normally<END>
+
+//しなきゃイケナイ
+#FIXEDLENGTH(16,0)
+#JMP($97BBB)
+Must do<END>
+
+//しちゃイケナイ
+#FIXEDLENGTH(14,0)
+#JMP($97BCC)
+Must not do<END>
+
+//ひとりでする
+#FIXEDLENGTH(12,0)
+#JMP($97BDB)
+Do alone<END>
+
+//ふたりでする
+#FIXEDLENGTH(12,0)
+#JMP($97BE8)
+Do as a pair<END>
+
+//グループでする
+#FIXEDLENGTH(14,0)
+#JMP($97BF5)
+Do as group<END>
+
+//人にする方
+#FIXEDLENGTH(10,0)
+#JMP($97C04)
+Doing to<END>
+
+//人にされる方
+#FIXEDLENGTH(12,0)
+#JMP($97C0F)
+Done to<END>
+
+//両方
+#FIXEDLENGTH(4,0)
+#JMP($97C1C)
+Both<END>
+
+//されなきゃイケナイ
+#FIXEDLENGTH(18,0)
+#JMP($97C21)
+Must be done<END>
+
+//されちゃイケナイ
+#FIXEDLENGTH(16,0)
+#JMP($97C34)
+Mustn't be done<END>
+
+//どれでもない
+#FIXEDLENGTH(12,0)
+#JMP($97C45)
+None<END>
+
+//したり されたり
+#FIXEDLENGTH(15,0)
+#JMP($97C52)
+Do and be done<END>
+
+//人には しない
+#FIXEDLENGTH(13,0)
+#JMP($97C62)
+Not to people<END>
+
+//会社名
+#FIXEDLENGTH(6,0)
+#JMP($97C70)
+Company<END>
+
+//その他の団体
+#FIXEDLENGTH(12,0)
+#JMP($97C77)
+Other groups<END>
+
+//飲食店
+#FIXEDLENGTH(6,0)
+#JMP($97C84)
+Eatery<END>
+
+//ブランド店
+#FIXEDLENGTH(10,0)
+#JMP($97C8B)
+Brand shop<END>
+
+//ほかの店
+#FIXEDLENGTH(8,0)
+#JMP($97C96)
+Shop<END>
+
+//団体名
+#FIXEDLENGTH(6,0)
+#JMP($97C9F)
+Group<END>
+
+//それ以外の本
+#FIXEDLENGTH(12,0)
+#JMP($97CB4)
+Other books<END>
+
+//ふつうに使う
+#FIXEDLENGTH(12,0)
+#JMP($97CC1)
+Normal use<END>
+
+//電気で動く
+#FIXEDLENGTH(10,0)
+#JMP($97CCE)
+Electric<END>
+
+//はじまりの
+#FIXEDLENGTH(10,0)
+#JMP($97CE8)
+Opening<END>
+
+//おわりの
+#FIXEDLENGTH(8,0)
+#JMP($97CF3)
+Closing<END>
+
+//朝の
+#FIXEDLENGTH(4,0)
+#JMP($97CFC)
+Morning<END>
+
+//夜の
+#FIXEDLENGTH(4,0)
+#JMP($97D01)
+Night<END>
+
+//男の仕事
+#FIXEDLENGTH(8,0)
+#JMP($97D06)
+Men's job<END>
+
+//女の仕事
+#FIXEDLENGTH(8,0)
+#JMP($97D0F)
+Women's job<END>
+
+//どっちも
+#FIXEDLENGTH(8,0)
+#JMP($97D18)
+Either<END>
+
+//男のコト
+#FIXEDLENGTH(8,0)
+#JMP($97D21)
+Male<END>
+
+//女のコト
+#FIXEDLENGTH(8,0)
+#JMP($97D2A)
+Female<END>
+
+//男のロボット
+#FIXEDLENGTH(12,0)
+#JMP($97D33)
+Male robot<END>
+
+//女のロボット
+#FIXEDLENGTH(12,0)
+#JMP($97D40)
+Female robot<END>
+
+//ロボットに性別ないぞ
+#FIXEDLENGTH(20,0)
+#JMP($97D4D)
+Robots lack gender<END>
+
+//関係ある
+#FIXEDLENGTH(8,0)
+#JMP($97D9E)
+Related<END>
+
+//関係ない
+#FIXEDLENGTH(8,0)
+#JMP($97DA7)
+Unrelated<END>
+
+//好きでもキライでもない
+#FIXEDLENGTH(22,0)
+#JMP($97DB0)
+Neither like nor hate<END>
+
+//じゃあ、別のを…
+#FIXEDLENGTH(16,0)
+#JMP($97DE7)
+Then another…<END>
+
+//じゃあ、もういいや
+#FIXEDLENGTH(18,0)
+#JMP($97DF8)
+Never mind then<END>
+
+//そっか大変だ
+#FIXEDLENGTH(12,0)
+#JMP($97E0B)
+That's rough<END>
+
+//どうしたの？
+#FIXEDLENGTH(12,0)
+#JMP($97E18)
+What is it?<END>
+
+//うわ〜 そりゃ大変だ
+#FIXEDLENGTH(19,0)
+#JMP($97E25)
+Wow, that's rough<END>
+
+//ふーん…
+#FIXEDLENGTH(8,0)
+#JMP($97E39)
+Hmm…<END>
+
+//怖いよ〜
+#FIXEDLENGTH(8,0)
+#JMP($97E42)
+Scary～<END>
+
+//全然
+#FIXEDLENGTH(4,0)
+#JMP($97E4B)
+Not<END>
+
+//だまされたね
+#FIXEDLENGTH(12,0)
+#JMP($97E50)
+Fooled!<END>
+
+//そんなコトない
+#FIXEDLENGTH(14,0)
+#JMP($97E5D)
+Not at all<END>
+
+//わっはっは！
+#FIXEDLENGTH(12,0)
+#JMP($97E6C)
+Ha ha ha!<END>
+
+//だまされてないよ
+#FIXEDLENGTH(16,0)
+#JMP($97E79)
+Not fooled<END>
+
+//気が付きなよ…
+#FIXEDLENGTH(14,0)
+#JMP($97E8A)
+Wake up…<END>
+
+//ジーンと しちゃう
+#FIXEDLENGTH(17,0)
+#JMP($97EC2)
+Touching<END>
+
+//切ない
+#FIXEDLENGTH(6,0)
+#JMP($97ED4)
+Sad<END>
+
+//めいわく
+#FIXEDLENGTH(8,0)
+#JMP($97EDB)
+Annoying<END>
+
+//ツライ
+#FIXEDLENGTH(6,0)
+#JMP($97EE4)
+Tough<END>
+
+//ムカツク
+#FIXEDLENGTH(8,0)
+#JMP($97EEB)
+Angering<END>
+
+//カッコいい
+#FIXEDLENGTH(10,0)
+#JMP($97EF4)
+Cool<END>
+
+//キモチいい
+#FIXEDLENGTH(10,0)
+#JMP($97EFF)
+Feels good<END>
+
+//体にいい
+#FIXEDLENGTH(8,0)
+#JMP($97F0A)
+Healthy<END>
+
+//世の中のためになる
+#FIXEDLENGTH(18,0)
+#JMP($97F13)
+Useful<END>
+
+//オトナっぽい
+#FIXEDLENGTH(12,0)
+#JMP($97F26)
+Mature<END>
+
+//強い
+#FIXEDLENGTH(4,0)
+#JMP($97F33)
+Strong<END>
+
+//大きい
+#FIXEDLENGTH(6,0)
+#JMP($97F38)
+Big<END>
+
+//大切
+#FIXEDLENGTH(4,0)
+#JMP($97F3F)
+Dear<END>
+
+//遊びにカンケーある
+#FIXEDLENGTH(18,0)
+#JMP($97F57)
+About play<END>
+
+//仕事にカンケーある
+#FIXEDLENGTH(18,0)
+#JMP($97F6A)
+About work<END>
+
+//エッチっぽい
+#FIXEDLENGTH(12,0)
+#JMP($97F7D)
+Naughty<END>
+
+//クセに なっちゃう
+#FIXEDLENGTH(17,0)
+#JMP($97F8A)
+Habit-forming<END>
+
+//キレイ
+#FIXEDLENGTH(6,0)
+#JMP($97F9C)
+Pretty<END>
+
+//カワイイ
+#FIXEDLENGTH(8,0)
+#JMP($97FA3)
+Cute<END>
+
+//ゴージャス
+#FIXEDLENGTH(10,0)
+#JMP($97FAC)
+Gorgeous<END>
+
+//カッコ悪い
+#FIXEDLENGTH(10,0)
+#JMP($980A6)
+Uncool<END>
+
+//キモチ悪い
+#FIXEDLENGTH(10,0)
+#JMP($980B1)
+Icky<END>
+
+//体によくない
+#FIXEDLENGTH(12,0)
+#JMP($980BC)
+Unhealthy<END>
+
+//ためにならない
+#FIXEDLENGTH(14,0)
+#JMP($980C9)
+Useless<END>
+
+//コドモっぽい
+#FIXEDLENGTH(12,0)
+#JMP($980D8)
+Childish<END>
+
+//よわい
+#FIXEDLENGTH(6,0)
+#JMP($980E5)
+Weak<END>
+
+//小さい
+#FIXEDLENGTH(6,0)
+#JMP($980EC)
+Small<END>
+
+//すごく好き
+#FIXEDLENGTH(10,0)
+#JMP($980F3)
+Love it<END>
+
+//ちょっと好き
+#FIXEDLENGTH(12,0)
+#JMP($980FE)
+Like it<END>
+
+//少しだけ好き
+#FIXEDLENGTH(12,0)
+#JMP($9810B)
+Kinda like<END>
+
+//実はライバル！
+#FIXEDLENGTH(14,0)
+#JMP($9812E)
+A rival!<END>
+
+//ノーコメント
+#FIXEDLENGTH(12,0)
+#JMP($9813D)
+No comment<END>
+
+//ダンナさま
+#FIXEDLENGTH(10,0)
+#JMP($9814A)
+Husband<END>
+
+//奥さま
+#FIXEDLENGTH(6,0)
+#JMP($98155)
+Wife<END>
+
+//前に会ってる人
+#FIXEDLENGTH(14,0)
+#JMP($98169)
+Met before<END>
+
+//聞いていいよ
+#FIXEDLENGTH(12,0)
+#JMP($98178)
+Ask away<END>
+
+//もう聞かないで…
+#FIXEDLENGTH(16,0)
+#JMP($98185)
+Don't ask more…<END>
+
+//質問
+#FIXEDLENGTH(4,0)
+#JMP($98196)
+Ask<END>
+
+//聞きたいコト
+#FIXEDLENGTH(12,0)
+#JMP($9819B)
+Question<END>
+
+//へぇ
+#FIXEDLENGTH(4,0)
+#JMP($981B1)
+Oh<END>
+
+//電話番号？
+#FIXEDLENGTH(10,0)
+#JMP($981B6)
+Phone no.?<END>
+
+//おしえて？
+#FIXEDLENGTH(10,0)
+#JMP($981C1)
+Tell me?<END>
+
+//わかった
+#FIXEDLENGTH(8,0)
+#JMP($981CC)
+Got it<END>
+
+//秘密だね
+#FIXEDLENGTH(8,0)
+#JMP($981D5)
+Secret<END>
+
+//ねぇねぇ…
+#FIXEDLENGTH(10,0)
+#JMP($981DE)
+Hey hey…<END>
+
+//あのね、あのね…
+#FIXEDLENGTH(16,0)
+#JMP($981E9)
+You know…<END>
+
+//えっと、えっと…
+#FIXEDLENGTH(16,0)
+#JMP($981FA)
+Um, um…<END>
+
+//何？
+#FIXEDLENGTH(4,0)
+#JMP($9820B)
+What?<END>
+
+//知ってる
+#FIXEDLENGTH(8,0)
+#JMP($98210)
+I know<END>
+
+//知らない
+#FIXEDLENGTH(8,0)
+#JMP($98219)
+Don't know<END>
+
+//胸キュンじゃない
+#FIXEDLENGTH(16,0)
+#JMP($98222)
+Not swoony<END>
+
+//いらない
+#FIXEDLENGTH(8,0)
+#JMP($98233)
+No thanks<END>
+
+//どう
+#FIXEDLENGTH(4,0)
+#JMP($9823C)
+How<END>
+
+//ダメダメ
+#FIXEDLENGTH(8,0)
+#JMP($98248)
+No way<END>
+
+//まかせた
+#FIXEDLENGTH(8,0)
+#JMP($98251)
+Over to you<END>
+
+//やっぱヤメ
+#FIXEDLENGTH(10,0)
+#JMP($9825A)
+Never mind<END>
+
+//自由に入力する
+#FIXEDLENGTH(14,0)
+#JMP($9826F)
+Free entry<END>
+
+//ほにゃらら
+#FIXEDLENGTH(10,0)
+#JMP($9828C)
+Blah blah<END>
+
+//もう おしえた
+#FIXEDLENGTH(13,0)
+#JMP($982A0)
+Already told<END>
+
+//有名人
+#FIXEDLENGTH(6,0)
+#JMP($982AE)
+Celebrity<END>
+
+//エッチなモノ
+#FIXEDLENGTH(12,0)
+#JMP($982B5)
+Naughty things<END>
+
+//ポケピクーイズ
+#FIXEDLENGTH(14,0)
+#JMP($982C2)
+Pokepi quiz<END>
+
+//10月
+#FIXEDLENGTH(4,0)
+#JMP($982F5)
+Oct<END>

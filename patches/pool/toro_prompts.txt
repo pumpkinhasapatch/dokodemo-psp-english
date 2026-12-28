@@ -1,0 +1,1042 @@
+// Prompts that fit the original length
+// Toro's 'teach me a word' prompts and choices (script command 0x8E). Draft machine translation, unreviewed.
+
+//片思いの人
+#FIXEDLENGTH(10,0)
+#JMP($AEAC)
+My crush<END>
+
+//何も聞かないで
+#FIXEDLENGTH(14,0)
+#JMP($CDFC)
+Don't ask me<END>
+
+//もどる
+#FIXEDLENGTH(6,0)
+#JMP($CE95)
+Back<END>
+
+//やっぱヤメ
+#FIXEDLENGTH(10,0)
+#JMP($CE9D)
+Never mind<END>
+
+//もどる
+#FIXEDLENGTH(6,0)
+#JMP($D017)
+Back<END>
+
+//やっぱヤメ
+#FIXEDLENGTH(10,0)
+#JMP($D01F)
+Never mind<END>
+
+//やっぱ ヤメ
+#FIXEDLENGTH(11,0)
+#JMP($D094)
+Never mind<END>
+
+//やっぱ ヤメ
+#FIXEDLENGTH(11,0)
+#JMP($D0D1)
+Never mind<END>
+
+//やっぱ ヤメ
+#FIXEDLENGTH(11,0)
+#JMP($D70D)
+Never mind<END>
+
+//やっぱ ヤメ
+#FIXEDLENGTH(11,0)
+#JMP($D759)
+Never mind<END>
+
+//また会ったね
+#FIXEDLENGTH(12,0)
+#JMP($1011F)
+We met again<END>
+
+//何を してあげたら よろこんで くれる？
+#FIXEDLENGTH(37,0)
+#JMP($13F21)
+What can I do to make you happy?<END>
+
+//はじめての デートの 相手は だぁれ？
+#FIXEDLENGTH(35,0)
+#JMP($1412B)
+Who was your first date with?<END>
+
+//初恋の相手 って だぁれ？
+#FIXEDLENGTH(24,0)
+#JMP($1434D)
+Who was your first love?<END>
+
+//失恋の お相手は 誰なの〜？
+#FIXEDLENGTH(26,0)
+#JMP($14B6B)
+Who broke your heart～?<END>
+
+//つきあいたい人の 名前なの〜？
+#FIXEDLENGTH(29,0)
+#JMP($14FDF)
+Who do you want to date～?<END>
+
+//さいきん 買ったモノ おしえて？
+#FIXEDLENGTH(30,0)
+#JMP($153DB)
+What did you buy lately?<END>
+
+//買う予定のモノ おしえて？
+#FIXEDLENGTH(25,0)
+#JMP($155F8)
+What do you plan to buy?<END>
+
+//なんか 買いに 行きたいモノ おしえて？
+#FIXEDLENGTH(37,0)
+#JMP($157D5)
+What do you want to go buy?<END>
+
+//ひとりぼっちで さみしい時って 何してる？
+#FIXEDLENGTH(40,0)
+#JMP($163CF)
+What do you do when you're lonely?<END>
+
+//落ちこんだ時には 何を してもらいたい？
+#FIXEDLENGTH(38,0)
+#JMP($166AD)
+What do you want when you're down?<END>
+
+//あこがれの 職業って なにか[NYA]
+#FIXEDLENGTH(31,0)
+#JMP($168EC)
+What's your dream job, [NYA]?<END>
+
+//ほめコトバ なにか おしえて〜？
+#FIXEDLENGTH(30,0)
+#JMP($180C5)
+Teach me a word of praise～?<END>
+
+//けなしコトバ なにか おしえて〜？
+#FIXEDLENGTH(32,0)
+#JMP($18223)
+Teach me an insult～?<END>
+
+//最近 流行ってるモノって なぁに？
+#FIXEDLENGTH(32,0)
+#JMP($1866B)
+What's popular lately?<END>
+
+//感動したモノって なぁに？
+#FIXEDLENGTH(25,0)
+#JMP($18962)
+What moved you?<END>
+
+//おでかけする時に 持ち歩いてるモノ なぁに？
+#FIXEDLENGTH(42,0)
+#JMP($18E8D)
+What do you carry when you go out?<END>
+
+//やらなきゃ ならないコトって なぁに？
+#FIXEDLENGTH(36,0)
+#JMP($198F8)
+What do you have to do?<END>
+
+//今 どこに いるの？
+#FIXEDLENGTH(18,0)
+#JMP($19EFD)
+Where are you now?<END>
+
+//疲れている時に してほしいコトって なぁに？
+#FIXEDLENGTH(42,0)
+#JMP($1A0ED)
+What do you want when you're tired?<END>
+
+//なかなか ヤメられないコトって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($1A364)
+What can't you quit?<END>
+
+//どんな お洋服 着たら イイか[NYA]
+#FIXEDLENGTH(30,0)
+#JMP($1AA09)
+What should I wear, [NYA]?<END>
+
+//とびっきりの おシャレって どんな服？
+#FIXEDLENGTH(36,0)
+#JMP($1AE21)
+What's the best fancy outfit?<END>
+
+//お引越し するなら どこに 住みたい？
+#FIXEDLENGTH(35,0)
+#JMP($1B150)
+Where would you like to move?<END>
+
+//恋人同士の 「こんにちは」の あいさつ おしえて？
+#FIXEDLENGTH(47,0)
+#JMP($1BCC2)
+Teach me a lovers' "hello"?<END>
+
+//恋人同士の 「さようなら」の あいさつ おしえて？
+#FIXEDLENGTH(47,0)
+#JMP($1BE62)
+Teach me a lovers' "goodbye"?<END>
+
+//買って 後悔したモノって なぁに？
+#FIXEDLENGTH(32,0)
+#JMP($1C49A)
+What did you regret buying?<END>
+
+//毎日やっても あきないコトって どんなコト？
+#FIXEDLENGTH(42,0)
+#JMP($1D924)
+What never gets old every day?<END>
+
+//やりたくないコトって なぁに？
+#FIXEDLENGTH(29,0)
+#JMP($1DD5F)
+What don't you want to do?<END>
+
+//しなきゃ いけないコト、って どんなコト？
+#FIXEDLENGTH(40,0)
+#JMP($21349)
+What is something you must do?<END>
+
+//元気に なるには 何を すれば イイのか[NYA]
+#FIXEDLENGTH(41,0)
+#JMP($221CF)
+What should I do to cheer up, [NYA]?<END>
+
+//今の季節は 何が おいしいのか[NYA]
+#FIXEDLENGTH(33,0)
+#JMP($22A38)
+What's tasty this season, [NYA]?<END>
+
+//どこか 遠くの場所、おしえて〜？
+#FIXEDLENGTH(31,0)
+#JMP($22BBF)
+Tell me a faraway place～?<END>
+
+//恋愛するなら どんな人が 相手だと イイ？
+#FIXEDLENGTH(39,0)
+#JMP($22DB3)
+Who would be good to date?<END>
+
+//おいしいモノが 食べられる お店、おしえて〜
+#FIXEDLENGTH(42,0)
+#JMP($2356D)
+Tell me a place with tasty food～<END>
+
+//どんなモノを 食べると 太っちゃうのか[NYA]
+#FIXEDLENGTH(41,0)
+#JMP($23EBD)
+What foods make you fat, [NYA]?<END>
+
+//どんなモノを 食べると 太っちゃうのか[NYA]
+#FIXEDLENGTH(41,0)
+#JMP($23FF6)
+What foods make you fat, [NYA]?<END>
+
+//体を きたえるなら、どの辺を きたえるのが イイと思う？
+#FIXEDLENGTH(53,0)
+#JMP($24053)
+If you worked out, which part should you train?<END>
+
+//するのが 大好きで 毎日 してるコトって なんかある？
+#FIXEDLENGTH(50,0)
+#JMP($2497D)
+Anything you love and do every day?<END>
+
+//高級で めったに 食べられないモノって どんなの？
+#FIXEDLENGTH(47,0)
+#JMP($24DAB)
+What fancy food rarely gets eaten?<END>
+
+//お値段が高い 食べモノって どんなの？
+#FIXEDLENGTH(36,0)
+#JMP($24EB5)
+What pricey foods are there?<END>
+
+//旅行で 行ってみたい 場所って どこか[NYA]
+#FIXEDLENGTH(40,0)
+#JMP($255E7)
+Where would you like to travel, [NYA]?<END>
+
+//おみやげ って どんなモノを 買えば イイのか[NYA]
+#FIXEDLENGTH(47,0)
+#JMP($25643)
+What souvenirs should I buy, [NYA]?<END>
+
+//お買い物 するなら、どんなお店が イイのか[NYA]
+#FIXEDLENGTH(45,0)
+#JMP($2578F)
+What shop is good for shopping, [NYA]?<END>
+
+//お値段が高い、ゴージャスなモノ って なにか[NYA]
+#FIXEDLENGTH(47,0)
+#JMP($257F0)
+What's a pricey, gorgeous thing, [NYA]?<END>
+
+//お値段が高い、ゴージャスなモノ って なにか[NYA]
+#FIXEDLENGTH(47,0)
+#JMP($25A3F)
+What's a pricey, gorgeous thing, [NYA]?<END>
+
+//お値段が高い、ゴージャスなモノ って なにか[NYA]
+#FIXEDLENGTH(47,0)
+#JMP($25B8C)
+What's a pricey, gorgeous thing, [NYA]?<END>
+
+//体にいいコト、って どんなコトを すれば イイのか[NYA]
+#FIXEDLENGTH(52,0)
+#JMP($2626B)
+What's good for your body, [NYA]?<END>
+
+//いっしょに お泊りするなら、誰といっしょが イイ？
+#FIXEDLENGTH(48,0)
+#JMP($264E5)
+Who would you stay over with?<END>
+
+//時間が たつのも 忘れちゃうのは、何をしてる時？
+#FIXEDLENGTH(46,0)
+#JMP($26864)
+When do you lose track of time?<END>
+
+//するのが むずかしいコト、って なにか[NYA]
+#FIXEDLENGTH(41,0)
+#JMP($26AD8)
+What's hard to do, [NYA]?<END>
+
+//よく いっしょに 遊んでる おともだち、って だぁれ？
+#FIXEDLENGTH(50,0)
+#JMP($26DFA)
+Who do you often play with?<END>
+
+//今、して欲しいコトって、なんかある？
+#FIXEDLENGTH(36,0)
+#JMP($27702)
+Anything you want done now?<END>
+
+//ちがうよ
+#FIXEDLENGTH(8,0)
+#JMP($27DEC)
+No way<END>
+
+//時間が たつのも忘れちゃう、のは何を してる時？
+#FIXEDLENGTH(46,0)
+#JMP($280A6)
+When do you lose track of time?<END>
+
+//なんか してほしいコト なぁい？
+#FIXEDLENGTH(30,0)
+#JMP($2820B)
+Anything you want me to do?<END>
+
+//卒業旅行、って どんな所に 行くの？
+#FIXEDLENGTH(34,0)
+#JMP($29179)
+Where do you go for a grad trip?<END>
+
+//お値段が高い、ゴージャスなモノ って なにか[NYA]
+#FIXEDLENGTH(47,0)
+#JMP($2A277)
+What's a pricey, gorgeous thing, [NYA]?<END>
+
+//どこか 遊びに 行くなら どこがイイ？
+#FIXEDLENGTH(35,0)
+#JMP($2AD36)
+Where's good to go play?<END>
+
+//自分では あんまり 料理しない
+#FIXEDLENGTH(28,0)
+#JMP($2B369)
+I don't cook for myself much<END>
+
+//今、どんな テレビ番組が おもしろいの？
+#FIXEDLENGTH(38,0)
+#JMP($2B4B0)
+What TV shows are fun now?<END>
+
+//お気に入りの 持ち物 って、なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($2BD67)
+What's your favorite belonging?<END>
+
+//宝物みたいなモノ、なんか 持ってる？
+#FIXEDLENGTH(35,0)
+#JMP($2C3FD)
+Do you have a treasure?<END>
+
+//いつも 持ち歩いてるモノ って なぁに？
+#FIXEDLENGTH(37,0)
+#JMP($2C5A5)
+What do you always carry?<END>
+
+//ためになる本 って どんな本？
+#FIXEDLENGTH(28,0)
+#JMP($2C78C)
+What's a useful book?<END>
+
+//今 いちばん 会ってみたい人 って、どんな人？
+#FIXEDLENGTH(43,0)
+#JMP($2D75F)
+Who do you most want to meet?<END>
+
+//今 いちばん 会ってみたい人 って、どんな人？
+#FIXEDLENGTH(43,0)
+#JMP($2D924)
+Who do you most want to meet?<END>
+
+//今 いちばん 会ってみたい人 って、どんな人？
+#FIXEDLENGTH(43,0)
+#JMP($2DA7C)
+Who do you most want to meet?<END>
+
+//毎日 使うような 大切なモノ って なぁに？
+#FIXEDLENGTH(40,0)
+#JMP($2E955)
+What important thing do you use daily?<END>
+
+//お買い物 だったら ドコの お店が おすすめ？
+#FIXEDLENGTH(42,0)
+#JMP($2E9BC)
+Which shop do you recommend?<END>
+
+//すぐに 部屋が 散らかって しょうがない
+#FIXEDLENGTH(37,0)
+#JMP($300E8)
+My room gets messy so fast<END>
+
+//とっても 疲れる するコト、って どんなコト？
+#FIXEDLENGTH(43,0)
+#JMP($317E3)
+What's something very tiring?<END>
+
+//大事に しているモノって、なんかある？
+#FIXEDLENGTH(37,0)
+#JMP($31A76)
+Anything you treasure?<END>
+
+//大事に しているモノって、なんかある？
+#FIXEDLENGTH(37,0)
+#JMP($31BB3)
+Anything you treasure?<END>
+
+//なんか 体を 動かすコト おしえて〜
+#FIXEDLENGTH(33,0)
+#JMP($32ACC)
+Tell me a way to move～<END>
+
+//自動販売機の つりせん口を 見ると つい 指を入れちゃう
+#FIXEDLENGTH(52,0)
+#JMP($334B6)
+I always check the vending machine change slot<END>
+
+//今 なんか 買いたいモノ って ある？
+#FIXEDLENGTH(34,0)
+#JMP($33582)
+Anything you want to buy now?<END>
+
+//なんか 食べたいモノ ある？
+#FIXEDLENGTH(26,0)
+#JMP($34656)
+Anything you want to eat?<END>
+
+//洗濯物を ついつい ためちゃって 困ってる
+#FIXEDLENGTH(39,0)
+#JMP($3543F)
+I let laundry pile up, it's a pain<END>
+
+//どんな本を 読んだら イイか[NYA]
+#FIXEDLENGTH(31,0)
+#JMP($35DF3)
+What book should I read, [NYA]?<END>
+
+//今、してみたいコトって なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($36658)
+What do you want to try now?<END>
+
+//なんか 本を 読むなら どんな本が おすすめ？
+#FIXEDLENGTH(42,0)
+#JMP($36C4E)
+What book would you recommend?<END>
+
+//生きていくために しなけりゃ ならないコト って なぁに？
+#FIXEDLENGTH(54,0)
+#JMP($376E8)
+What must you do to live?<END>
+
+//どんな お仕事してる人が 好き？
+#FIXEDLENGTH(30,0)
+#JMP($38401)
+Who with what job do you like?<END>
+
+//恋人同士が するコト って なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($39113)
+What do lovers do?<END>
+
+//お部屋に かざったら カワイイもの って なにか[NYA]
+#FIXEDLENGTH(49,0)
+#JMP($397EA)
+What's cute to decorate a room, [NYA]?<END>
+
+//たまに 行くような 場所って どこか ある？
+#FIXEDLENGTH(40,0)
+#JMP($3A8AE)
+Anywhere you go once in a while?<END>
+
+//たまに 食べるような ゴージャスな 食べモノって どんなの？
+#FIXEDLENGTH(56,0)
+#JMP($3AA3A)
+What gorgeous food do you eat sometimes?<END>
+
+//なんか してもらいたいコト ある？
+#FIXEDLENGTH(32,0)
+#JMP($3AC08)
+Anything you want done?<END>
+
+//とびっきりの おシャレって 何を 身に付ければ イイのか[NYA]
+#FIXEDLENGTH(57,0)
+#JMP($3AE93)
+What should I wear to look best, [NYA]?<END>
+
+//お休みの日とか 遊びに 行きたい場所 って どこ？
+#FIXEDLENGTH(46,0)
+#JMP($3B0BF)
+Where do you want to go on days off?<END>
+
+//何でも イイから 好きなモノ おしえて〜？
+#FIXEDLENGTH(39,0)
+#JMP($3BAC8)
+Tell me something you like～?<END>
+
+//やったら 怒られるような 悪いコトって なぁに？
+#FIXEDLENGTH(45,0)
+#JMP($3BE4E)
+What bad thing gets you scolded?<END>
+
+//体に いいコト って どんなコト？
+#FIXEDLENGTH(31,0)
+#JMP($3E2DD)
+What's good for your body?<END>
+
+//今 やりたいコト って なぁに？
+#FIXEDLENGTH(29,0)
+#JMP($40488)
+What do you want to do now?<END>
+
+//おトモダチに 会った時の ごあいさつ おしえて〜
+#FIXEDLENGTH(45,0)
+#JMP($411B4)
+Teach me a greeting for friends～<END>
+
+//しちゃいけないコト おしえて〜
+#FIXEDLENGTH(29,0)
+#JMP($41401)
+Tell me what not to do～<END>
+
+//旅行に 行くなら どこがイイ？
+#FIXEDLENGTH(28,0)
+#JMP($41CA7)
+Where's good to travel?<END>
+
+//旅行に 行くなら どこが イイか[NYA]
+#FIXEDLENGTH(34,0)
+#JMP($42097)
+Where's good to travel, [NYA]?<END>
+
+//旅行に 行くなら どこが イイか[NYA]
+#FIXEDLENGTH(34,0)
+#JMP($42231)
+Where's good to travel, [NYA]?<END>
+
+//何でも イイから 大好きなモノ おしえて〜
+#FIXEDLENGTH(39,0)
+#JMP($424E3)
+Tell me something you love～<END>
+
+//お仕事とか…[LF]人を あらわすコトバ って どんなのが あるの？
+#FIXEDLENGTH(57,0)
+#JMP($42F02)
+Jobs and so[LR]on… What[LR]words[LR]describe[LR]people?<END>
+
+//なんか 食べたいモノある？
+#FIXEDLENGTH(25,0)
+#JMP($4331B)
+Anything you want to eat?<END>
+
+//なんか 食べたいモノ ある？
+#FIXEDLENGTH(26,0)
+#JMP($434D9)
+Anything you want to eat?<END>
+
+//なんか 食べたいモノ ある？
+#FIXEDLENGTH(26,0)
+#JMP($436AF)
+Anything you want to eat?<END>
+
+//旅行に 行くなら どこが イイか[NYA]
+#FIXEDLENGTH(34,0)
+#JMP($43D1E)
+Where's good to travel, [NYA]?<END>
+
+//旅行に 行くなら どこに 行きたい？
+#FIXEDLENGTH(33,0)
+#JMP($4496E)
+Where do you want to travel?<END>
+
+//旅行に 行くなら どこに 行きたい？
+#FIXEDLENGTH(33,0)
+#JMP($44AD8)
+Where do you want to travel?<END>
+
+//旅行に 行くなら どこが イイか[NYA]
+#FIXEDLENGTH(34,0)
+#JMP($44FF3)
+Where's good to travel, [NYA]?<END>
+
+//旅行に 行くなら どこが イイか[NYA]
+#FIXEDLENGTH(34,0)
+#JMP($45339)
+Where's good to travel, [NYA]?<END>
+
+//どんな本を 読んだら イイか[NYA]
+#FIXEDLENGTH(31,0)
+#JMP($45509)
+What book should I read, [NYA]?<END>
+
+//しちゃイケナイ 悪いコト、って なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($492BF)
+What bad thing mustn't be done?<END>
+
+//どんな本を 読んだら イイか[NYA]
+#FIXEDLENGTH(31,0)
+#JMP($4A63F)
+What book should I read, [NYA]?<END>
+
+//世の中には どんな 職業が あるの？
+#FIXEDLENGTH(33,0)
+#JMP($4B942)
+What kinds of jobs are there?<END>
+
+//どこか 地名を おしえて〜？
+#FIXEDLENGTH(26,0)
+#JMP($4B999)
+Tell me a place name～?<END>
+
+//今 なんか してみたいコト ある？
+#FIXEDLENGTH(31,0)
+#JMP($4BDBB)
+Anything you want to try now?<END>
+
+//世の中には どんな 職業が あるの？
+#FIXEDLENGTH(33,0)
+#JMP($4BF78)
+What kinds of jobs are there?<END>
+
+//何でも イイから コトバ おしえて〜
+#FIXEDLENGTH(33,0)
+#JMP($4C678)
+Teach me any word～<END>
+
+//どこか 地名を おしえて〜？
+#FIXEDLENGTH(26,0)
+#JMP($4C7C9)
+Tell me a place name～?<END>
+
+//どこか 地名を おしえて〜？
+#FIXEDLENGTH(26,0)
+#JMP($4C8EB)
+Tell me a place name～?<END>
+
+//なんか 体の一部 おしえて〜？
+#FIXEDLENGTH(28,0)
+#JMP($4D466)
+Tell me a body part～?<END>
+
+//この辺の 地名って なんて 言うの？
+#FIXEDLENGTH(33,0)
+#JMP($4E6E9)
+What are place names around here?<END>
+
+//なんか 人を あらわすコトバ おしえて〜
+#FIXEDLENGTH(37,0)
+#JMP($4F707)
+Tell me a word for a person～<END>
+
+//どこか 地名を おしえて〜？
+#FIXEDLENGTH(26,0)
+#JMP($50144)
+Tell me a place name～?<END>
+
+//なんか 人を あらわすコトバ おしえて〜
+#FIXEDLENGTH(37,0)
+#JMP($50461)
+Tell me a word for a person～<END>
+
+//今 やりたいコト って なぁに？
+#FIXEDLENGTH(29,0)
+#JMP($50C65)
+What do you want to do now?<END>
+
+//世の中には どんな 職業が あるの？
+#FIXEDLENGTH(33,0)
+#JMP($512A5)
+What kinds of jobs are there?<END>
+
+//世の中には どんな 職業が あるの？
+#FIXEDLENGTH(33,0)
+#JMP($5139C)
+What kinds of jobs are there?<END>
+
+//旅行に 行くなら どこに 行きたい？
+#FIXEDLENGTH(33,0)
+#JMP($5159C)
+Where do you want to travel?<END>
+
+//どこか 地名を おしえて〜？
+#FIXEDLENGTH(26,0)
+#JMP($5180A)
+Tell me a place name～?<END>
+
+//ために なる本 って どんな本？
+#FIXEDLENGTH(29,0)
+#JMP($52089)
+What's a helpful book?<END>
+
+//座右の銘 って どんな コトバ？
+#FIXEDLENGTH(29,0)
+#JMP($52459)
+What's your motto?<END>
+
+//世の中にある お仕事とか…[LF]人を あらわすコトバ おしえて〜？
+#FIXEDLENGTH(58,0)
+#JMP($526E4)
+Jobs and so[LR]on… Tell me a[LR]word for a[LR]person～?<END>
+
+//なんか して欲しいコト ない？
+#FIXEDLENGTH(28,0)
+#JMP($529FD)
+Anything you want done?<END>
+
+//やっちゃ ダメなコト って なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($535CA)
+What mustn't you do?<END>
+
+//やってみたいコト、って なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($5375D)
+What do you want to try?<END>
+
+//するのが ツライ、って どんなコト？
+#FIXEDLENGTH(34,0)
+#JMP($538E6)
+What's hard to do?<END>
+
+//どこか 地名か 国名、おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($5404A)
+Tell me a place or country～<END>
+
+//旅行で 行くなら どこがイイ？
+#FIXEDLENGTH(28,0)
+#JMP($541C3)
+Where's good to travel?<END>
+
+//どこか 地名か 国名、おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($54347)
+Tell me a place or country～<END>
+
+//どこか 地名か 国名、おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($54535)
+Tell me a place or country～<END>
+
+//どこか 地名か 国名、おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($54690)
+Tell me a place or country～<END>
+
+//どこか 地名か 国名、おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($54831)
+Tell me a place or country～<END>
+
+//どこか 地名か 国名、おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($54975)
+Tell me a place or country～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($54EAE)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($54FF0)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($55906)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($55AA9)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($55CB8)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($55F11)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($5817A)
+Tell me someone's name～<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($59D5C)
+Tell me someone's name～<END>
+
+//なんか してほしいコト ある？
+#FIXEDLENGTH(28,0)
+#JMP($5B1E4)
+Anything you want done?<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($5BCE6)
+Tell me someone's name～<END>
+
+//今 すごく したいコト って なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($5D53B)
+What do you really want to do?<END>
+
+//今 すごく したいコト って なぁに？
+#FIXEDLENGTH(34,0)
+#JMP($5D620)
+What do you really want to do?<END>
+
+//何度も 何度も してるコト、って どんなコト？
+#FIXEDLENGTH(43,0)
+#JMP($5D730)
+What do you do again and again?<END>
+
+//今 なんか してほしいコト ない？
+#FIXEDLENGTH(31,0)
+#JMP($5E74E)
+Anything you want done now?<END>
+
+//今 なんか してほしいコト ない？
+#FIXEDLENGTH(31,0)
+#JMP($5E8CD)
+Anything you want done now?<END>
+
+//買って良かった、ってモノ なんか ある？
+#FIXEDLENGTH(38,0)
+#JMP($5E9EC)
+Anything you're glad you bought?<END>
+
+//悪い人、って どんな 人のコト？
+#FIXEDLENGTH(30,0)
+#JMP($5F104)
+What kind of person is bad?<END>
+
+//今 なんか 欲しいモノない？
+#FIXEDLENGTH(26,0)
+#JMP($5FC5F)
+Anything you want now?<END>
+
+//旅行に 行くなら どこが おすすめ？
+#FIXEDLENGTH(33,0)
+#JMP($6183C)
+Where do you recommend traveling?<END>
+
+//やらなきゃ イケナイので がんばって してるコト って なぁに？
+#FIXEDLENGTH(59,0)
+#JMP($63217)
+What are you doing your best at because you must?<END>
+
+//何でもいいから 恋愛に カンケーあるモノ おしえて〜
+#FIXEDLENGTH(49,0)
+#JMP($6351D)
+Tell me anything about love～<END>
+
+//今 やってみたいコト って なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($63BBF)
+What do you want to try now?<END>
+
+//ひとりで するコト って なぁに？
+#FIXEDLENGTH(31,0)
+#JMP($65974)
+What do you do alone?<END>
+
+//飲みモノと 言えば どんなのが あるの？
+#FIXEDLENGTH(37,0)
+#JMP($65FD6)
+What drinks are there?<END>
+
+//何でも いいから エッチだと思うモノ おしえて〜？
+#FIXEDLENGTH(47,0)
+#JMP($66730)
+Tell me anything you find naughty～?<END>
+
+//されたら キモチの いいコトって なぁに？
+#FIXEDLENGTH(39,0)
+#JMP($67B86)
+What feels good when done to you?<END>
+
+//されたら キモチのいいコトって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($67E5E)
+What feels good when done to you?<END>
+
+//なんか 飲みモノ おしえて〜
+#FIXEDLENGTH(26,0)
+#JMP($684C0)
+Tell me a drink～<END>
+
+//どこか 有名な場所 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($685E6)
+Tell me a famous place～<END>
+
+//なんか 飲みモノ おしえて〜
+#FIXEDLENGTH(26,0)
+#JMP($68991)
+Tell me a drink～<END>
+
+//どこか 食べ物屋さん おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($689DF)
+Tell me a place to eat～<END>
+
+//されたら キモチのいいコト って なぁに？
+#FIXEDLENGTH(39,0)
+#JMP($68B07)
+What feels good when done to you?<END>
+
+//赤くてヒラヒラ？
+#FIXEDLENGTH(16,0)
+#JMP($6972C)
+Red and frilly?<END>
+
+//今 いちばん したいコトって なぁに？
+#FIXEDLENGTH(35,0)
+#JMP($69A22)
+What do you most want to do?<END>
+
+//だれか 人のお名前 おしえて〜
+#FIXEDLENGTH(28,0)
+#JMP($69B83)
+Tell me someone's name～<END>
+
+//この辺の地名 って なぁに？
+#FIXEDLENGTH(26,0)
+#JMP($6ADC9)
+What are place names here?<END>
+
+//愛してる人に してあげたい コトって なぁに？
+#FIXEDLENGTH(43,0)
+#JMP($6B8A2)
+What do you want to do for a loved one?<END>
+
+//愛してる人に してもらいたい コトって なぁに？
+#FIXEDLENGTH(45,0)
+#JMP($6B905)
+What do you want a loved one to do?<END>
+
+//なんか してほしいコトない？
+#FIXEDLENGTH(27,0)
+#JMP($71159)
+Anything you want done?<END>
+
+//目上の人って だぁれ？
+#FIXEDLENGTH(21,0)
+#JMP($7130B)
+Who are your seniors?<END>
+
+//目上の人って だぁれ？
+#FIXEDLENGTH(21,0)
+#JMP($716BB)
+Who are your seniors?<END>
+
+//やらなきゃ イケナイ 大切なコト って なぁに？
+#FIXEDLENGTH(44,0)
+#JMP($71DDE)
+What important thing must you do?<END>
+
+//いつも いっしょに いるような…[LF]そんな おトモダチ おしえて〜
+#FIXEDLENGTH(59,0)
+#JMP($7281D)
+A friend[LR]you're always[LR]with… Tell me[LR]about them～<END>
+
+//よく見る テレビ番組 おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($73707)
+Tell me a TV show you watch～<END>
+
+//どこか 食べ物屋さん おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($73A7B)
+Tell me a place to eat～<END>
+
+//どこか 食べ物屋さん おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($73C20)
+Tell me a place to eat～<END>
+
+//どこか 食べ物屋さん おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($73D8D)
+Tell me a place to eat～<END>
+
+//どこか ステキなお店 おしえて〜
+#FIXEDLENGTH(30,0)
+#JMP($73F04)
+Tell me a nice shop～<END>
+
+//なんでも いいから 人を あらわすコトバ おしえて〜？
+#FIXEDLENGTH(50,0)
+#JMP($761C5)
+Tell me any word for a person～?<END>
+
+//何度も 何度も やりたく なっちゃうコトって なぁに？
+#FIXEDLENGTH(50,0)
+#JMP($7714A)
+What do you want to do again and again?<END>
+
+//どこか 地名を おしえて〜
+#FIXEDLENGTH(24,0)
+#JMP($77C5F)
+Tell me a place name～<END>
+
+//いつ？
+#FIXEDLENGTH(6,0)
+#JMP($7C288)
+When?<END>
+
+//へぇ〜
+#FIXEDLENGTH(6,0)
+#JMP($7F44E)
+Oh～<END>
+
+//夏バテの時に 食べたり 飲んだりする モノって なぁに？
+#FIXEDLENGTH(52,0)
+#JMP($80ACE)
+What do you eat or drink with summer fatigue?<END>

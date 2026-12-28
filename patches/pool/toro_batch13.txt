@@ -1,0 +1,1097 @@
+// Batch 13 of lines the dev's extractor missed
+// Draft machine translation, unreviewed.
+
+//[WORD3]されそうに なった[NYA]…
+#FIXEDLENGTH(27,0)
+#JMP($686B1)
+I almost got [WORD3]ed, [NYA]…<END>
+
+//ヒョイと 持ち上げられちゃった[NYA]〜
+#FIXEDLENGTH(34,0)
+#JMP($687C0)
+I got lifted up in a flash, [NYA]～<END>
+
+//[WORD2]を？
+#FIXEDLENGTH(9,0)
+#JMP($687E4)
+[WORD2]?<END>
+
+//愛のない [WORD2]は ダメだと思う[NYA]…
+#FIXEDLENGTH(34,0)
+#JMP($688AB)
+I think [WORD2] without love is bad, [NYA]…<END>
+
+//[WORD1]を かけられた[NYA]〜
+#FIXEDLENGTH(23,0)
+#JMP($68A65)
+I got [WORD1] put on me, [NYA]～<END>
+
+//[WORD1]を？
+#FIXEDLENGTH(9,0)
+#JMP($68A7E)
+[WORD1]?<END>
+
+//やさしく [WORD1]してほしいよね！
+#FIXEDLENGTH(30,0)
+#JMP($68BBB)
+I want it [WORD1]ed gently, right!<END>
+
+//はげしく [WORD1]されるのは 好みじゃない
+#FIXEDLENGTH(37,0)
+#JMP($68C3A)
+I don't like being [WORD1]ed roughly<END>
+
+//はげしく [WORD1]される方がイイ
+#FIXEDLENGTH(28,0)
+#JMP($68CE0)
+I prefer being [WORD1]ed roughly<END>
+
+//[WORD1]も 大きいって ホント？
+#FIXEDLENGTH(27,0)
+#JMP($68D53)
+Is it true [WORD1] is big too?<END>
+
+//[WORD2]が よくするコトって なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($68E54)
+What does [WORD2] often do?<END>
+
+//[WORD2]の 身近にいる人 おしえて〜
+#FIXEDLENGTH(31,0)
+#JMP($68EB1)
+Tell me someone close to [WORD2]～<END>
+
+//[WORD1]が上手そうだよね〜
+#FIXEDLENGTH(23,0)
+#JMP($68F2E)
+You seem good at [WORD1], right～<END>
+
+//[WORD5]は関係ないよ
+#FIXEDLENGTH(17,0)
+#JMP($68F4B)
+[WORD5] doesn't matter<END>
+
+//こっそり のぞいてく人が いるの[NYA]！
+#FIXEDLENGTH(35,0)
+#JMP($69049)
+Someone sneaks a peek, [NYA]!<END>
+
+//[WORD0]の？
+#FIXEDLENGTH(9,0)
+#JMP($6906E)
+Of [WORD0]?<END>
+
+//[WORD2]が キライな人って どんな人？
+#FIXEDLENGTH(33,0)
+#JMP($690D0)
+What kind of person does [WORD2] dislike?<END>
+
+//窓から こっそり のぞいてく人が いるの[NYA]！
+#FIXEDLENGTH(42,0)
+#JMP($6915D)
+Someone sneaks a peek through the window, [NYA]!<END>
+
+//[WORD3]を？
+#FIXEDLENGTH(9,0)
+#JMP($69189)
+[WORD3]?<END>
+
+//こっそり [WORD3]を さわってく人が いるの[NYA]！
+#FIXEDLENGTH(43,0)
+#JMP($69298)
+Someone sneaks a touch of [WORD3], [NYA]!<END>
+
+//[WORD3]を？
+#FIXEDLENGTH(9,0)
+#JMP($692C5)
+[WORD3]?<END>
+
+//[WORD2]が よく行くお店 って なんてお店？
+#FIXEDLENGTH(38,0)
+#JMP($69379)
+What shop does [WORD2] often go to?<END>
+
+//ムリヤリ [WORD4]に乗せようとする人が いるの[NYA]！
+#FIXEDLENGTH(46,0)
+#JMP($69437)
+Someone tries to force me onto [WORD4], [NYA]!<END>
+
+//[WORD4]に？
+#FIXEDLENGTH(9,0)
+#JMP($69467)
+Onto [WORD4]?<END>
+
+//[WORD2]の 後輩って だぁれ？
+#FIXEDLENGTH(25,0)
+#JMP($6950C)
+Who is [WORD2]'s junior?<END>
+
+//[WORD1]は 実は[WORD2]に 恋してるかも〜
+#FIXEDLENGTH(34,0)
+#JMP($69598)
+[WORD1] may actually be in love with [WORD2]～<END>
+
+//赤くて ヒラヒラする [WORD1]を見ると〜
+#FIXEDLENGTH(35,0)
+#JMP($69707)
+When you see red, fluttery [WORD1]～<END>
+
+//[WORD2]が 好きな お洋服って どんなの？
+#FIXEDLENGTH(36,0)
+#JMP($69790)
+What clothes does [WORD2] like?<END>
+
+//替えの [WORD1]を 用意しとかないと[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($6980C)
+You should have a spare [WORD1] ready, [NYA]～<END>
+
+//[WORD3]する時に？
+#FIXEDLENGTH(15,0)
+#JMP($69832)
+When [WORD3]ing?<END>
+
+//[WORD2]が 好きな人って だぁれ？
+#FIXEDLENGTH(29,0)
+#JMP($698DA)
+Who does [WORD2] like?<END>
+
+//夢中になりすぎて [WORD1]に ぶつかって 転んじゃった〜
+#FIXEDLENGTH(50,0)
+#JMP($6997C)
+I got so absorbed I bumped into [WORD1] and fell～<END>
+
+//[WORD2] 痛いんだって〜
+#FIXEDLENGTH(20,0)
+#JMP($69AB8)
+[WORD2] hurts, they say～<END>
+
+//[WORD4]も [WORD2]と [WORD3]さわって たしかめてみて〜？
+#FIXEDLENGTH(48,0)
+#JMP($69C54)
+Touch [WORD4] and [WORD3] with [WORD2] to check～?<END>
+
+//[WORD2]が 好きな人に してあげたいコト って なぁに？
+#FIXEDLENGTH(49,0)
+#JMP($69D5A)
+What does [WORD2] want to do for the one they like?<END>
+
+//[WORD2]が 好きな人に してあげたいコト って なぁに？
+#FIXEDLENGTH(49,0)
+#JMP($69EAC)
+What does [WORD2] want to do for the one they like?<END>
+
+//どこからでも かかってこいなの[NYA]！
+#FIXEDLENGTH(34,0)
+#JMP($69F82)
+Come at me from anywhere, [NYA]!<END>
+
+//えんりょしないで ドーンと [WORD1]してイイから[NYA]！[LR]
+#FIXEDLENGTH(49,0)
+#JMP($6A03B)
+Don't hold back, [WORD1] me with all you've got, [NYA]![LR]<END>
+
+//[WORD2]は どんな「技」を 知ってる？
+#FIXEDLENGTH(33,0)
+#JMP($6A088)
+What "moves" does [WORD2] know?<END>
+
+//それとも 下？
+#FIXEDLENGTH(13,0)
+#JMP($6A128)
+Or down?<END>
+
+//[WORD2]は [WORD3]の [WORD1]を受ける[NYA]！
+#FIXEDLENGTH(34,0)
+#JMP($6A29F)
+[WORD2] takes [WORD3]'s [WORD1], [NYA]!<END>
+
+//おフロ上がりに [WORD2]が ぬれたままで…
+#FIXEDLENGTH(37,0)
+#JMP($6A4A1)
+After a bath, if [WORD2] stays wet…<END>
+
+//[WORD2]が？
+#FIXEDLENGTH(9,0)
+#JMP($6A4C8)
+[WORD2]?<END>
+
+//ビリビリって [WORD2]が感電しちゃうの[NYA]〜[LR]
+#FIXEDLENGTH(40,0)
+#JMP($6A500)
+[WORD2] gets an electric shock, zap, [NYA]～[LR]<END>
+
+//[WORD2]を よく乾かさないで そのまま寝ちゃうと〜
+#FIXEDLENGTH(45,0)
+#JMP($6A5BD)
+If you sleep without drying [WORD2] well～<END>
+
+//[WORD2]が？
+#FIXEDLENGTH(9,0)
+#JMP($6A5EC)
+[WORD2]?<END>
+
+//[WORD1]を 見せなきゃ イケナイの〜
+#FIXEDLENGTH(31,0)
+#JMP($6A690)
+I have to show [WORD1]～<END>
+
+//[WORD0]は イヤなの[NYA]…[LR]
+#FIXEDLENGTH(22,0)
+#JMP($6A71A)
+I don't want [WORD0], [NYA]…[LR]<END>
+
+//[WORD2]に 似合いそうな お洋服って なにか[NYA]？
+#FIXEDLENGTH(43,0)
+#JMP($6A74C)
+What clothes would suit [WORD2], [NYA]?<END>
+
+//どっちの方が イイか[NYA]？
+#FIXEDLENGTH(24,0)
+#JMP($6A82D)
+Which is better, [NYA]?<END>
+
+//ブカブカの 大きめな[WORD1]って セクシーだと思う
+#FIXEDLENGTH(45,0)
+#JMP($6A8AB)
+I think baggy oversized [WORD1] is sexy<END>
+
+//ピチピチの 小さい[WORD1]って セクシーだと思う
+#FIXEDLENGTH(43,0)
+#JMP($6A932)
+I think tight small [WORD1] is sexy<END>
+
+//[WORD1]姿で？
+#FIXEDLENGTH(11,0)
+#JMP($6AA49)
+In [WORD1]?<END>
+
+//[WORD2]が よくするコトって なぁに？
+#FIXEDLENGTH(33,0)
+#JMP($6AAB3)
+What does [WORD2] often do?<END>
+
+//[WORD3]が かたくなった[NYA]〜
+#FIXEDLENGTH(25,0)
+#JMP($6AB3F)
+[WORD3] got stiff, [NYA]～<END>
+
+//[WORD3]が？
+#FIXEDLENGTH(9,0)
+#JMP($6AB5D)
+[WORD3]?<END>
+
+//うれしいから もう少し [WORD1]続けよっと[LR]
+#FIXEDLENGTH(38,0)
+#JMP($6ABA4)
+I'm happy so I'll keep [WORD1]ing a bit more[LR]<END>
+
+//ママに [WORD0]なでなで されてた思い出なの[NYA]！[LR]
+#FIXEDLENGTH(45,0)
+#JMP($6AD88)
+It's a memory of Mom petting [WORD0], [NYA]![LR]<END>
+
+//[WORD4]、 赤ちゃん出来た！
+#FIXEDLENGTH(24,0)
+#JMP($6AE46)
+[WORD4], I'm having a baby!<END>
+
+//セクシーな歩き方 勉強した[NYA]！
+#FIXEDLENGTH(30,0)
+#JMP($6AFBF)
+I studied how to walk sexy, [NYA]!<END>
+
+//スポーツすれば イイの[NYA]！
+#FIXEDLENGTH(26,0)
+#JMP($6B242)
+Just play sports, [NYA]!<END>
+
+//アタマも [WORD1]も スッキリ[NYA]！[LR]
+#FIXEDLENGTH(31,0)
+#JMP($6B290)
+Head and [WORD1] feel refreshed, [NYA]![LR]<END>
+
+//[WORD1]に かまれて [WORD0]が ハレちゃったら…
+#FIXEDLENGTH(41,0)
+#JMP($6B2ED)
+If [WORD0] swells from a [WORD1] bite…<END>
+
+//[WORD0]を？
+#FIXEDLENGTH(9,0)
+#JMP($6B318)
+[WORD0]?<END>
+
+//なんか サイズが合わないよ〜
+#FIXEDLENGTH(27,0)
+#JMP($6B43E)
+The size doesn't fit somehow～<END>
+
+//[WORD2]してみた[NYA]…
+#FIXEDLENGTH(18,0)
+#JMP($6B545)
+I tried [WORD2], [NYA]…<END>
+
+//[WORD1]を使って？
+#FIXEDLENGTH(15,0)
+#JMP($6B559)
+Using [WORD1]?<END>
+
+//[WORD2]したの？
+#FIXEDLENGTH(13,0)
+#JMP($6B56A)
+Did you [WORD2]?<END>
+
+//赤い [WORD2]を食べて お祝い するんだって〜
+#FIXEDLENGTH(40,0)
+#JMP($6B682)
+They eat red [WORD2] to celebrate, they say～<END>
+
+//赤い[WORD2]？
+#FIXEDLENGTH(11,0)
+#JMP($6B6B0)
+Red [WORD2]?<END>
+
+//赤い [WORD2] 食べる[NYA]！[LR]
+#FIXEDLENGTH(23,0)
+#JMP($6B714)
+Eat red [WORD2], [NYA]![LR]<END>
+
+//[WORD1]が 固くなるんだって[NYA]！
+#FIXEDLENGTH(29,0)
+#JMP($6B7F1)
+[WORD1] gets hard, they say, [NYA]!<END>
+
+//人間に なって 初めての [WORD1]は…
+#FIXEDLENGTH(32,0)
+#JMP($6B963)
+The first [WORD1] after becoming human is…<END>
+
+//２回目の [WORD1]は〜
+#FIXEDLENGTH(18,0)
+#JMP($6B9D1)
+The second [WORD1] is～<END>
+
+//[WORD3]しろ！[LR]とか 命令するんだよね〜
+#FIXEDLENGTH(35,0)
+#JMP($6BAEB)
+They order "[WORD3]!"[LR]and stuff, right～<END>
+
+//ことわりにくいよね〜
+#FIXEDLENGTH(20,0)
+#JMP($6BC92)
+It's hard to refuse, right～<END>
+
+//[WORD3]を 買ってこ〜い！[LR]って 命令するんだよね…
+#FIXEDLENGTH(46,0)
+#JMP($6BE06)
+They order "Go buy [WORD3]!"[LR]right…<END>
+
+//何十人もの [WORD3]が いるんだって〜
+#FIXEDLENGTH(33,0)
+#JMP($6BF88)
+There are dozens of [WORD3], they say～<END>
+
+//[WORD3]が？
+#FIXEDLENGTH(9,0)
+#JMP($6BFAB)
+[WORD3]?<END>
+
+//[WORD3]が いっぱい あるんだって〜
+#FIXEDLENGTH(31,0)
+#JMP($6C0FE)
+There are lots of [WORD3], they say～<END>
+
+//[WORD3]が？
+#FIXEDLENGTH(9,0)
+#JMP($6C11F)
+[WORD3]?<END>
+
+//[WORD1]専用の [WORD3]が あるんだって〜
+#FIXEDLENGTH(34,0)
+#JMP($6C249)
+There's a [WORD3] just for [WORD1], they say～<END>
+
+//[WORD1]専用？
+#FIXEDLENGTH(11,0)
+#JMP($6C26D)
+Just for [WORD1]?<END>
+
+//自分だけ その[WORD3]で…[LR]
+#FIXEDLENGTH(23,0)
+#JMP($6C28C)
+Just them, at that [WORD3]…[LR]<END>
+
+//[WORD4]に 行ったりするの[NYA]…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($6C2A5)
+They go to [WORD4], [NYA]…[LR]<END>
+
+//[WORD3]を 支配しようと たくらんでるかも しれない[NYA]…
+#FIXEDLENGTH(51,0)
+#JMP($6C381)
+They might be plotting to rule [WORD3], [NYA]…<END>
+
+//[WORD3]を？
+#FIXEDLENGTH(9,0)
+#JMP($6C3B6)
+[WORD3]?<END>
+
+//すぐに [WORD3]を さわってこようと するんだって〜
+#FIXEDLENGTH(46,0)
+#JMP($6C744)
+They try to touch [WORD3] right away, they say～<END>
+
+//毎日 いそがしいん だって〜
+#FIXEDLENGTH(26,0)
+#JMP($6CB16)
+They're busy every day, they say～<END>
+
+//たくさんの [WORD3]の人から 文句を 言われるん だって〜
+#FIXEDLENGTH(51,0)
+#JMP($6CCD7)
+Many [WORD3] people complain to them～<END>
+
+//[WORD3]から？
+#FIXEDLENGTH(11,0)
+#JMP($6CD0C)
+From [WORD3]?<END>
+
+//おうちに 大きな おフロが あるんだって〜
+#FIXEDLENGTH(39,0)
+#JMP($6CE75)
+They have a huge bath at home, they say～<END>
+
+//[WORD3]の 石像が おフロに あって〜[LR]
+#FIXEDLENGTH(33,0)
+#JMP($6CEAF)
+There's a [WORD3] statue in the bath～[LR]<END>
+
+//[WORD3] 大きい おうちに 住んでるん だって〜
+#FIXEDLENGTH(41,0)
+#JMP($6D003)
+They live in a [WORD3] big house, they say～<END>
+
+//[WORD5]で [VAR4]分も かかっちゃう ぐらい 広いの[NYA]！[LR]
+#FIXEDLENGTH(48,0)
+#JMP($6D05B)
+It's so big it takes [VAR4] minutes by [WORD5], [NYA]![LR]<END>
+
+//おうちの中で 迷子に なっちゃう [WORD6]も いるんだって〜[LR]
+#FIXEDLENGTH(54,0)
+#JMP($6D096)
+Some [WORD6] get lost at home, they say～[LR]<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6D137)
+Tell me the name of someone above [WORD2]～?<END>
+
+//時価 [VAR3]千万円の [WORD4]が あるんだって〜！
+#FIXEDLENGTH(41,0)
+#JMP($6D1E8)
+There's a [WORD4] worth [VAR3]0 million yen, they say～!<END>
+
+//[VAR3]千万円の？
+#FIXEDLENGTH(13,0)
+#JMP($6D213)
+Worth [VAR3]0 million yen?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6D2F1)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD5] コワイんだって〜
+#FIXEDLENGTH(22,0)
+#JMP($6D3C8)
+[WORD5] is scary, they say～<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6D4D7)
+Tell me the name of someone above [WORD2]～?<END>
+
+//札束で できた [WORD4]とか〜
+#FIXEDLENGTH(25,0)
+#JMP($6D5A8)
+Like a [WORD4] made of stacks of cash～<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6D677)
+Tell me the name of someone above [WORD2]～?<END>
+
+//他の人よりも 先に すすんで [WORD3]とか する人？
+#FIXEDLENGTH(45,0)
+#JMP($6D6FA)
+Someone who steps up first to [WORD3] and such?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6D7E6)
+Tell me the name of someone above [WORD2]～?<END>
+
+//あとの 責任を 取ってくれそうな 人？
+#FIXEDLENGTH(35,0)
+#JMP($6D89B)
+Someone who'd take responsibility afterward?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6D9A5)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD1]は そういうタイプの人？
+#FIXEDLENGTH(28,0)
+#JMP($6DA76)
+Is [WORD1] that type of person?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6DBA7)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD2]より 下の立場の人 おしえて〜
+#FIXEDLENGTH(33,0)
+#JMP($6DC0B)
+Tell me someone below [WORD2]～<END>
+
+//[WORD4]に ムリヤリ [WORD5] してるかも…
+#FIXEDLENGTH(35,0)
+#JMP($6DC96)
+Maybe forcing [WORD5] on [WORD4]…<END>
+
+//ムリヤリ [WORD5]は ダメだよね！[LR]
+#FIXEDLENGTH(30,0)
+#JMP($6DD28)
+You can't force [WORD5], right![LR]<END>
+
+//ムリヤリ [WORD5]は ダメだよね！[LR]
+#FIXEDLENGTH(30,0)
+#JMP($6DD8F)
+You can't force [WORD5], right![LR]<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6DDC9)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD1]の コップに [WORD3]を 入れて あげるの[NYA]！
+#FIXEDLENGTH(45,0)
+#JMP($6DE68)
+Pour [WORD3] into [WORD1]'s cup, [NYA]!<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6DF45)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD2]の おトモダチ おしえて〜
+#FIXEDLENGTH(29,0)
+#JMP($6DFA9)
+Tell me [WORD2]'s friends～<END>
+
+//[WORD6]してるのを 見ちゃったら どうしよ〜？
+#FIXEDLENGTH(41,0)
+#JMP($6E06F)
+What if I saw them [WORD6]ing～?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6E156)
+Tell me the name of someone above [WORD2]～?<END>
+
+//敬語を 使わないと ダメなの[NYA]…
+#FIXEDLENGTH(31,0)
+#JMP($6E200)
+You must use polite speech, [NYA]…<END>
+
+//[WORD1]に？
+#FIXEDLENGTH(9,0)
+#JMP($6E221)
+To [WORD1]?<END>
+
+//ね？[LR]お[VAR2]？
+#FIXEDLENGTH(12,0)
+#JMP($6E29A)
+Right?[LR]Mr. [VAR2]?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6E365)
+Tell me the name of someone above [WORD2]～?<END>
+
+//みんな [WORD3] できなく なっちゃうの[NYA]〜
+#FIXEDLENGTH(39,0)
+#JMP($6E417)
+Everyone can't [WORD3] anymore, [NYA]～<END>
+
+//でも そういう [WORD1]本人は…[LR]
+#FIXEDLENGTH(28,0)
+#JMP($6E456)
+But that [WORD1] themselves…[LR]<END>
+
+//こっそり [WORD3] してたり するんだよね！
+#FIXEDLENGTH(38,0)
+#JMP($6E47D)
+Secretly [WORD3]s, right!<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6E58D)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD1]が？
+#FIXEDLENGTH(9,0)
+#JMP($6E620)
+[WORD1]?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6E696)
+Tell me the name of someone above [WORD2]～?<END>
+
+//キンチョーして 味が わかんないよね…
+#FIXEDLENGTH(36,0)
+#JMP($6E739)
+You're so nervous you can't taste anything…<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6E835)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD2]が 大切に持ってるモノ おしえて〜
+#FIXEDLENGTH(37,0)
+#JMP($6E899)
+Tell me what [WORD2] treasures～<END>
+
+//「人の上に立つ」って 言うんだよね〜
+#FIXEDLENGTH(35,0)
+#JMP($6E930)
+It's called "being above others", right～<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6EA45)
+Tell me the name of someone above [WORD2]～?<END>
+
+//まずしい [WORD3]とかの キモチは わかんないか[NYA]？
+#FIXEDLENGTH(47,0)
+#JMP($6EAD9)
+Can't understand the feelings of poor [WORD3], [NYA]?<END>
+
+//[WORD2]の後輩で 好きな人って いる？
+#FIXEDLENGTH(33,0)
+#JMP($6EC0F)
+Does [WORD2] have a junior they like?<END>
+
+//手作りの [WORD3]とかを 差し入れして くれるんだよね〜
+#FIXEDLENGTH(50,0)
+#JMP($6ECA2)
+They bring you handmade [WORD3] and stuff, right～<END>
+
+//[WORD2]の 後輩で 好きな人って いる？
+#FIXEDLENGTH(34,0)
+#JMP($6EDD2)
+Does [WORD2] have a junior they like?<END>
+
+//[WORD2]は [WORD1]とかを 助けてあげてる？
+#FIXEDLENGTH(36,0)
+#JMP($6EE5B)
+Does [WORD2] help [WORD1] and others?<END>
+
+//[WORD2]に とっての 後輩って だぁれ？
+#FIXEDLENGTH(34,0)
+#JMP($6EF95)
+Who is [WORD2]'s junior?<END>
+
+//ムリヤリ [WORD1]に [WORD3]させたら ダメなの[NYA]〜
+#FIXEDLENGTH(44,0)
+#JMP($6F047)
+You can't force [WORD1] to [WORD3], [NYA]～<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6F1F7)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD1]には 逆らえないのか[NYA]〜？
+#FIXEDLENGTH(31,0)
+#JMP($6F28D)
+Can't go against [WORD1], [NYA]～?<END>
+
+//[WORD1]に？
+#FIXEDLENGTH(9,0)
+#JMP($6F2AE)
+Against [WORD1]?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6F362)
+Tell me the name of someone above [WORD2]～?<END>
+
+//作ってくれるか[NYA]？
+#FIXEDLENGTH(19,0)
+#JMP($6F40D)
+Will they make it for you, [NYA]?<END>
+
+//ニッコリ わらってないと ダメな時とか あるよね…？
+#FIXEDLENGTH(49,0)
+#JMP($6F53B)
+Sometimes you have to keep smiling, right…?<END>
+
+//[WORD2]に [WORD1]された時とか！
+#FIXEDLENGTH(27,0)
+#JMP($6F595)
+Like when [WORD2] did [WORD1]!<END>
+
+//グッと ガマンしないと ダメな時って あるよね？
+#FIXEDLENGTH(45,0)
+#JMP($6F6F5)
+Sometimes you have to grit your teeth, right?<END>
+
+//[WORD2]に [WORD1]された時…
+#FIXEDLENGTH(23,0)
+#JMP($6F74B)
+When [WORD2] did [WORD1]…<END>
+
+//きっと [WORD2]からの 愛のムチなの[NYA]…[LR]
+#FIXEDLENGTH(37,0)
+#JMP($6F7A4)
+It's surely [WORD2]'s tough love, [NYA]…[LR]<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($6F837)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD1]に イジメられたり してない？
+#FIXEDLENGTH(33,0)
+#JMP($6F8B7)
+Is [WORD1] bullying you?<END>
+
+//[WORD2]の 知り合い おしえて〜
+#FIXEDLENGTH(27,0)
+#JMP($6FA2C)
+Tell me [WORD2]'s acquaintances～<END>
+
+//ことわりにくいよね〜
+#FIXEDLENGTH(20,0)
+#JMP($6FAC4)
+It's hard to refuse, right～<END>
+
+//[WORD1]しないと ダメな時とか あるよね…
+#FIXEDLENGTH(37,0)
+#JMP($6FC5C)
+Sometimes you have to [WORD1], right…<END>
+
+//[WORD2]に [WORD1]に さそわれた時〜
+#FIXEDLENGTH(30,0)
+#JMP($6FCAF)
+When [WORD2] invited you to [WORD1]～<END>
+
+//上手に つきあってかないと ダメなんだよね…？
+#FIXEDLENGTH(44,0)
+#JMP($6FEAC)
+You have to get along well, right…?<END>
+
+//[WORD2]の 知ってる 有名人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($6FFB1)
+Tell me a celebrity [WORD2] knows～<END>
+
+//覚えないと ダメなんだよね…？
+#FIXEDLENGTH(29,0)
+#JMP($7005E)
+You have to memorize it, right…?<END>
+
+//[WORD4]の 知ってる 有名人 おしえて〜
+#FIXEDLENGTH(34,0)
+#JMP($7022F)
+Tell me a celebrity [WORD4] knows～<END>
+
+//[WORD1]とか スポーツの おはなしが できないと ダメなの[NYA]！
+#FIXEDLENGTH(56,0)
+#JMP($702AD)
+You must be able to talk about [WORD1] and sports, [NYA]!<END>
+
+//昨日の [WORD1]の 試合は 見ましたか[NYA]？
+#FIXEDLENGTH(37,0)
+#JMP($70314)
+Did you watch yesterday's [WORD1] game, [NYA]?<END>
+
+//[WORD3]が…
+#FIXEDLENGTH(9,0)
+#JMP($7033B)
+[WORD3]…<END>
+
+//[WORD3]が 大活躍で すごかったです[NYA]〜？
+#FIXEDLENGTH(38,0)
+#JMP($70366)
+[WORD3] played great, it was amazing, [NYA]～?<END>
+
+//[WORD5]を…
+#FIXEDLENGTH(9,0)
+#JMP($7038E)
+[WORD5]…<END>
+
+//[WORD3]の [WORD5]を 攻めれば…？
+#FIXEDLENGTH(28,0)
+#JMP($703C6)
+If you attack [WORD3]'s [WORD5]…?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($7049D)
+Tell me the name of someone above [WORD2]～?<END>
+
+//「[VAR1]ゲーム」！
+#FIXEDLENGTH(15,0)
+#JMP($70533)
+"[VAR1] game"!<END>
+
+//[WORD1]ゲーム？
+#FIXEDLENGTH(13,0)
+#JMP($70547)
+[WORD1] game?<END>
+
+//[WORD2]が よく見る テレビ番組って なぁに？
+#FIXEDLENGTH(40,0)
+#JMP($706A4)
+What TV show does [WORD2] often watch?<END>
+
+//ウソは 必要だと思う？
+#FIXEDLENGTH(21,0)
+#JMP($706FD)
+Do you think lying is necessary?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($70820)
+Tell me the name of someone above [WORD2]～?<END>
+
+//アタマが 上がらない、って感じ？
+#FIXEDLENGTH(31,0)
+#JMP($7089C)
+You feel you can't stand up to them?<END>
+
+//ことわっちゃうのは 悪いコト…？
+#FIXEDLENGTH(31,0)
+#JMP($709FD)
+Is refusing a bad thing…?<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($70B4A)
+Tell me the name of someone above [WORD2]～?<END>
+
+//[WORD1]に 怒られちゃうか[NYA]…？
+#FIXEDLENGTH(29,0)
+#JMP($70BE4)
+Will [WORD1] get mad, [NYA]…?<END>
+
+//[WORD2]の 身近にいる人 おしえて〜
+#FIXEDLENGTH(31,0)
+#JMP($70C8D)
+Tell me someone close to [WORD2]～<END>
+
+//「[VAR3]の 詰め合わせ」で イイか[NYA]〜？
+#FIXEDLENGTH(36,0)
+#JMP($70D53)
+Is "an assortment of [VAR3]" okay, [NYA]～?<END>
+
+//うまく やってけるか[NYA]…？
+#FIXEDLENGTH(26,0)
+#JMP($70E4C)
+Will we get along well, [NYA]…?<END>
+
+//おトモダチに なる方法 おそわった[NYA]！
+#FIXEDLENGTH(37,0)
+#JMP($70FB2)
+I learned how to make friends, [NYA]!<END>
+
+//人に [WORD1] してあげたコトは…[LR]
+#FIXEDLENGTH(30,0)
+#JMP($711A7)
+What you did for others [WORD1]…[LR]<END>
+
+//[WORD1] されたコトは 忘れやすいん だって〜
+#FIXEDLENGTH(40,0)
+#JMP($711EB)
+You easily forget what was [WORD1]ed to you, they say～<END>
+
+//手ぶらじゃ マズイよね？
+#FIXEDLENGTH(23,0)
+#JMP($713A7)
+Going empty-handed is bad, right?<END>
+
+//[WORD2]に 似合いそうな お洋服って なぁに？
+#FIXEDLENGTH(40,0)
+#JMP($714AB)
+What clothes would suit [WORD2]?<END>
+
+//いろいろ 大変なんだよね…？
+#FIXEDLENGTH(27,0)
+#JMP($7154E)
+It's all so hard, right…?<END>
+
+//キンチョー するよね〜
+#FIXEDLENGTH(21,0)
+#JMP($71731)
+You get nervous, right～<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($718CB)
+Tell me the name of someone above [WORD2]～?<END>
+
+//いろいろ 大変なコトも あるの[NYA]…
+#FIXEDLENGTH(33,0)
+#JMP($71969)
+There are all kinds of hard things, [NYA]…<END>
+
+//[WORD4]を もんだり〜
+#FIXEDLENGTH(18,0)
+#JMP($719F1)
+Rubbing [WORD4]～<END>
+
+//近所づきあい がんばる[NYA]！
+#FIXEDLENGTH(26,0)
+#JMP($71B45)
+I'll do my best with the neighbors, [NYA]!<END>
+
+//[WORD2]より エライ人の 名前 おしえて〜？
+#FIXEDLENGTH(38,0)
+#JMP($71C35)
+Tell me the name of someone above [WORD2]～?<END>
+
+//接待[VAR3] するんだって〜
+#FIXEDLENGTH(22,0)
+#JMP($71CCB)
+They do [VAR3] entertaining, they say～<END>
+
+//接待[WORD3]？
+#FIXEDLENGTH(11,0)
+#JMP($71CE3)
+Entertaining [WORD3]?<END>
+
+//[WORD1]の方が [WORD3]上手に 見えるように するの[NYA]〜
+#FIXEDLENGTH(48,0)
+#JMP($71D3E)
+Make [WORD1] look [WORD3] better, [NYA]～<END>
+
+//失敗できないコト って あるよね〜？
+#FIXEDLENGTH(34,0)
+#JMP($71E6D)
+There are things you can't fail at, right～?<END>
+
+//[WORD2]に 飛ばされたり しちゃうの[NYA]〜
+#FIXEDLENGTH(36,0)
+#JMP($71EE0)
+You get transferred to [WORD2], [NYA]～<END>
+
+//[WORD2]か…
+#FIXEDLENGTH(9,0)
+#JMP($71F06)
+[WORD2], huh…<END>
+
+//人づきあいを 上手にする方法 考えたの[NYA]！
+#FIXEDLENGTH(41,0)
+#JMP($71FD8)
+I thought of a way to get along with people, [NYA]!<END>
+
+//言わない！[LR]聞かない！[LR]考えない！
+#FIXEDLENGTH(32,0)
+#JMP($72044)
+Don't say! Don't listen![LR]Don't think!<END>
+
+// 見ない！[LR]なめない！[LR]さわらない！
+#FIXEDLENGTH(33,0)
+#JMP($720A8)
+ Don't look! Don't lick![LR]Don't touch!<END>
+
+//あいさつだけは しといた方が いいか[NYA]？
+#FIXEDLENGTH(39,0)
+#JMP($721DB)
+Should I at least say hello, [NYA]?<END>
+
+//すぐに [WORD2]に 出ちゃうの[NYA]…
+#FIXEDLENGTH(30,0)
+#JMP($72382)
+It shows up in [WORD2] right away, [NYA]…<END>
+
+//[WORD2]に？
+#FIXEDLENGTH(9,0)
+#JMP($723A2)
+In [WORD2]?<END>
+
+//言わないと ダメか[NYA]…？
+#FIXEDLENGTH(24,0)
+#JMP($724F7)
+Do I have to say it, [NYA]…?<END>
+
+//[WORD2]が よく 使ってるモノって なぁに？
+#FIXEDLENGTH(38,0)
+#JMP($72621)
+What does [WORD2] often use?<END>
+
+//ちゃんと 洗って 返さないとね！
+#FIXEDLENGTH(30,0)
+#JMP($726AF)
+You have to wash it and return it!<END>
+
+//バカって言う [WORD1]の方が バカなんだって〜[LR]
+#FIXEDLENGTH(42,0)
+#JMP($72774)
+The [WORD1] who says "idiot" is the idiot, they say～[LR]<END>
+
+//[WORD1]と ケンカ しちゃったコト ある？
+#FIXEDLENGTH(36,0)
+#JMP($72889)
+Have you ever fought with [WORD1]?<END>
+
+//どっちが 勝ったの？
+#FIXEDLENGTH(19,0)
+#JMP($72907)
+Who won?<END>
+
+//[WORD1]と ケンカして [VAR3]コトが ある
+#FIXEDLENGTH(33,0)
+#JMP($72942)
+I once fought with [WORD1] and [VAR3]<END>
+
+//[WORD1]には すごく やさしく [WORD2]してあげてる
+#FIXEDLENGTH(43,0)
+#JMP($72ABC)
+I'm very kind to [WORD1] and [WORD2] for them<END>
+
+//「[VAR2]ラー」って 言うんだって〜
+#FIXEDLENGTH(30,0)
+#JMP($72B6A)
+They call it "[VAR2]ler", they say～<END>
+
+//[VAR2]ラー？
+#FIXEDLENGTH(9,0)
+#JMP($72B8D)
+[VAR2]ler?<END>
+
+//[WORD2]の好きな お洋服 おしえて〜
+#FIXEDLENGTH(31,0)
+#JMP($72C1E)
+Tell me [WORD2]'s favorite clothes～<END>
+
+//「[VAR1]っ子」って 言うんだって〜
+#FIXEDLENGTH(30,0)
+#JMP($72C95)
+They call it "[VAR1] kid", they say～<END>
+
+//[VAR1]っ子？
+#FIXEDLENGTH(9,0)
+#JMP($72CB8)
+[VAR1] kid?<END>
+
+//[VAR1]っ子 目指す[NYA]〜
+#FIXEDLENGTH(19,0)
+#JMP($72CFF)
+I'll aim to be a [VAR1] kid, [NYA]～<END>

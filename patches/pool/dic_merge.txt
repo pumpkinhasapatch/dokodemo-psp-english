@@ -1,0 +1,9 @@
+// NEKO.DIC entries whose Japanese display form is too short for the English name.
+// display offset|reading offset|English   (applied by scripts/pool_build.py)
+// Draft machine translation, unreviewed.
+1A24|1A27|Face
+1A7C|1A7F|Eye
+1DC4|1DC9|Foot fungus
+25AC|25AF|Crush
+29D8|29DF|Tetsuya
+2CF4|2CF7|Love
