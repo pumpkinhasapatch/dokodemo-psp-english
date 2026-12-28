@@ -87,9 +87,9 @@ The translation project uses a custom build system that modifies an original cop
 
 The build scripts use the following programs. **Most of them are downloaded or built automatically the first time you run the build script**, so in practice you usually only need Wine (on Linux) and GimConv.
 
-| Program | What it does | How to get it |
+| Program | What it does | Source |
 |---------|--------------|---------------|
-| **GimConv** | Converts PNG textures to the game's GIM format | **You must supply this yourself.** It is proprietary Sony freeware that cannot be redistributed. Get it from the [RCOMage release](https://github.com/kakaroto/RCOMage/releases/tag/1.1.1) and put `GimConv.exe` and its files in `tools/GimConv/`. |
+| **GimConv** | Sony freeware that converts PNG textures to the game's GIM format | Uses the version of GimConv included with [RCOMage](https://github.com/kakaroto/RCOMage/releases/tag/1.1.1) including its configuration file `GimConv.cfg`. |
 | **Wine** | Runs the Windows tools (Atlas, GimConv) on Linux | Install with your package manager, for example `sudo apt install wine`. Not needed on Windows. |
 | **Atlas** | Inserts the translated text into the game files | Downloaded automatically from [its releases page](https://github.com/stevemonaco/Atlas/releases). |
 | **bpar** | Reads and writes the game's `DATA.BP` archive | Built automatically from the included `tools/bpar/bpar.c` if you have a C compiler (`cc`, `gcc` or `clang`). |
