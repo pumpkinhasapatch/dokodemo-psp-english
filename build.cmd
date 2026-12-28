@@ -89,7 +89,7 @@ if "!gameiso!"=="" (
 
 :: Write build date to game title
 set "_datetime="
-FOR /f "delims=" %%G in ('powershell.exe -NoProfile -Command "Get-Date -Format yyyy-MM-dd"') do @set "_datetime=%%G"
+FOR /f "delims=" %%G in ('powershell.exe -NoProfile -Command "Get-Date -Format yyyy-MM-dd HH:mm"') do @set "_datetime=%%G"
 if not defined _datetime (
     echo Could not determine the build date.
     goto End

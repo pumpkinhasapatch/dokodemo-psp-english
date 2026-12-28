@@ -355,7 +355,7 @@ wine tools/Atlas/Atlas.exe build/PSP_GAME/SYSDIR/BOOT.BIN patches/boot.txt
 # Write the build date into the game title shown on the XMB/PPSSPP menu.
 # patches/param.txt is generated on every run so it is not stored in git.
 echo Writing build date to patches/param.txt...
-builddate=$(date '+%Y-%m-%d')
+builddate=$(date '+%Y-%m-%d %H:%M')
 
 # Atlas scripts use CRLF line endings in this project, see .gitattributes
 {
