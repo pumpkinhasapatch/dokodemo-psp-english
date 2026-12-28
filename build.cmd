@@ -13,14 +13,14 @@ cd /d "%baseDir%"
 if exist build rmdir /S /Q build
 mkdir build
 
-set "sevenzip=tools\7-Zip\7z.exe"
-set "atlas=tools\Atlas\Atlas.exe"
-set "bpar=tools\bpar\bpar_cosmo.com"
-set "gimconv=tools\GimConv\GimConv.exe"
-set "pngquant=tools\pngquant\pngquant.exe"
-set "xdelta=tools\xdelta3\xdelta3.exe"
-set "databp=build\PSP_GAME\USRDIR\data\DATA.BP"
-set "armips=tools\armips\armips.exe"
+set "sevenzip=%baseDir%tools\7-Zip\7z.exe"
+set "atlas=%baseDir%tools\Atlas\Atlas.exe"
+set "bpar=%baseDir%tools\bpar\bpar_cosmo.com"
+set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
+set "pngquant=%baseDir%tools\pngquant\pngquant.exe"
+set "xdelta=%baseDir%tools\xdelta3\xdelta3.exe"
+set "armips=%baseDir%tools\armips\armips.exe"
+set "databp=%baseDir%build\PSP_GAME\USRDIR\data\DATA.BP"
 :: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
 set "findexe=%SystemRoot%\System32\find.exe"
 
@@ -107,21 +107,14 @@ del BOOT.BIN
 :: bpar finds the file inside DATA.BP by the name it is given, and on Windows the name has to start with .\
 :: Without it bpar asks a question that is never shown, and waits for ever.
 pushd patches\ime
-for %%D in (NJBASE.A NJLEARN.A) do (
-    "%baseDir%%bpar%" id "%baseDir%%databp%" ".\GUI\DIC\%%D"
-    if errorlevel 2 (
-        popd
-        echo Could not put %%D into DATA.BP.
-        pause
-        goto End
-    )
-)
+"%bpar%" id "%databp%" ".\GUI\DIC\NJBASE.A"
+"%bpar%" id "%databp%" ".\GUI\DIC\NJLEARN.A"
 popd
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
 echo Patch game files
-%atlas% build\PSP_GAME\SYSDIR\BOOT.BIN patches\boot.txt > nul
-%atlas% build\PSP_GAME\PARAM.SFO patches\param.txt > nul
+"%atlas%" build\PSP_GAME\SYSDIR\BOOT.BIN patches\boot.txt > nul
+"%atlas%" build\PSP_GAME\PARAM.SFO patches\param.txt > nul
 
 :: Replace game artwork that appears on the XMB/PPSSPP menu
 copy xmb\ICON0.png build\PSP_GAME\ICON0.PNG
@@ -137,19 +130,19 @@ if not exist "extract" (
     mkdir "extract"
 )
 if not exist "extract\NEKO.KSC" (
-    cd extract
+    pushd extract
     echo Extracting files from DATA.BP
     :: Extract BPM archives from DATA.BP - hide magic header warnings
-    ..\%bpar% -x ..\%databp%>nul
+    "%bpar%" -x "%databp%">nul
 
     :: Extract KSC/DIC files from BPMs containing Pokepi text
     for %%f in (KS*.BPM) do (
-        ..\%bpar% -x %%f
+        "%bpar%" -x %%f
     )
     
     :: Clean up BPMs after extracting
     del "*.BPM"
-    cd ..
+    popd
 )
 
 if exist insert del /S /Q insert>nul
@@ -176,10 +169,10 @@ for %%P in (
       if exist "%%~fF" (
         if /I "%%~nF"=="!p!_dictionary" (
           echo Patching insert\!q!.DIC with %%~nxF
-          !atlas! "insert\!q!.DIC" "%%~fF"
+          "!atlas!" "insert\!q!.DIC" "%%~fF"
         ) else (
           echo Patching !target! with %%~nxF
-          !atlas! "!target!" "%%~fF"
+          "!atlas!" "!target!" "%%~fF"
         )
         if errorlevel 1 exit /b 1
       )
@@ -188,10 +181,10 @@ for %%P in (
 )
 
 echo Inserting text files...
-cd insert
+pushd insert
 for %%f in (*) do (
     echo Inserting "%%f"...
-    ..\%bpar% id ..\%databp% %%~nxf
+    "%bpar%" id "%databp%" "%%~nxf"
     :: "Archive corrupt" error
     if errorlevel 2 (
         echo Failed to inject file
@@ -199,7 +192,7 @@ for %%f in (*) do (
         goto End
     )
 )
-cd ..
+popd
 
 :: Delete converted image files
 del /S /Q textures\*.GIM>nul 2>nul
@@ -223,13 +216,13 @@ for /R textures %%f in (*.png) do (
 
 :: Insert modified .GIM image files back into DATA.BP
 echo Inserting GIM textures...
-cd textures
+pushd textures
 for /R %%f in (*.GIM) do (
     rem Remove the base directory part from the full path to get the relative path
     set "relPath=%%f"
     set "relPath=.!relPath:%cd%=!"
     echo Inserting "!relPath!"...
-    ..\%bpar% id "..\%databp%" "!relPath!"
+    "%bpar%" id "%databp%" "!relPath!"
     rem "Archive corrupt" error
     if errorlevel 2 (
         echo Failed to inject file
@@ -237,7 +230,7 @@ for /R %%f in (*.GIM) do (
         goto End
     )
 )
-cd ..
+popd
 
 :: Delete converted image files
 del /S /Q textures\*.GIM>nul 2>nul
