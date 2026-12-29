@@ -90,8 +90,8 @@ Specifically, before submitting AI-assisted code:
   has known bugs when resizing files. See `tools/bpar/README.md` and
   `tools/GimConv/README.md`.
 - **Keep the line endings.** Files in `patches/` and `shiftjis.tbl` must stay
-  CRLF, and `*.sh` must stay LF, as set in `.gitattributes`. Older Atlas
-  versions require LF line endings.
+  CRLF, and `*.sh` must stay LF, as set in `.gitattributes`. Atlas versions
+  before 1.12 hang on table files with LF line endings.
 
 Disclosing AI-assisted code in a pull request is appreciated but not required.
 The code either works or it does not, and it gets tested either way.

@@ -1,29 +1,60 @@
-# Long-text fix
+# How long text works
+
+English usually takes more room than Japanese, but the game's scripts leave no space for it. This page explains how Toro's lines get around that. You do not need to read it to translate.
+
+It works for `NEKO.KSC` (Toro) only. The same method should work for the other characters, but the build does not do it yet.
 
 ## The problem
 
-Atlas overwrites Japanese text in place, so an English line cannot be longer than its Japanese original (`#FIXEDLENGTH`). English is usually longer, so hundreds of lines were cut off or could not be written at all.
+Dialogue sits in the middle of the script's instructions:
 
-## How the fix works
+```
+... 48 <text> 00 <next instruction> ...
+```
 
-A script message in `NEKO.KSC` is `48 <text> 00` (opcode `0x48` = speech bubble; `0x8E` = prompt/answer text). Nothing after it can move, because other opcodes point into the file by absolute position.
+Other instructions jump to fixed positions in the file. If a line gets longer, everything after it moves and those jumps land in the wrong place. Atlas therefore writes English over the Japanese, in the same space, and cuts off what does not fit.
 
-1. English too long for its slot is **appended to the end of the file** (the pool). The game loads the whole file, so it can read there.
-2. The old slot is rewritten as `10 <3-byte pool position> 00 00 ...`. Opcode `0x10` is the game's own unconditional **jump** (`BOOT.BIN` handler `0x6BB78`: new position = the 3 bytes that follow). The trailing zero bytes are no-ops, so the slot keeps its length and nothing moves.
-3. In the pool the entry is `<48 or 8E> <text> 00 10 <3-byte position after the old slot>`. The game's normal message opcode shows the text, then the script jumps back to where it was.
-4. String-table text (item names, diary bodies, answers) has no opcode. Each is referenced by a tagged pointer (`0x50000000 | offset`) in the data section or by opcode `0x88`. Those pointers are changed to point at the pool copy.
-5. The pool is padded to a multiple of 16 bytes so `DATA.BP` stays aligned.
+## The fix for dialogue
 
-**No `BOOT.BIN` change is needed**, so this works together with other `BOOT.BIN` patches such as the English IME. The cost is five more bytes per pooled message (the jump back). Checked by emulating the game's own handlers: `python3 scripts/verify_ksc_pool.py BOOT.BIN original/NEKO.KSC new/NEKO.KSC` (needs `pip install unicorn`).
+The game loads the whole script file, so there is room at the end. That extra space is called the **pool**.
 
-*Older method (`pool_build.py --hooks`, not used any more):* two new opcodes `0x4B`/`0x4C` with handlers written into zero padding at the end of `BOOT.BIN`. The English IME patch writes its code into the same padding, so the two cannot be combined.
+1. The English line goes in the pool, followed by a jump back to where the script left off:
+   ```
+   48 <English text> 00 10 <position after the old line>
+   ```
+2. The old line is replaced with a jump to the pool, and filled up with zeros:
+   ```
+   10 <position in the pool> 00 00 00 ...
+   ```
 
-Details, addresses and test results: [../scripts/KSC_TEXT_POOL.md](../scripts/KSC_TEXT_POOL.md). Implementation: `scripts/ksc_pool.py`, `scripts/pool_build.py`.
+`10` is the script engine's own jump instruction, and `00` does nothing. The old line keeps its size, so nothing else moves. Prompts and answers work the same way, with `8E` instead of `48`.
 
-## Line wrapping
+A slot needs at least two bytes of text to have room for the jump.
 
-The game breaks lines by pixel width (about 124 px per bubble row, not at word boundaries) and a bubble holds about four rows. `scripts/fix_msgs.py` re-wraps bubble messages at spaces with `[LR]` and writes `patches/pool/toro_msgfix.txt`; rerun it after editing messages. It only touches `0x48` bubbles. Diary pages and inventory boxes have other widths ([KNOWN_ISSUES.md](KNOWN_ISSUES.md)).
+## The fix for diary entries, items and other strings
 
-## How it is run
+These are in a separate part of the file and are found through references. The English goes in the pool, and every reference to the old string is changed to point there. The references are in the variable table at the end of the file, or in the script as opcode `88`.
 
-`build.cmd` and `build.sh` call `scripts/pool_build.py` as their last step (after the textures), and check for Python at the start. The two scripts are kept in sync (see `AGENTS.md`).
+Strings referred to by opcode `8A` are skipped. The build lists every line it skips.
+
+## Size
+
+The pool is filled up to a multiple of 16 bytes, because every file in `DATA.BP` is that size. The current translation adds about 354 KB to `NEKO.KSC`.
+
+If the game crashes when it starts, run `python scripts/pool_build.py --no-base-long`, which makes the file much smaller. If that helps, please tell us.
+
+## Testing
+
+- Long speech bubbles and a long diary entry have been shown correctly in PPSSPP v1.20.4 on Windows.
+- `verify_ksc_pool.py` runs the game's own code in an emulator and checks that a moved line gives the same result as a normal one. It cannot check lines with `[WORDn]` or `[VARn]`.
+
+```
+pip install unicorn
+python scripts/verify_ksc_pool.py BOOT.BIN original/NEKO.KSC new/NEKO.KSC
+```
+
+## The old method
+
+The first version added two new instructions, `4B` and `4C`, to `BOOT.BIN`. It is still available as `pool_build.py --hooks`, but it uses the same empty space in `BOOT.BIN` as the English keyboard patch, so you cannot have both.
+
+The code is in `scripts/ksc_pool.py`. The [research notes](../scripts/KSC_TEXT_POOL.md) have the original investigation.

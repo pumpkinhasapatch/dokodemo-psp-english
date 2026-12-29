@@ -1,5 +1,8 @@
 # Pooled message text for KSC scripts
 
+> **This is a research log, kept for its test results.** For how things work now, read
+> [File formats](../docs/FILE_FORMATS.md) and [How long text works](../docs/LONG_TEXT_POOL.md).
+
 > **Update:** the build no longer uses the `0x4B`/`0x4C` BOOT.BIN handlers described below. A pooled message is now `10 <pool pos>` (the game's own JMP) with `<48|8E> text 00 10 <back>` in the pool, so BOOT.BIN needs no change and the English IME patch can be used too (`ksc_pool.py apply --hooks` is the old way). The rest of this file describes the old way; the bytecode facts still hold.
 >
 > **Update:** the long-text pool and the word limit are now part of the project build (`scripts/pool_build.py`).
@@ -74,8 +77,8 @@ and from the files themselves. "Confirmed" means seen in the disassembly or in t
   and `0x8A`). This is why a longer string cannot just be dropped in: every position after it
   would be wrong.
 
-> **Correction to earlier notes:** `<op> 0x11 <3 bytes>` is **not** a jump pattern. `0x11` is an
-> opcode of its own.
+> **Correction:** `0x11` is an opcode of its own: jump if zero, followed by a 3-byte position. An earlier
+> version of this note said it was not a jump. `scripts/ksc_dis.py` has the full opcode table.
 
 ### What "inline" means for the byte limit
 

@@ -1,46 +1,61 @@
 # Contributing
 
-Thanks for your interest in helping with the Doko Demo Issyo PSP English translation! This is a community hobby project, and there are several ways to contribute—whether you’re interested in Japanese, programming, testing, or helping players.
+Thanks for your interest in helping with the Doko Demo Issyo PSP English translation! This is a community hobby project, and you do not need to know both Japanese and programming to be useful.
 
-## Find a way to help
+The easiest way to start is to say hello in the [Discord server](https://pumpkin.moe/discord).
 
-- **Translation:** The game has thousands of messages, and there’s plenty to review and translate. The working text is in a public spreadsheet. To get access to edit it, ask in the project’s Discord server.
-- **Reviewing text:** If you spot a line that seems inaccurate, out of character, or unfinished, please point out the specific line in an issue or in Discord. Reports from players help us find things that are easy to miss.
-- **Programming:** Fixes and improvements to the build scripts or helper scripts are welcome. Please read `AGENTS.md` before making changes; it covers the repository layout, important file-format requirements, and testing.
-- **Documentation:** Clear, accurate documentation helps new contributors find their way around. The project wiki contains game help and development information; check it before adding or changing material that may already be covered there.
-- **Artwork:** If you think the game needs new artwork, including artwork for another language, ask pumpkinhasapatch in Discord. The project has existing vector sources that are used to make its artwork.
+## Ways to help
 
-## Before you start
+| If you... | You could... | Start with |
+|---|---|---|
+| Read Japanese | Check Toro's machine-translated lines, or translate the other characters | [Translating](docs/TRANSLATION_WORKFLOW.md) |
+| Write good English | Fix lines that sound stiff, or do not sound like the character | [Translating](docs/TRANSLATION_WORKFLOW.md) |
+| Want to play | Report wrong, cut-off or Japanese text. Testing on a real PSP or Vita is especially useful | [Playing](docs/PLAYING.md) |
+| Write code | Pick something from the list of jobs, or improve the build | [Jobs that would help](docs/KNOWN_ISSUES.md#jobs-that-would-help) |
+| Like taking files apart | Help work out the 3D model and sound formats | [File formats](docs/FILE_FORMATS.md) |
+| Make artwork | Ask pumpkinhasapatch in Discord first. Most of the art already exists as vector files that can be exported for other languages | |
 
-The [README](./README.md) is the best place to get an overview of the project and find the main links. For game help and development information, see the [project wiki](https://github.com/pumpkinhasapatch/dokodemo-psp-english/wiki). If you’re not sure where your contribution fits, start a conversation in the [Discord server](https://pumpkin.moe/discord).
+## Reporting a problem
 
-For code contributions, clone the repository and make a focused change on a branch. A full build requires an original Japanese copy of the PSP game, which the project does not provide. The build scripts check the game image before building. Please don’t share or commit game files, extracted data, or build output.
+[Open an issue](https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues/new) or post in Discord. Include:
 
-## Translation contributions
+- a screenshot, or the exact text
+- which character you were playing with, and roughly what was happening
+- the build date shown in the game's title, or the release you used
+- whether you played on PPSSPP, PSP or Vita
+- a save state, if the game froze
 
-The public translation spreadsheet is the source of truth for working text. Ask in Discord if you’d like access to contribute there. If you submit text through a pull request instead, explain where it came from and how it was checked so reviewers have useful context.
+Check [known issues](docs/KNOWN_ISSUES.md) first if you can, but do not worry about reporting something twice.
 
-Please preserve the game’s control codes and follow the existing decisions about character names, voice, and terminology. Some patch files are generated from the spreadsheet; don’t edit files marked as automatically generated, because those edits will be overwritten. `AI_POLICY.md` explains the project’s translation and review process in more detail.
+## Translations
 
-## Code contributions
+You can edit the patch files and send a pull request, or ask in Discord for access to the spreadsheet. [Translating](docs/TRANSLATION_WORKFLOW.md) explains where each kind of text lives.
 
-Read `AGENTS.md` before editing build scripts, Atlas patches, or helper scripts. It describes important requirements, including line endings, filenames, image formats, and files that must not be changed.
+- Keep the control codes, and follow the names and terms the project already uses.
+- Say where the text came from and how it was checked. Machine translation is fine as a first pass, but tell us if nobody has reviewed it. See [AI_POLICY.md](AI_POLICY.md).
+- Do not edit files that say they were automatically generated.
 
-The Windows and Linux build scripts do the same job, so check both when changing build behavior. If you can’t run a full build, you can still check the Linux script’s syntax:
+## Code
+
+[Building](docs/BUILDING.md) explains how the build works, and [AGENTS.md](AGENTS.md) has the detailed rules. It is written for AI coding agents, but the rules are the same for everyone. The ones that catch people out:
+
+- **`build.cmd` and `build.sh` do the same job.** If you change one, check whether the other needs it too.
+- **Line endings matter.** Patch files and `shiftjis.tbl` use CRLF, and `.sh` files use LF. Git handles this for you, but a script that writes patch files must do it too.
+- **Do not change anything in `tools/`** or add new dependencies.
+
+If you cannot run a full build, you can still check the Linux script and the patch files:
 
 ```sh
 sh -n build.sh
 dash -n build.sh
+python3 scripts/check_patches.py --summary
 ```
 
-In your pull request, say what you tested and what you couldn’t test. A syntax check or a test using temporary stub programs is useful, but it does not verify that the finished game works.
+## Pull requests
 
-## Opening a pull request
-
-- Keep the change focused and explain why it helps the project.
-- Say what you tested and what you couldn’t test.
-- Don’t include game data, extracted files, or build output.
-- For translation text submitted through a pull request, explain its source and how it was reviewed.
-- Don’t add yourself to the README credits in the same pull request as a code change; ask the repository owner.
+- Keep each one about a single thing, and explain why it helps.
+- Say what you tested and what you could not. A syntax check is useful, but it does not show that the game works.
+- **Never include game files.** That means ISOs, extracted files, and anything from `build`, `extract` or `insert`.
+- Do not add yourself to the credits in the same pull request. Ask the repository owner.
 
 Thanks for lending your time and skills to the project.

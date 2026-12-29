@@ -1,37 +1,91 @@
-# Known issues and untested areas
+# Known issues
 
-## Testing
+Something not listed here? Please [open an issue](https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues/new). A screenshot helps a lot.
 
-Tested in **PPSSPP v1.20.4 on Windows** only. Not tested on real PSP hardware or other emulators. A long play-through of every scene has not been done.
+Last checked against the source code on 29 December 2026.
 
-## Translation quality
+## What is translated
 
-- Large parts are unreviewed machine translation ([TRANSLATION_WORKFLOW.md](TRANSLATION_WORKFLOW.md)).
-- Some lines lack context (numeric `[VARn]` slots, pronouns).
-- The diary date header (`12月3日`) is still Japanese.
-- Only Toro is translated. INU, KAERU, ROBO and USAGI are not.
-- Text drawn inside images and some menus is not covered by the text patches.
+| Part of the game | Status |
+|---|---|
+| Toro | Dialogue, diary, items and word list are in English. About 8,800 of 14,600 lines come only from the unreviewed base translation, and many of the others are unreviewed too |
+| Suzuki, Jun, Pierre | A few lines each: 17, 13 and 29 |
+| Ricky | Nothing yet |
+| Menus and settings | Mostly English |
+| Menu images | The ones in `textures/GUI/` |
+| On-screen keyboard | English letters and word suggestions |
 
-## Layout
+The 3D models and most images outside the menus are unchanged, so some Japanese will be left even when the text is finished.
 
-- The developer's `word_wrap.py` wraps at 140 px, the speech-bubble width. Diary pages and inventory boxes are narrower, so text can run past the edge. Per-box widths are needed for a proper fix (`word_wrap.py --width` is the planned option). Diary entries were shortened to about 100 characters as a stopgap (`toro_diary_trim.txt`).
-- Bubbles hold about four rows; lines were wrapped to that.
+## What has been tested
 
-## For the developer to check in game
+The full build has been tested in **PPSSPP v1.20.4 on Windows** only. These have not been tested:
 
-Code-index differences between the original script and `toro_messages.txt`: `$54A2`, `$6CF9`, `$7069`, `$851C6` (original `[WORD1]`, patch `[WORD0]`) and `$8513B`, `$85213`, `$85273` (original `[WORD0]`, patch `[WORD1]`). They may be correct; they were not verified.
+- A build with the long text and typed-word limit on a real PSP or PS Vita
+- The Linux build with the long text
+- The English keyboard and long text played together for any length of time
+- A complete playthrough
 
-## English IME patch (`patches/ime/`, added by the developer)
+## Bugs
 
-- It is applied before the text patches. The long-text fix and the 16-character limit were checked together with it in a test build (BOOT.BIN differs from the IME-only file only in the three word-limit bytes; the two dictionaries are still in `DATA.BP`; the long-text messages pass the emulation check). Not played in the game with both together yet.
-- The IME delta comes from the Chinese release and also changes some Japanese strings in `BOOT.BIN` (for example `女`, `男`, `年`, `月`, `日`, `型`, `座` become other characters). Where `patches/boot.txt` translates the same string, Atlas overwrites it afterwards and it is fine. Strings that `boot.txt` does not cover (for example the blood type labels near `$D8370`) may show wrong characters. Worth a look in game by the developer.
-- `build.cmd`: the IME block originally called `wine` and a relative `bpar` path, which do not work on Windows; it now uses `tools\xdelta3\xdelta3.exe` and absolute paths.
-- Long text used to need two `BOOT.BIN` handlers that sat in the same padding as the IME code. It now uses the script's own jump opcode instead (see [LONG_TEXT_POOL.md](LONG_TEXT_POOL.md)), so nothing in `BOOT.BIN` conflicts. This uses about 53 KB more of `NEKO.KSC` (about 354 KB added in total). If the game ever crashes at start-up, try `--no-base-long` to see whether the size matters.
+### Star signs are probably wrong in Windows builds
 
-## Skipped entries
+Two patches write the star sign names to the same place. On Windows, `patches/ime/boot_ime_patch.asm` moves the names closer together and updates the game's references to them. Then `patches/boot.txt` writes them again at their old positions.
 
-Entries whose `#FIXEDLENGTH` does not match the game file are skipped (`$986A`, `$B70B`, `$89FF4`, `$C7F7`; some are translated elsewhere), as are 7 scan fragments with junk prefixes. `pool_build.py` lists skipped entries when it runs.
+Simulating both patches on that part of the file gives this result: Aries is right, Taurus, Leo, Sagittarius, Capricorn and Aquarius are blank, and the others show a different or partial name. It has not been checked in the game. The Linux build uses an older version of the keyboard patch that does not move the names, so it should not be affected.
 
-## Build integration
+Removing the star signs from `boot.txt` would fix Windows but leave Linux without them, so both builds need to use the same keyboard patch first.
 
-`build.cmd`/`build.sh` run `scripts/pool_build.py` as their last step, so Python 3.8+ is now a build requirement. A possible later cleanup is to move more of the Atlas patching into the pool tool, so Atlas is only needed for the menus and textures.
+### Some star signs are cut short
+
+"Sagittarius" and "Capricorn" do not fit in the 7 bytes `boot.txt` has for each.
+
+### Blood types may show wrong characters
+
+The keyboard patch comes from the Chinese version and changes some Japanese characters in `BOOT.BIN`. `boot.txt` replaces the blood type labels afterwards, but other text it does not cover may still show the wrong characters.
+
+### Text runs out of its box
+
+Lines are wrapped for speech bubbles. Diary pages and item boxes are narrower, so text there can run past the edge. Diary entries were shortened to about 100 characters to help with this.
+
+### Some dates are still in Japanese
+
+The date at the top of a diary page was still shown as `12月3日` when it was last checked.
+
+### Pierre's lines are cut off
+
+8 of the lines in `pierre_excel.txt` are longer than their slots, and only Toro has the long-text system.
+
+### Word slots that need checking
+
+In these lines of `toro_messages.txt`, the English uses a different word slot from the Japanese. They may be right, but nobody has confirmed it in the game.
+
+| Japanese has | English has | Lines |
+|---|---|---|
+| `[WORD1]` | `[WORD0]` | `$54A2`, `$6CF9`, `$7069`, `$851C6` |
+| `[WORD0]` | `[WORD1]` | `$8513B`, `$85213`, `$85273` |
+
+### Lines the build skips
+
+These have a `#FIXEDLENGTH` that does not match the game: `$986A`, `$B70B`, `$89FF4` and `$C7F7`. Some are translated in another file. Seven others start with stray bytes. `pool_build.py` lists every line it skips.
+
+## Text extraction
+
+`ksc_extract.py`, which made the CSV files, finds text by searching for things that look like Japanese. The disassembler, `ksc_dis.py`, gives an exact list. Comparing the two shows that the CSV files:
+
+- are missing 398 lines of dialogue for Toro and 690 for Ricky
+- are missing about 290 of Toro's strings
+- contain about 1,200 entries per script that start partway through a string
+
+Suzuki, Jun and Pierre have not been compared.
+
+Changing `ksc_extract.py` to use `ksc_dis.py` would fix this. It is best done before people start translating in Weblate, because it changes the list of lines.
+
+## Jobs that would help
+
+- A script that turns `translation/*.csv` into patch files. Without it, Weblate translations cannot reach the game.
+- Long text for the other four characters.
+- One keyboard patch for both Windows and Linux.
+- The exact width of the diary page and item boxes.
+- Working out the [DVS and DAK formats](FILE_FORMATS.md#dvs-models-and-dak-animations).
+- Fixing the [old scripts](SCRIPTS.md#old-scripts-with-problems), or removing them.

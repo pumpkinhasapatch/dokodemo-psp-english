@@ -7,6 +7,9 @@ machine translation, where the translated text actually lives, and why the
 artwork is not AI-generated. This file covers the technical details of working
 in the codebase.
 
+The guides for people are in [docs/](./docs/README.md). When you change how something
+works, update the page that describes it.
+
 ## What this project is
 
 A fan translation patch for **Doko Demo Issyo** on the PlayStation Portable
@@ -25,7 +28,9 @@ Do not assume you can test end-to-end. See "Testing" below.
 | `build.cmd` | Windows build script (batch). The reference implementation. |
 | `build.sh` | Linux build script (POSIX `sh`). Should match `build.cmd` in behaviour. |
 | `patches/` | Atlas text scripts. `boot.txt` and per-character message files. |
-| `translation/` | Weblate CSV files for the `.KSC` message scripts. The **source of truth** for translated text. See "Translation CSVs and Weblate". |
+| `patches/ime/` | English keyboard patch: `boot_ime_patch.asm` (Windows, armips), `boot_ime_patch.xdelta` (Linux) and two dictionaries for `DATA.BP`. |
+| `docs/` | Guides for players, translators and developers. |
+| `translation/` | Weblate CSV files for the `.KSC` message scripts. The planned **source of truth** for translated text; they do not reach the build yet. See "Translation CSVs and Weblate". |
 | `weblate/` | Weblate setup script and the optional byte-limit check. Not part of the build. |
 | `textures/GUI/` | English UI textures as `.png`, in per-menu folders. Exported from private vector sources, not edited in place. |
 | `xmb/` | Game icon and background shown in the XMB / PPSSPP menu. |
@@ -63,7 +68,7 @@ These cause real breakage. Check them before changing anything.
    proprietary Sony freeware. Python helpers belong in `scripts/`, not here.
 
 5. **Do not add new dependencies.** The toolchain is fixed: Atlas, bpar, GimConv,
-   pngquant, 7-Zip and Wine. If a change seems to need something else, that is a
+   pngquant, 7-Zip, armips, xdelta3, Python 3.8+ (standard library only) and Wine. If a change seems to need something else, that is a
    signal the approach is wrong. (Weblate is a hosting service for the
    translation CSVs, not a build dependency. `scripts/ksc_extract.py` needs
    `openpyxl` only when writing `.xlsx`; CSV output needs nothing extra.)
@@ -80,20 +85,27 @@ These cause real breakage. Check them before changing anything.
 reference. If you change one, check whether the other needs the same change, and
 say so if you deliberately leave them different.
 
-Both scripts, in order:
+Both scripts do these steps. The order of steps 3 to 6 differs slightly between them.
 
 1. Verify the ISO's MD5 against `a7d8ff8050ac0d1fd6b0d5970eecbd8d`.
-2. Clear `build/` and extract the ISO into it with 7-Zip.
+2. Extract the ISO into an empty `build/` with 7-Zip. `build.cmd` always clears
+   `build/` first. `build.sh` clears it only when it has an ISO; without one it
+   patches the files already there.
 3. Copy the three `xmb/` files over the game's icon and background.
-4. Apply `patches/boot.txt` to `BOOT.BIN` with Atlas.
-5. Generate `patches/param.txt` with the build date and apply it to `PARAM.SFO`.
-6. Make the game load the modified boot file. Windows copies `BOOT.BIN` over
-   `EBOOT.BIN`; Linux deletes `EBOOT.BIN`.
-7. Extract the `.KSC`/`.DIC` text files from `DATA.BP` with bpar, into `extract/`.
+4. Apply the English keyboard patch to `BOOT.BIN` and insert its two dictionaries
+   into `DATA.BP`. **The two scripts use different patches here:** armips with the
+   `.asm` file on Windows, xdelta3 with the `.xdelta` file on Linux. They do not
+   change exactly the same bytes (see "Star signs" in `docs/KNOWN_ISSUES.md`).
+5. Apply `patches/boot.txt` to `BOOT.BIN` with Atlas, after the keyboard patch.
+   Generate `patches/param.txt` with the build date and apply it to `PARAM.SFO`.
+6. Copy `BOOT.BIN` over `EBOOT.BIN`. Do not delete `EBOOT.BIN`: real consoles need it.
+7. Extract the `.KSC`/`.DIC` text files from `DATA.BP` with bpar into `extract/`,
+   unless they are already there.
 8. Copy them to `insert/`, apply the per-character Atlas patches, write them back.
 9. Convert `textures/**/*.png` to `.GIM`: pngquant to 8-bit alpha PNG first, then
    GimConv with `-bpp4 -N`, then insert with bpar and delete the temporary files.
-10. Launch the `build/` folder in PPSSPP if it is installed.
+10. Run `scripts/pool_build.py`: long text, `NEKO.DIC` and the typed-word limit.
+11. Launch the `build/` folder in PPSSPP if it is installed.
 
 ### Character name mapping
 
@@ -142,9 +154,10 @@ Text goes here<END>
 
 - `#JMP($hex)` is the byte offset in the target file. Getting it wrong writes
   over unrelated game data.
-- `#FIXEDLENGTH(n,0)` is the space available in bytes. **English text must fit
-  the original Japanese text's byte length.** Japanese characters are two bytes
-  in Shift-JIS, so there is often less room than it looks.
+- `#FIXEDLENGTH(n,0)` is the space available in bytes, not counting the terminator.
+  **English text must fit the original Japanese text's byte length**, except in
+  Toro's files, where `scripts/pool_build.py` handles longer lines. The
+  `Byte limit` in the CSVs does count the terminator, so it is one higher.
 - `<END>` terminates a string. `[LR]` is a line return.
 - Keep the `//` comment with the original Japanese where it exists. It is how
   reviewers check the translation.
@@ -168,6 +181,9 @@ text in them; the next export will overwrite it. `scripts/atlas_to_excel.py` and
 
 Files without that header, such as `patches/boot.txt` and
 `patches/toro_messages.txt`, are maintained by hand and can be edited directly.
+
+`patches/pool/toro_msgfix.txt` is generated too, by `scripts/fix_msgs.py`. Rerun that
+script after editing Toro's speech bubbles.
 
 **The project is moving from the Google spreadsheet to the CSV files in
 `translation/` (edited through Weblate) as the source of truth.** Until
@@ -217,9 +233,9 @@ A value's type is its top 4 bits (`7` = function, payload is a code offset;
 `5`/`6` = string, payload is a data offset). Jumps and calls use **absolute
 24-bit code offsets**, relative to the start of the code (file offset - 28).
 
-**What we checked.** With the opcode table in `ksc_dis.py`, `NEKO.KSC` and
-`KAERU.KSC` decode from start to end with every jump and call landing on an
-instruction boundary. All 1,348 (NEKO) and 1,337 (KAERU) function values in the
+**What we checked.** With the opcode table in `ksc_dis.py`, all five scripts
+decode from start to end with every jump and call landing on an instruction
+boundary. All 1,348 (NEKO) and 1,337 (KAERU) function values in the
 variable tables land on instruction boundaries, and every `push_str` operand
 lands on the start of a string in the data segment. That is very unlikely by
 chance, but it does not prove what each opcode does. The game was not run.
@@ -249,16 +265,13 @@ use `yield <id>, <argc>`; for example `yield 0x11, 1` takes one argument.
 24-bit operand that is *not* an address: it is repeated (one value 29 times in
 `NEKO.KSC`) and often points into the middle of an instruction. Opcode `0x71`
 takes a 16-bit operand. Opcodes `0x03` and `0x7d` exist and take none. Opcode `0xd8` (`ROBO.KSC` only, once) takes a 16-bit operand. Everything
-else matches the 2003 table. All five scripts (NEKO, KAERU, USAGI, ROBO, INU) disassemble with 0 decode errors and 0 validation problems; the game itself was not run.
+else matches the 2003 table.
 
-**Lengthening text.** Possible in principle, not built. Every code address would
-have to be relocated: the operands of `jmp`, `jz`, `jnz`, `foreach`, `frame_push`,
-`call`, `jsr`, `push_func` and `call_wh`, the destinations in `switch` chains,
-the function values in the variable tables, and the entry point. Data-segment
-strings need the data offsets in `push_str` and in string values fixed too, and
-the data segment may hold arrays of values (not checked). Do not patch text
-longer than its original until a rebuilder exists and has been tested in a
-running game.
+**Lengthening text.** Inserting bytes would move every code address after them, so
+nothing does that. Instead `scripts/ksc_pool.py` appends long text to the end of
+the file and jumps to it with opcode `0x10`, or repoints the string reference. The
+build does this for `NEKO.KSC` only. For the other scripts, do not write text
+longer than the original. See `docs/LONG_TEXT_POOL.md`.
 
 **Known gaps.**
 - `scripts/ksc_extract.py` still finds strings by scanning bytes. Compared with
@@ -266,7 +279,7 @@ running game.
   file), misses 398 (NEKO) and 690 (KAERU) inline messages, and misses about 290
   referenced data strings in NEKO. Moving it onto `ksc_dis.py` would give an exact
   list. Until then the CSV row set is incomplete and has some duplicates.
-- Only `NEKO.KSC` and `KAERU.KSC` were tested. `ROBO`, `USAGI` and `INU` are untested.
+- That comparison was only done for `NEKO.KSC` and `KAERU.KSC`.
 - `BOOT.BIN` is a PSP relocatable PRX (Allegrex MIPS) loaded at `0x08804000`.
   Addresses from a Ghidra project based at 0 map to `0x08804000 + address`. The KSC
   object constructor is at `0x0881B7F8`; it stores the virtual path
@@ -278,7 +291,8 @@ running game.
 ## Text formatting for in-game display
 
 The PSP screen is narrow and the font is proportional. `scripts/char_widths.txt`
-has per-character pixel widths and `scripts/word_wrap.py` wraps text to fit.
+has per-character pixel widths and `scripts/fix_msgs.py` wraps
+Toro's speech bubbles to fit (124 px). `scripts/word_wrap.py` is an older version.
 Control codes that appear in extracted text must be preserved exactly; they are
 byte sequences the game interprets, not literal text.
 
@@ -296,8 +310,8 @@ byte sequences the game interprets, not literal text.
 
 `04` is not a code either. It only appears as the last byte of a string, so `04 00` is a terminator variant. The CSVs leave it out and note "Ends with the 04 00 terminator variant" in `developer_comments`; the exporter must write it back.
 
-`scripts/extract_ksc_strings.py` is the older extractor and documents the first
-codes. `scripts/ksc_extract.py` is the newer one: it also writes spreadsheets
+`scripts/extract_ksc_strings.py` is the older extractor. It documents the first
+codes but does not run on Python 3. `scripts/ksc_extract.py` is the newer one: it also writes spreadsheets
 with byte-length formulas and handles the codes above. `scripts/ksc_dis.py` is a
 disassembler: `python3 scripts/ksc_dis.py NEKO.KSC -o NEKO.kasm` writes a listing
 and reports any decode or jump-target problems. `scripts/ksc_decompile.py` turns the
@@ -344,8 +358,8 @@ Clean up any temporary directories you create.
 - Keep changes focused. Build system, translations and textures are separate
   concerns and separate PRs.
 - Say what you tested and what you could not test.
-- Translation text now lives in `translation/*.csv`. Edit it through Weblate where
-  possible. If you submit text directly, see [AI_POLICY.md](./AI_POLICY.md).
+- Text that should appear in the game now has to go in `patches/`. An edit to
+  `translation/*.csv` alone does not reach the build yet. If you submit text directly, see [AI_POLICY.md](./AI_POLICY.md).
 - Do not add yourself to the README credits in the same PR as a code change;
   ask the repository owner.
 
