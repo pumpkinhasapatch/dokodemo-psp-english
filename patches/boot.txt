@@ -68,52 +68,7 @@ Type AB<END>
 // O
 Type <$82><$6E><END>
 
-// Star signs
-#JMP($D8398)
-#FIXEDLENGTH(11,0)
-Aries<END>
-
-#JMP($D83A4)
-Taurus<END>
-
-#JMP($D83B0)
-Gemini<END>
-
-#JMP($D83BC)
-#FIXEDLENGTH(7,0)
-Cancer<END>
-
-#JMP($D83C4)
-Leo<END>
-
-#JMP($D83CC)
-#FIXEDLENGTH(11,0)
-Virgo<END>
-
-#JMP($D83D8)
-Libra<END>
-
-#JMP($D83E4)
-Scorpio<END>
-
-#JMP($D83F0)
-#FIXEDLENGTH(7,0)
-// Too long, check if its correct
-//いて座
-Sagittarius<END>
-
-#JMP($D83F8)
-//やぎ座
-Capricorn<END>
-
-#JMP($D8400)
-#FIXEDLENGTH(11,0)
-//みずがめ座
-Aquarius<END>
-
-#JMP($D840C)
-#FIXEDLENGTH(7,0)
-Pisces<END>
+// Star signs are not here: patches/ime/boot_ime_patch.asm writes them and moves their pointers
 
 // Replace Japanese keypad characters with ABCs
 #JMP($D92C8)
