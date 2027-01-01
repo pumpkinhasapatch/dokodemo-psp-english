@@ -7,6 +7,7 @@ the same way as the files inside `DATA.BP`.
 |---|---|---|---|---|---|
 | Koneko | `koneko_toro` | Toro | Toro | [Koneko mo Issho: Koneko by Mihna-Cohrvenn (DeviantArt)](https://www.deviantart.com/mihna-cohrvenn/art/1198218548) (`koneko_toro/source/Koneko.blend`) |
 | Sora | `sora_over_toro` | Toro | Sora | [Sora, Toro and Friends: Onsen Town (The Models Resource)](https://models.spriters-resource.com/mobile/toroandfriendsonsentown/asset/327150/) |
+| Jake | `jake_pierre` | Pierre | Jake | [Jake, Bloons Adventure Time TD (The Models Resource)](https://models.spriters-resource.com/pc_computer/bloonsadventuretimetd/asset/347594/) |
 | L. Suzuki (purple robot) | `L_suzuki` | Suzuki | LSuzuki | Main game and title screen | No download: made for this project from the game's Suzuki model and a reference picture (`L_suzuki/purple_robot.py`) |
 
 ## Installing
@@ -18,6 +19,7 @@ Linux.
 ```
 py scripts\insert_models.py koneko_toro
 py scripts\insert_models.py sora_over_toro
+py scripts\insert_models.py jake_pierre
 py scripts\insert_models.py L_suzuki
 ```
 
