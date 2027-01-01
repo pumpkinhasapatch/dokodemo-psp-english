@@ -133,8 +133,8 @@ cd dokodemo-psp-english
 sudo chmod -R a+xX ./*
 
 # Install Wine (replace 'apt' with your package manager).
-# pngquant, Atlas, 7-Zip and bpar are set up by the build script automatically,
-# but installing pngquant and gcc yourself also works.
+# Atlas, 7-Zip and pngquant are downloaded by the build script automatically
+# (installing pngquant yourself also works). bpar is included. Python 3.8+ is needed.
 sudo apt install wine -y
 
 # Attempt to patch the game based on current source files.
@@ -151,7 +151,7 @@ The script also runs `scripts/pool_build.py` at the end (longer English text and
 
 ### Full build, in short
 
-`build.cmd` / `build.sh` give the complete patch. They finish by running `scripts/pool_build.py`, which is needed because Atlas cannot make a line longer than the Japanese original. It can also be run again on its own. See [docs/](docs/README.md) for how it works and known issues.
+`build.cmd` / `build.sh` start `build.py`, which gives the complete patch. It finishes by running `scripts/pool_build.py`, which is needed because Atlas cannot make a line longer than the Japanese original. It can also be run again on its own. See [docs/](docs/README.md) for how it works and known issues.
 
 ### MacOS
 

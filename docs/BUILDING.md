@@ -1,11 +1,11 @@
 # Building
 
-`build.cmd` / `build.sh` do everything in one go. The build has two parts:
+`build.cmd` / `build.sh` start `build.py`, which does everything in one go (you can also run `python build.py [game.iso] [--skip-textures] [--skip-pool]`). The build has two parts:
 
 1. **Atlas and textures** (the original build): extracts the game, runs Atlas with the hand-written patches, converts textures, repacks `DATA.BP`. Atlas can only write text that is **no longer than the Japanese original**.
 2. **`scripts/pool_build.py`**, run automatically at the end: adds what Atlas cannot do: lines longer than the original, the string-table and word-list text, and the 16-character typed-word limit.
 
-The scripts check for Python before they start, so a missing Python is reported at the beginning, not after the long part.
+The wrappers check for Python before they start, and `build.py` lists every missing program before it touches `build/`.
 
 ## Requirements
 
