@@ -21,7 +21,8 @@
   <a href="https://discord.gg/3EYqGKpqNG"><img src="https://img.shields.io/discord/824319065773441045?logo=discord&logoColor=white&color=5865F2&label=Toro's%20Friend%20Dungeon" alt="Discord"></a><br>
   <a href="https://github.com/pumpkinhasapatch/dokodemo-psp-english/releases"><img src="https://img.shields.io/github/downloads/pumpkinhasapatch/dokodemo-psp-english/total" alt="Releases"></a>
   <a href="https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues"><img src="https://img.shields.io/github/issues/pumpkinhasapatch/dokodemo-psp-english" alt="Issues"></a>
-  <a href="https://github.com/pumpkinhasapatch/dokodemo-psp-english/commits/dev"><img src="https://img.shields.io/github/last-commit/pumpkinhasapatch/dokodemo-psp-english/dev" alt="Commits"></a>
+  <a href="https://github.com/pumpkinhasapatch/dokodemo-psp-english/commits/main"><img src="https://img.shields.io/github/last-commit/pumpkinhasapatch/dokodemo-psp-english/main" alt="Commits"></a>
+  <a href="https://hosted.weblate.org/engage/dokodemo-psp-english/"><img src="https://hosted.weblate.org/widget/dokodemo-psp-english/svg-badge.svg" alt="Translation status"></a>
   <a href="https://ko-fi.com/pumpkinhasapatch"><img src="https://img.shields.io/badge/support_me_on-ko_fi-red?logo=ko-fi" alt="Ko-Fi"></a>
 </p>
 
