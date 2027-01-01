@@ -10,6 +10,7 @@
 #include <dirent.h>
 #include <sys/mman.h>
 #include <sys/stat.h>
+#include <time.h>
 
 static int deep_debug = 0;
 char const* help =	\
@@ -19,7 +20,92 @@ char const* help =	\
 	"   -x\t\tExtract the .BP{M,} archive.\n"	\
 	"   -i\t\tInject a file into the .BP{M,} archive.\n"	\
 	"   -c\t\tCreate the .BP{M,} archive. DON'T USE THIS.\n"	\
-	"   -d\t\tGo deeper. If you are inspecting game files, use this.";
+	"   -d\t\tGo deeper. If you are inspecting game files, use this.\n"	\
+	"   -t\t\tPrint how long everything took (to stderr).";
+
+/* Timing (-t). Exactly one phase is on the clock at any moment, so the phases
+ *  always add up to the total. */
+enum phase { T_THINK, T_LOAD, T_READ, T_WRITE, T_PRINT, T_WAIT, T_COUNT };
+static struct
+{
+	bool on;
+	enum phase now;
+	double start, last, spent[T_COUNT];
+	// Per file extraction
+	unsigned files;
+	double file_sum, file_min, file_max;
+	char file_max_name[256];
+	// Injection
+	bool injected;
+	unsigned long old_size, new_size;
+} timing;
+
+static double
+now_ms()
+{
+	struct timespec t;
+	clock_gettime(CLOCK_MONOTONIC, &t);
+	return t.tv_sec * 1e3 + t.tv_nsec / 1e6;
+}
+
+// Switches the clock to another phase, returns the old one so it can be restored
+static enum phase
+t_switch(enum phase next)
+{
+	enum phase old = timing.now;
+	if (timing.on)
+	{
+		double t = now_ms();
+		timing.spent[old] += t - timing.last;
+		timing.last = t;
+		timing.now = next;
+	}
+	return old;
+}
+
+static void
+t_file_done(double start, char const* name)
+{
+	if (!timing.on) return;
+	double ms = now_ms() - start;
+	if (timing.files == 0 || ms < timing.file_min) timing.file_min = ms;
+	if (timing.files == 0 || ms > timing.file_max)
+	{
+		timing.file_max = ms;
+		snprintf(timing.file_max_name, sizeof timing.file_max_name, "%s", name);
+	}
+	timing.file_sum += ms;
+	++timing.files;
+}
+
+// Runs at exit
+static void
+t_report()
+{
+	fflush(stdout);
+	t_switch(T_THINK);
+	double* p = timing.spent;
+	double total = timing.last - timing.start - p[T_WAIT];
+	
+	fprintf(stderr, "\n--- Timing (milliseconds) ---\n");
+	fprintf(stderr, "Thinking        : %10.3f\n", p[T_THINK]);
+	fprintf(stderr, "Archive to RAM  : %10.3f\n", p[T_LOAD]);
+	fprintf(stderr, "Reading files   : %10.3f\n", p[T_READ]);
+	fprintf(stderr, "Writing to disk : %10.3f\n", p[T_WRITE]);
+	fprintf(stderr, "Printing text   : %10.3f\n", p[T_PRINT]);
+	fprintf(stderr, "Total           : %10.3f\n", total);
+	if (timing.files)
+	{
+		fprintf(stderr, "One file (avg)  : %10.3f  (%u files)\n",
+		        timing.file_sum / timing.files, timing.files);
+		fprintf(stderr, "One file (best) : %10.3f\n", timing.file_min);
+		fprintf(stderr, "One file (worst): %10.3f  (%s)\n",
+		        timing.file_max, timing.file_max_name);
+	}
+	if (timing.injected)
+		fprintf(stderr, "Injected        : %lu bytes over %lu bytes\n",
+		        timing.new_size, timing.old_size);
+}
 
 // Useful for debugging
 struct common_header
@@ -138,6 +224,7 @@ debug()
 void
 debugfp(FILE* FP, int offset)
 {
+	enum phase old_phase = t_switch(T_PRINT);
 	long initial_pos = ftell(FP);
 	printf("=================== Debug : %08u ===================\n|  ", ftell(FP));
 	
@@ -157,9 +244,26 @@ debugfp(FILE* FP, int offset)
 	
 	printf(" |\n========================================================\n");
 	fseek(FP, initial_pos, SEEK_SET);
+	t_switch(old_phase);
 }
 
-
+/* From here on, these calls put themselves on the right clock.
+ *  fseek counts as writing since it's what flushes our buffered writes. */
+#define TIMED(which, call) ({	\
+	enum phase _old = t_switch(which);	\
+	__typeof__(call) _ret = (call);	\
+	t_switch(_old);	\
+	_ret; })
+#undef getchar
+#define fread(...)  TIMED(T_READ,  fread(__VA_ARGS__))
+#define fwrite(...) TIMED(T_WRITE, fwrite(__VA_ARGS__))
+#define fseek(...)  TIMED(T_WRITE, fseek(__VA_ARGS__))
+#define fopen(...)  TIMED(T_WRITE, fopen(__VA_ARGS__))
+#define fclose(...) TIMED(T_WRITE, fclose(__VA_ARGS__))
+#define mkdir(...)  TIMED(T_WRITE, mkdir(__VA_ARGS__))
+#define puts(...)   TIMED(T_PRINT, puts(__VA_ARGS__))
+#define printf(...) TIMED(T_PRINT, printf(__VA_ARGS__))
+#define getchar()   TIMED(T_WAIT,  getchar())
 
 // NOTE internally uses path, works fine for this program
 void
@@ -410,7 +514,9 @@ read_files(unsigned deep)
 		else {
 			uchar* data = files[i].data = F_head;
 		
+			double file_start = timing.on ? now_ms() : 0;
 			create_file(files + i, data);
+			t_file_done(file_start, files[i].filename);
 			debug();
 		}
 	}
@@ -674,8 +780,10 @@ inject_to_new_file(char const* real_filename,
 	else
 	{
 		// Pad up to the old size so every other file keeps its offset (and alignment)
+		enum phase old_phase = t_switch(T_WRITE);
 		for (long i = new_origin_size; i < origin_file->filesize; ++i)
 			fputc(0, outfile);
+		t_switch(old_phase);
 		fwrite(F_head + origin_file->filesize, 1,
 		       (int)F_size - (entry_point + origin_file->filesize), outfile);
 	}
@@ -701,6 +809,9 @@ inject_to_new_file(char const* real_filename,
 	free(tmpptr);
 	
 	fclose(infile);
+	timing.injected = true;
+	timing.old_size = origin_file->filesize;
+	timing.new_size = new_origin_size;
 	exit(0);
 }
 
@@ -795,6 +906,12 @@ main(int argc, char const** argv)
 		case 'd': opts.d = 1; break;
 		case 'c': opts.c = 1; break;
 		case 'i': opts.i = 1; break;
+		case 't':
+			if (timing.on) break;
+			timing.on = true;
+			timing.start = timing.last = now_ms();
+			atexit(t_report);
+			break;
 		default:
 			printf("%s\n\nUnrecognized option \"%c\".\n", help, i[0]);
 			return EXIT_FAILURE;
@@ -822,8 +939,10 @@ main(int argc, char const** argv)
 #ifdef MMAP_MEMCPY
 		uchar* F_map = F;
 	
+		enum phase old_phase = t_switch(T_LOAD);
 		F = malloc(F_size);
 		memcpy(F, F_map, F_size);
+		t_switch(old_phase);
 		F_head = F;
 #endif	
 	
@@ -877,8 +996,10 @@ main(int argc, char const** argv)
 #ifdef MMAP_MEMCPY
 		F_map = F;
 	
+		enum phase old_phase = t_switch(T_LOAD);
 		F = malloc(F_size);
 		memcpy(F, F_map, F_size);
+		t_switch(old_phase);
 		F_head = F;
 #endif	
 		if (!F)
