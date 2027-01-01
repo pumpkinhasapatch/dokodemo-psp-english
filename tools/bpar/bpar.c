@@ -555,7 +555,10 @@ inject_update_offsets(FILE* FP,
 {
 	long o_pos = ftell(FP);
 	uchar buf[4];
-	if (new_origin_size > origin_file->filesize)
+	/* Smaller files are zero-padded to their old size by inject_to_new_file, so
+	 *  nothing moves (diff of 0) and only the file's own size entry changes. */
+	int new_size_diff = new_origin_size > origin_file->filesize
+	                  ? new_origin_size - origin_file->filesize : 0;
 	{
 		fread(buf, 1, 4, FP);
 		unsigned num_files = dec_uint(buf, 4);
@@ -585,7 +588,6 @@ inject_update_offsets(FILE* FP,
 			if (_file == origin_file && origin_file->offset == offset)
 				printf("Found Self : %d\n", i);
 			
-			int new_size_diff = new_origin_size - origin_file->filesize;
 			if (_file && offset > _file->offset)
 			{
 				printf("Shifting %d - %s of %u files", i, _file->filename, num_files);
@@ -669,9 +671,11 @@ inject_to_new_file(char const* real_filename,
 		       F_size - (entry_point + origin_file->filesize), outfile);
 		
 	}
-	else if (new_origin_size < origin_file->filesize)
+	else
 	{
-	        // Broken.
+		// Pad up to the old size so every other file keeps its offset (and alignment)
+		for (long i = new_origin_size; i < origin_file->filesize; ++i)
+			fputc(0, outfile);
 		fwrite(F_head + origin_file->filesize, 1,
 		       (int)F_size - (entry_point + origin_file->filesize), outfile);
 	}
@@ -680,7 +684,7 @@ inject_to_new_file(char const* real_filename,
 	long final_pos = ftell(outfile);
 	
 	
-	// If new file is bigger, we need to update all indexes within file
+	// Update the file's size, and shift the other offsets if it grew
 	fseek(outfile, 0, SEEK_SET);
 	inject_update_offsets(outfile, real_filename, new_origin_size,
 	                      origin, origin_file, deep_file);
