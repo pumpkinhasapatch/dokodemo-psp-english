@@ -7,11 +7,14 @@
 | [Playing](PLAYING.md) | Applying the patch, emulators and real consoles, controls, typing in English, fixing problems |
 | [Game manual](GAME_MANUAL.md) | The original instruction booklet, machine-translated |
 | [Known issues](KNOWN_ISSUES.md) | What is translated, what is broken and what has not been tested |
+| [Character models](../models/README.md) | Optional replacement models and how to install them |
 
 ## Working on the project
 
 | Page | What it covers |
 |---|---|
+| [Where things go](../CONTRIBUTING.md#where-things-go) | Which place to use for tasks, guides, translations and chat |
+| [Roadmap](ROADMAP.md) | What is left before 1.0, and who each kind of work suits |
 | [Building](BUILDING.md) | Running the build scripts, making an ISO or xdelta file, fixing build errors |
 | [Translating](TRANSLATION_WORKFLOW.md) | Where the text lives, how to change a line, control codes, length limits, review status |
 | [Scripts](SCRIPTS.md) | Every helper script, what it needs and how to run it |

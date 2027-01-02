@@ -13,7 +13,8 @@ All numbers are little-endian (lowest byte first) unless noted.
 | [DIC](#dic-word-lists) | Each character's built-in words | Partly | Yes, in place |
 | [NJBASE.A, NJLEARN.A](#njbasea-and-njlearna-keyboard-dictionaries) | Keyboard word suggestions | Partly | Only by regenerating them |
 | [GIM](#gim-images) | Images and textures | Yes | Yes, at the same size |
-| [DVS, DAK](#dvs-models-and-dak-animations) | 3D models and animations | No | No |
+| [DVS](#dvs-models) | 3D models | Mostly | Yes |
+| [DAK](#dak-animations) | Animations for the models | Partly | Yes, with a script |
 | [SGD](#other-files) | Sound | No | No |
 | [BOOT.BIN](#bootbin) | The game's program, including menu text | Partly | Yes, with care |
 
@@ -95,8 +96,9 @@ Things to watch out for:
 - **"UNKNOWN MAGIC HEADER" is normal.** It means bpar does not recognise a file type.
 - **bpar finds a file by its path inside the archive.** On Linux it removes the first folder from the path you give it. So `insert/NEKO.KSC` finds `NEKO.KSC`, but `work/insert/NEKO.KSC` finds nothing and shows no error.
 - **On Windows, put `.\` in front of paths**, as in `.\GUI\DIC\NJBASE.A`. Without it, bpar can wait forever for the answer to a question it does not show.
-- **It cannot make a file smaller.** That part of the code is marked as broken. Fill the end of the file with zeros up to its old size.
-- **It can make a file bigger**, but this has corrupted archives in the past. The build does it only for `NEKO.KSC`, and checks the result.
+- **Replacing a file with a smaller one works** since January 2027. bpar fills the leftover space with zeros and updates the size, so nothing else moves. Older versions damaged the archive.
+- **Replacing a file with a bigger one works too**, but everything after it moves. The build does it only for `NEKO.KSC`, and checks the result.
+- **Add `t` to see how long it took**, as in `bpar -xt DATA.BP`. On Windows, `tools\bpar\bpar.bat` does this for you.
 - **It cannot create archives.** The `-c` option only prints a joke.
 
 [bextract](https://github.com/archive-station/bextract) is a Python program that can also extract these archives.
@@ -226,24 +228,81 @@ GimConv.exe FILE-fs8.png -o FILE.GIM -bpp4 -N
 
 Images for the game's menus need to be 16-colour indexed images (`-bpp4`) stored in normal pixel order (`-N`). The build runs `pngquant` first to reduce the colours. Images outside the `GUI` folder may use a different colour depth.
 
-**A replacement must have the same width, height and file size as the original.** Otherwise it can damage `DATA.BP`.
+**Keep the width and height the same as the original.**
 
 `textures/` copies the folder layout inside `DATA.BP`, so `textures/GUI/TITLE/TITLE.png` replaces `GUI\TITLE\TITLE.GIM`. To replace another image, put a PNG at the matching path. Before you make new artwork, ask in Discord: the project has vector originals for most of it.
 
 GIM files are also used as textures on the 3D models.
 
-## DVS: models, and DAK: animations
+## DVS: models
 
-DVS files are 3D models. DAK files appear to be animations for them. Nobody has worked out either format yet.
+A DVS file holds a character's 3D model: its skeleton, its meshes, and a table of materials that name the GIM textures to use. Most of the layout has been worked out from sample files, and the project has built working replacement models with it.
 
-What we have is how each file starts, which is enough to recognise one:
+The file starts with `44 56 53 00 FD B8 73 77` ("DVS", then a value that DAK files also have).
 
-| Format | First 8 bytes |
+**The parts of the file, in order**
+
+| Part | What is in it |
 |---|---|
-| DVS | `44 56 53 00 FD B8 73 77` ("DVS", then a value both formats share) |
-| DAK | `44 41 4B 00 FD B8 73 77` ("DAK", then the same value) |
+| Material table | The number of materials is at `0x14`. Our tools copy the table unchanged |
+| Bounding box, then the number of nodes | |
+| Nodes | Joints and meshes, one after another |
 
-If you have experience with 3D formats, this is a good place to help.
+**Each node** has the position of the next node divided by 4 (4 bytes), a kind (2 bytes: `1` is a mesh, `3` is a joint), whether it has a parent (2 bytes) and the parent's number (2 bytes). After that come its position, two rotations, its scale, and its mesh if it has one.
+
+**Each mesh** contains:
+
+| Data | Stored as |
+|---|---|
+| Flags | `0x1000`: each vertex has its own colour. `0x0004`: the mesh bends with the skeleton |
+| Vertex positions | Three 2-byte numbers. Multiply by the mesh's scale and divide by 32767 |
+| Normals | Three 1-byte numbers |
+| Colours | Red, green, blue and alpha, one byte each. An alpha of `0x80` is fully opaque |
+| Texture coordinates | Two 4-byte floats. Not every mesh has them, and no flag says so |
+| Bones and weights | Up to four bones for each vertex |
+| Faces | Triangle strips and triangle lists |
+
+Still unknown: two of the flags, the edge or outline lists, and one type of face group. The full layout is at the top of [`scripts/dvs_tool.py`](../scripts/dvs_tool.py).
+
+To look at a model in Blender, convert it to GLB:
+
+```
+python scripts/dvs_tool.py info TORO.DVS
+python scripts/dvs_tool.py export TORO.DVS toro.glb
+python scripts/dvs_tool.py import TORO.DVS edited.glb NEW.DVS
+```
+
+`import` is for moving and recolouring what is already there. You cannot add or remove vertices or faces with it. The versions of `dvs_tool.py` inside the `models/` folders can also replace a whole mesh. See [Scripts](SCRIPTS.md#character-models).
+
+The title screen has its own copy of each model, in the `CHARMODEL_TITLE` folder.
+
+## DAK: animations
+
+A DAK file is one animation for a DVS model, such as walking or dancing. This layout correctly reads all 206 of Pierre's animations that are in `models/jake_pierre`. Other characters have not been checked.
+
+The file starts with `44 41 4B 00 FD B8 73 77`. The animation data starts at `0x20`, as a list of records, one for each part of the skeleton that moves.
+
+**Each record**
+
+| Offset | Size | Meaning |
+|---|---|---|
+| `0x00` | 4 | Position of the next record, divided by 4 |
+| `0x04` | 2 | Number of the node in the DVS that it moves |
+| `0x06` | 2 | Number of tracks |
+| `0x08` | 64 | Unknown |
+| `0x48` | | The tracks |
+
+**Each track** starts with a kind (1 byte), a mode (1 byte) and a count (2 bytes):
+
+| Kind | Mode | Size of the data after that | What it is |
+|---|---|---|---|
+| `1` | `1` | 28 bytes | Position that does not change. It starts with X, Y and Z as floats |
+| `1` | Others | 16 bytes, plus 40 for each key | Position that changes over time |
+| `2` | `1` | 12 bytes for each key | Probably rotation |
+| `2` | `2` | 16 bytes for each key | Probably rotation |
+| Others | | 8 bytes for each key | Unknown |
+
+There is no converter for DAK files yet. `models/jake_pierre/tweak_daks.py` shows how to change positions in them.
 
 ## BOOT.BIN
 

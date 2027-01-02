@@ -28,7 +28,8 @@ Do not assume you can test end-to-end. See "Testing" below.
 | `build.cmd` | Windows build script (batch). The reference implementation. |
 | `build.sh` | Linux build script (POSIX `sh`). Should match `build.cmd` in behaviour. |
 | `patches/` | Atlas text scripts. `boot.txt` and per-character message files. |
-| `patches/ime/` | English keyboard patch: `boot_ime_patch.asm` (Windows, armips), `boot_ime_patch.xdelta` (Linux) and two dictionaries for `DATA.BP`. |
+| `patches/ime/` | English keyboard patch: `boot_ime_patch.asm` (applied with armips) and two dictionaries for `DATA.BP`. |
+| `models/` | Optional character models, installed after a build with `scripts/insert_models.py`. |
 | `docs/` | Guides for players, translators and developers. |
 | `translation/` | Weblate CSV files for the `.KSC` message scripts. The planned **source of truth** for translated text; they do not reach the build yet. See "Translation CSVs and Weblate". |
 | `weblate/` | Weblate setup script and the optional byte-limit check. Not part of the build. |
@@ -68,7 +69,7 @@ These cause real breakage. Check them before changing anything.
    proprietary Sony freeware. Python helpers belong in `scripts/`, not here.
 
 5. **Do not add new dependencies.** The toolchain is fixed: Atlas, bpar, GimConv,
-   pngquant, 7-Zip, armips, xdelta3, Python 3.8+ (standard library only) and Wine. If a change seems to need something else, that is a
+   pngquant, 7-Zip, armips, Python 3.8+ (standard library only) and Wine. If a change seems to need something else, that is a
    signal the approach is wrong. (Weblate is a hosting service for the
    translation CSVs, not a build dependency. `scripts/ksc_extract.py` needs
    `openpyxl` only when writing `.xlsx`; CSV output needs nothing extra.)
@@ -93,9 +94,8 @@ Both scripts do these steps. The order of steps 3 to 6 differs slightly between 
    patches the files already there.
 3. Copy the three `xmb/` files over the game's icon and background.
 4. Apply the English keyboard patch to `BOOT.BIN` and insert its two dictionaries
-   into `DATA.BP`. **The two scripts use different patches here:** armips with the
-   `.asm` file on Windows, xdelta3 with the `.xdelta` file on Linux. They do not
-   change exactly the same bytes (see "Star signs" in `docs/KNOWN_ISSUES.md`).
+   into `DATA.BP`. Both scripts use armips. This patch also writes the star sign
+   names, so do not put those in `patches/boot.txt`.
 5. Apply `patches/boot.txt` to `BOOT.BIN` with Atlas, after the keyboard patch.
    Generate `patches/param.txt` with the build date and apply it to `PARAM.SFO`.
 6. Copy `BOOT.BIN` over `EBOOT.BIN`. Do not delete `EBOOT.BIN`: real consoles need it.

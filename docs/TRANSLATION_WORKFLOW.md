@@ -6,7 +6,7 @@ If you want to help and are not sure where to start, ask in the [Discord server]
 
 ## Where the text lives
 
-The project is moving from a Google spreadsheet to CSV files that can be edited in Weblate. That move is not finished, so there are three places to know about.
+The project is moving from a Google spreadsheet to CSV files that are edited in [Weblate](https://hosted.weblate.org/engage/dokodemo-psp-english/). That move is not finished, so there are three places to know about.
 
 | Place | What it is for | Does an edit reach the game? |
 |---|---|---|

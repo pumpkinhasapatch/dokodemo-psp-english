@@ -54,6 +54,17 @@ python scripts/ksc_extract.py extract/NEKO.KSC -o NEKO_text.xlsx
 
 The output contains the game's script, so do not commit it.
 
+## Character models
+
+| Script | What it does | Needs |
+|---|---|---|
+| `insert_models.py` | Puts models from `models/` into a finished build. [How to use it](../models/README.md) | A finished build |
+| `dvs_tool.py` | Converts DVS models to GLB, OBJ, PLY or STL, and puts edited ones back | `numpy` |
+
+Some folders in `models/` have their own, newer `dvs_tool.py`. It can also replace whole meshes, convert GIM textures and read Blender and FBX files. It needs `numpy` and `Pillow`, and `bpy` for Blender and FBX files. The copy in `models/jake_pierre` is the newest. It changes the direction of joint rotations to match the game, and the other copies do not have that change yet.
+
+The other scripts in `models/` were each written to build one particular model.
+
 ## Weblate
 
 | Script | What it does | Needs |
@@ -72,11 +83,13 @@ The output contains the game's script, so do not commit it.
 | `make_pool_test.py` | Builds a small test version of the game with some very long lines | An ISO |
 | `verify_ksc_pool.py` | Runs the game's own code in an emulator and compares long lines with normal ones | The game, `unicorn` |
 
-## Old scripts with problems
+## Scripts with problems
 
 | Script | Problem | Use instead |
 |---|---|---|
 | `extract_ksc_strings.py` | Does not start in Python 3 | `ksc_extract.py` |
+| `extract_all.cmd` | Puts its folder paths together wrongly, so it cannot find bpar or `DATA.BP`. It also does nothing if `extract/NEKO.KSC` already exists, which is the case after any build | [bpar](FILE_FORMATS.md#using-bpar) |
+| `models/L_suzuki/purple_robot.py` | Stops straight away, because it expects a `dvs_tool.py` in `models/` and there is none | Copy `models/jake_pierre/dvs_tool.py` there first (not tested) |
 | `convert_tsv.cmd` | Passes text to `word_wrap.py` in a way it no longer reads | `excel_to_atlas.py` |
 | `word_wrap.py` | Only works from inside `scripts/`, and breaks some lines earlier than it needs to | `fix_msgs.py` or `rewrap.py` |
 | `width_check.cmd` | An unfinished experiment with sample text | `check_patches.py` |

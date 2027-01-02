@@ -2,7 +2,7 @@
 
 Something not listed here? Please [open an issue](https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues/new). A screenshot helps a lot.
 
-Last checked against the source code on 29 December 2026.
+Last checked against the source code on 2 January 2027.
 
 ## What is translated
 
@@ -15,30 +15,18 @@ Last checked against the source code on 29 December 2026.
 | Menu images | The ones in `textures/GUI/` |
 | On-screen keyboard | English letters and word suggestions |
 
-The 3D models and most images outside the menus are unchanged, so some Japanese will be left even when the text is finished.
+The original 3D models and most images outside the menus are unchanged, so some Japanese will be left even when the text is finished.
 
 ## What has been tested
 
 The full build has been tested in **PPSSPP v1.20.4 on Windows** only. These have not been tested:
 
 - A build with the long text and typed-word limit on a real PSP or PS Vita
-- The Linux build with the long text
+- The Linux build with the long text, and with the keyboard patch now that it uses armips
 - The English keyboard and long text played together for any length of time
 - A complete playthrough
 
 ## Bugs
-
-### Star signs are probably wrong in Windows builds
-
-Two patches write the star sign names to the same place. On Windows, `patches/ime/boot_ime_patch.asm` moves the names closer together and updates the game's references to them. Then `patches/boot.txt` writes them again at their old positions.
-
-Simulating both patches on that part of the file gives this result: Aries is right, Taurus, Leo, Sagittarius, Capricorn and Aquarius are blank, and the others show a different or partial name. It has not been checked in the game. The Linux build uses an older version of the keyboard patch that does not move the names, so it should not be affected.
-
-Removing the star signs from `boot.txt` would fix Windows but leave Linux without them, so both builds need to use the same keyboard patch first.
-
-### Some star signs are cut short
-
-"Sagittarius" and "Capricorn" do not fit in the 7 bytes `boot.txt` has for each.
 
 ### Blood types may show wrong characters
 
@@ -85,7 +73,8 @@ Changing `ksc_extract.py` to use `ksc_dis.py` would fix this. It is best done be
 
 - A script that turns `translation/*.csv` into patch files. Without it, Weblate translations cannot reach the game.
 - Long text for the other four characters.
-- One keyboard patch for both Windows and Linux.
+- Choosing one Python build script to replace `build.cmd` and `build.sh` ([issue #16](https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues/16)).
+- One `dvs_tool.py` in `scripts/`, instead of several copies that do not match.
 - The exact width of the diary page and item boxes.
-- Working out the [DVS and DAK formats](FILE_FORMATS.md#dvs-models-and-dak-animations).
-- Fixing the [old scripts](SCRIPTS.md#old-scripts-with-problems), or removing them.
+- Filling in the unknown parts of the [DVS](FILE_FORMATS.md#dvs-models) and [DAK](FILE_FORMATS.md#dak-animations) formats, and a converter for DAK.
+- Fixing the [scripts with problems](SCRIPTS.md#scripts-with-problems), or removing them.

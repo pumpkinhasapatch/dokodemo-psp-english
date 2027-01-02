@@ -1,6 +1,6 @@
 # Translation files and Weblate
 
-This folder holds the text of all five character scripts as CSV files, ready to be translated in [Weblate](https://weblate.org).
+This folder holds the text of all five character scripts as CSV files, ready to be translated in [our Weblate project](https://hosted.weblate.org/engage/dokodemo-psp-english/).
 
 **Translations made here do not reach the game yet.** Every translation is still empty, and nothing converts these files to patches. To change text in the game today, see [Translating](../docs/TRANSLATION_WORKFLOW.md). The plan is for these files to replace the Google spreadsheet as the source of truth.
 
@@ -30,7 +30,7 @@ The folders are `neko` (Toro), `robo` (Suzuki), `usagi` (Jun), `inu` (Pierre) an
 
 ## Setting up Weblate
 
-This is for maintainers. You need a Weblate server and an API token from someone allowed to create projects.
+This is for maintainers, in case the project has to be set up again. You need a Weblate server and an API token from someone allowed to create projects.
 
 1. Push the CSV files to GitHub first, because Weblate clones the repository.
 2. See what the script would do:
@@ -58,7 +58,7 @@ It creates one project with a component for each of the five scripts. To do it b
 
 ### Checking the length
 
-`weblate/ksc_bytes_check.py` warns translators when a line is longer than the Japanese. Custom checks only work on a server you host yourself. Copy the file to Weblate's Python path and add this to its settings:
+`weblate/ksc_bytes_check.py` warns translators when a line is longer than the Japanese. Custom checks only work on a server you host yourself, so **it does not run on hosted.weblate.org**. Translators there have to follow the byte limit in each line's comment. Copy the file to Weblate's Python path and add this to its settings:
 
 ```python
 CHECK_LIST += ("ksc_bytes_check.KscByteLimitCheck",)

@@ -85,6 +85,8 @@ When it finishes, open the `build` folder in PPSSPP. [Building](docs/BUILDING.md
 | Translate or review text | [Translating](docs/TRANSLATION_WORKFLOW.md) |
 | Understand the game's files | [File formats](docs/FILE_FORMATS.md) |
 | Use the helper scripts | [Scripts](docs/SCRIPTS.md) |
+| Play as a different character model | [Character models](models/README.md) |
+| See what is left to do | [Roadmap](docs/ROADMAP.md) |
 | Check whether a bug is already known | [Known issues](docs/KNOWN_ISSUES.md) |
 
 ## Contributing
@@ -110,8 +112,7 @@ The following programs are included in the `tools` folder or required for the `b
 - [Atlas v1.12 by Steve Monaco "Klarth"](https://github.com/stevemonaco/Atlas) (older versions at [Romhacking.net](https://www.romhacking.net/utilities/224)) - A text patching tool and scripting language to insert new text over the Doko Demo Issyo game data.
 - bpar by swagtoys - https://code.neko.rehab/ddi-tools/file (dead link, [archived](https://github.com/pumpkinhasapatch/ddi-tools)) - To extract and insert files from the game's proprietary DATA.BP archive.
 - [GimConv](https://www.psdevwiki.com/ps3/GimConv) - Sony's freeware (proprietary) Windows program for converting PNG images to the GIM format the game uses. This project uses the version from [RCOMage](https://github.com/kakaroto/RCOMage/releases/tag/1.1.1).
-- [xdelta3](https://github.com/jmacd/xdelta) - open-source binary diff tool. Applies the English keyboard patch on Linux.
-- [armips](https://github.com/Kingcom/armips) - open-source MIPS/ARM assembler. Applies the English keyboard patch on Windows.
+- [armips](https://github.com/Kingcom/armips) - open-source MIPS/ARM assembler. Applies the English keyboard patch.
 - [pngquant](https://pngquant.org) - reduces textures to a 16-colour palette before GimConv
 - [7-Zip](https://www.7-zip.org) - extracts the game ISO
 

@@ -61,8 +61,7 @@ Nobody has tested this. `build.sh` might work with Wine, but it downloads the Li
 | [GimConv](../tools/GimConv/README.md) | Converts PNG to GIM | Included | Included, runs in Wine |
 | [pngquant](https://pngquant.org) | Reduces images to 16 colours | Included | Uses yours if installed, otherwise the included Windows version in Wine |
 | [7-Zip](https://www.7-zip.org) | Extracts the ISO | Included | Downloaded |
-| [armips](https://github.com/Kingcom/armips) | Applies the English keyboard patch | Included | Not used |
-| [xdelta3](https://github.com/jmacd/xdelta) | Applies the English keyboard patch | Not used | Included, runs in Wine |
+| [armips](https://github.com/Kingcom/armips) | Applies the English keyboard patch | Included | Included, runs in Wine |
 | Python 3.8+ | Runs `scripts/pool_build.py` | Install it | Install it |
 
 You do not need to install anything with pip to build the game.
@@ -108,6 +107,10 @@ It always starts from the original script in `extract/`, so running it again is 
 | `--no-op-rewrite` | For troubleshooting. Does not move strings that the script refers to directly, so some choices stay untranslated. |
 | `--hooks` | Uses the old long-text method. It conflicts with the English keyboard patch, so do not use it in a normal build. |
 | `--build DIR`, `--extract DIR` | Uses other folders instead of `build` and `extract`. |
+
+## Adding character models
+
+Building the game again removes any replacement models, so install them last. See [Character models](../models/README.md).
 
 ## Making an ISO
 
@@ -155,7 +158,7 @@ A line uses a character the game cannot show, such as `<`, `>` or a long dash. U
 GimConv was given an image that is not in 8-bit indexed format. The build runs pngquant first to prevent this, so check that pngquant works.
 
 **`Filesize too large! Archive corrupt, aborting...`**
-`DATA.BP` is damaged, usually because a replacement file was a different size from the original. Check that new textures have the same width and height as the originals, then rebuild from the ISO.
+`DATA.BP` is damaged. Older versions of bpar caused this when a replacement file was smaller than the original, so make sure your copy of the project is up to date. Check that new textures have the same width and height as the originals, then rebuild from the ISO.
 
 **`PermissionError` or `WinError 32`**
 Another program has the files open. Close PPSSPP and any Explorer window showing the folder, then run the script again.
