@@ -50,7 +50,7 @@ The script checks for every program it needs before it changes anything, and lis
 
 ## macOS
 
-Nobody has tested this. `build.sh` might work with Wine, but it downloads the Linux version of 7-Zip and the included `bpar` is a Linux program, so you would have to supply 7-Zip and compile `tools/bpar/bpar.c` yourself. If you get it working, please open a pull request.
+Nobody has tested this. `build.sh` might work with Wine, but it downloads the Linux version of 7-Zip, so you would have to supply your own. If you get it working, please open a pull request.
 
 ## The tools
 

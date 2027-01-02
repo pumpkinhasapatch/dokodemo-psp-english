@@ -82,7 +82,9 @@ Other BeXide games use similar archives, but with some differences. `bpar`'s sou
 
 ### Using bpar
 
-[bpar](../tools/bpar/README.md) extracts and replaces files. On Windows, use `tools\bpar\bpar_cosmo.com`.
+[bpar](../tools/bpar/README.md) extracts and replaces files. It is built with [Cosmopolitan](https://github.com/jart/cosmopolitan), so one program runs on both Windows and Linux without Wine. `bpar` and `bpar_cosmo.com` in `tools/bpar` are the same file under two names. On Windows, use `bpar_cosmo.com`.
+
+To extract every original file at once on Windows, run `scripts\extract_all.cmd`.
 
 ```sh
 bpar -x DATA.BP                    # extract the BPM archives into the current folder

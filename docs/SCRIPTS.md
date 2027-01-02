@@ -38,10 +38,11 @@ Every helper script in `scripts/` and `weblate/`. Run them from the project fold
 
 Add `--summary` for totals only, or `--csv report.csv` to save the list. It exits with an error if it finds `OVERFLOW`, `OVERLAP` or `CODES`.
 
-## Reading KSC scripts
+## Reading the game's files
 
 | Script | What it does | Needs |
 |---|---|---|
+| `extract_all.cmd` | Windows only. Extracts every original game file except fonts into `extract/` | Your original ISO in the project folder |
 | `ksc_dis.py` | Lists every instruction in a script and checks that all jumps are valid | The game |
 | `ksc_decompile.py` | Turns a script into something closer to readable code. `--dialogue` prints only the spoken lines | The game |
 | `ksc_extract.py` | Exports the text to a spreadsheet or CSV | The game. `openpyxl` for `.xlsx` |
@@ -88,7 +89,6 @@ The other scripts in `models/` were each written to build one particular model.
 | Script | Problem | Use instead |
 |---|---|---|
 | `extract_ksc_strings.py` | Does not start in Python 3 | `ksc_extract.py` |
-| `extract_all.cmd` | Puts its folder paths together wrongly, so it cannot find bpar or `DATA.BP`. It also does nothing if `extract/NEKO.KSC` already exists, which is the case after any build | [bpar](FILE_FORMATS.md#using-bpar) |
 | `models/L_suzuki/purple_robot.py` | Stops straight away, because it expects a `dvs_tool.py` in `models/` and there is none | Copy `models/jake_pierre/dvs_tool.py` there first (not tested) |
 | `convert_tsv.cmd` | Passes text to `word_wrap.py` in a way it no longer reads | `excel_to_atlas.py` |
 | `word_wrap.py` | Only works from inside `scripts/`, and breaks some lines earlier than it needs to | `fix_msgs.py` or `rewrap.py` |
