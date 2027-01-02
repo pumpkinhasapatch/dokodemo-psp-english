@@ -10,20 +10,21 @@ Reads an Excel file and writes a text file where each row produces a block like:
 translation<END>
 
 Rows with any blank mapped column are skipped.
-Requires: pandas, openpyxl
+Requires: openpyxl
 
 Usage:
     python excel_to_atlas.py input.xlsx output.txt
     python excel_to_atlas.py input.xlsx output.txt --sheet Sheet1 --cols address,length,original,translation
 """
 import argparse
-from pathlib import Path
-import pandas as pd
 import math
-import os
-import subprocess
-import sys
-import json
+from pathlib import Path
+from openpyxl import load_workbook
+
+try:
+    import word_wrap
+except ImportError:
+    from . import word_wrap
 
 HEADER_LINES = [
     "//This file was automatically generated.",
@@ -34,23 +35,28 @@ HEADER_LINES = [
     ""  # blank line after header
 ]
 
+
 def is_blank(value):
-    if pd.isna(value):
+    if value is None:
+        return True
+    if isinstance(value, float) and math.isnan(value):
         return True
     if isinstance(value, str) and value.strip() == "":
         return True
     return False
 
+
 def fmt_cell(value):
-    if pd.isna(value):
+    if value is None or (isinstance(value, float) and math.isnan(value)):
         return ""
     return str(value)
+
 
 def fmt_length(value):
     """Return integer length. Raise ValueError if blank or non-numeric."""
     if is_blank(value):
         raise ValueError("length is blank")
-    if isinstance(value, int):
+    if isinstance(value, int) and not isinstance(value, bool):
         return value
     if isinstance(value, float):
         if math.isnan(value):
@@ -60,34 +66,22 @@ def fmt_length(value):
     try:
         f = float(s)
         return int(f)
-    except Exception:
+    except ValueError:
         raise ValueError(f"length value is not numeric: {value!r}")
+
 
 def wrap_translation(text):
     if text is None or str(text).strip() == "":
         return ""
-    env = os.environ.copy()
-    env["PYTHONIOENCODING"] = "utf-8"
+    return word_wrap.wrap_text(str(text)).rstrip("\n")
 
-    # Send the raw text on stdin (avoids shell/arg encoding/quoting issues)
-    proc = subprocess.run(
-        [sys.executable, str(Path(__file__).with_name("word_wrap.py"))],
-        input=text,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="strict",
-        env=env
-    )
-    proc.check_returncode()
-    return proc.stdout.rstrip("\n")
 
 def row_to_block(row, cols):
     for c in cols:
         if is_blank(row[c]):
             raise ValueError(f"blank value in column '{c}'")
     address = fmt_cell(row[cols[0]]).upper()
-    length  = fmt_length(row[cols[1]])
+    length = fmt_length(row[cols[1]])
     original_raw = fmt_cell(row[cols[2]])
     original = "\n".join("//" + line for line in original_raw.splitlines())
     # Spreadsheet programs often insert non-breaking spaces, which are not in
@@ -102,40 +96,77 @@ def row_to_block(row, cols):
     ]
     return "\n".join(lines)
 
+
+def _select_sheet(wb, sheet_arg):
+    if isinstance(sheet_arg, int):
+        if 0 <= sheet_arg < len(wb.worksheets):
+            return wb.worksheets[sheet_arg]
+        raise SystemExit(f"ERROR: Sheet index {sheet_arg} out of range. Available sheets: {wb.sheetnames}")
+    if isinstance(sheet_arg, str) and sheet_arg.isdigit():
+        idx = int(sheet_arg)
+        if 0 <= idx < len(wb.worksheets):
+            return wb.worksheets[idx]
+    if sheet_arg in wb.sheetnames:
+        return wb[sheet_arg]
+    raise SystemExit(f"ERROR: Sheet '{sheet_arg}' not found. Available sheets: {wb.sheetnames}")
+
+
 def main():
     p = argparse.ArgumentParser(description="Convert Excel rows to atlas blocks; skip rows with any blank mapped values.")
-    p.add_argument("excel", type=Path, help="Input Excel file (.xlsx/.xls)")
+    p.add_argument("excel", type=Path, help="Input Excel file (.xlsx)")
     p.add_argument("output", type=Path, help="Output text file")
     p.add_argument("--sheet", default=0, help="Sheet name or index (default: first sheet)")
     p.add_argument("--cols", default="address,length,original,translation",
                    help="Comma-separated column names in order: address,length,original,translation")
     p.add_argument("--header-row", type=int, default=0,
-                   help="Header row index (0-based) for pandas.read_excel; use None if no header")
+                   help="Header row index (0-based)")
     args = p.parse_args()
 
     col_names = [c.strip() for c in args.cols.split(",")]
     if len(col_names) != 4:
         raise SystemExit("ERROR: --cols must list exactly 4 column names in order: address,length,original,translation")
 
-    df = pd.read_excel(args.excel, sheet_name=args.sheet, header=args.header_row)
+    wb = load_workbook(args.excel, read_only=True, data_only=True)
+    try:
+        ws = _select_sheet(wb, args.sheet)
+        rows_iter = ws.iter_rows(values_only=True)
 
-    for c in col_names:
-        if c not in df.columns:
-            raise SystemExit(f"ERROR: Column '{c}' not found in sheet. Available columns: {list(df.columns)}")
+        header = None
+        for idx, raw_row in enumerate(rows_iter):
+            if idx == args.header_row:
+                header = [str(cell).strip() if cell is not None else "" for cell in raw_row]
+                break
+        if header is None:
+            raise SystemExit(f"ERROR: Header row {args.header_row} not found in sheet.")
 
-    blocks = []
-    for i, row in df.iterrows():
-        # Skip row if any mapped column is blank (NA or empty string)
-        if any(is_blank(row[c]) for c in col_names):
-            continue
-        try:
-            blocks.append(row_to_block(row, col_names))
-        except ValueError as e:
-            raise SystemExit(f"Row {i}: {e}")
+        col_indices = {}
+        for c in col_names:
+            if c not in header:
+                raise SystemExit(f"ERROR: Column '{c}' not found in sheet. Available columns: {header}")
+            col_indices[c] = header.index(c)
+
+        blocks = []
+        for i, raw_row in enumerate(rows_iter):
+            row = {
+                c: (raw_row[col_indices[c]] if col_indices[c] < len(raw_row) else None)
+                for c in col_names
+            }
+            if any(is_blank(row[c]) for c in col_names):
+                continue
+            try:
+                blocks.append(row_to_block(row, col_names))
+            except ValueError as e:
+                raise SystemExit(f"Row {i}: {e}")
+    finally:
+        wb.close()
 
     content = HEADER_LINES + (["\n\n".join(blocks)] if blocks else [])
-    args.output.write_text("\n".join(content).rstrip() + "\n", encoding="utf-8")
+    text_out = ("\n".join(content).rstrip() + "\n").replace("\r\n", "\n").replace("\r", "\n")
+    with open(args.output, "w", encoding="utf-8", newline="\r\n") as f:
+        f.write(text_out)
     print(f"Wrote {len(blocks)} blocks to {args.output}")
+
 
 if __name__ == "__main__":
     main()
+

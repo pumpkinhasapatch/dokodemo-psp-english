@@ -275,14 +275,24 @@ class IsoExtractTest(unittest.TestCase):
                         fn(iso)
 
     def test_python38_ast_and_stdlib_only(self):
-        allowed = {"__future__", "argparse", "ast", "collections", "contextlib", "dataclasses", "datetime",
-                   "fnmatch", "hashlib", "io", "math", "operator", "os", "pathlib", "re", "shutil", "struct",
-                   "sys", "tempfile", "time", "typing", "zlib"}
-        for name in ("iso_extract.py", "atlas_patch.py", "bpar_tool.py", "armips_patch.py", "png_to_gim.py"):
-            path = os.path.join(HERE, name)
-            if not os.path.isfile(path):
-                continue
-            with self.subTest(script=name):
+        stdlib_allowed = {
+            "__future__", "argparse", "ast", "collections", "contextlib", "dataclasses", "datetime",
+            "fnmatch", "hashlib", "io", "math", "operator", "os", "pathlib", "re", "shutil", "struct",
+            "sys", "tempfile", "time", "typing", "zlib",
+        }
+        project_modules = {
+            "armips_patch", "atlas_patch", "bpar_tool", "iso_extract", "png_to_gim", "pool_build", "run_tool",
+        }
+        repo_root = os.path.dirname(HERE)
+        targets = [
+            (os.path.join(repo_root, "build.py"), stdlib_allowed | project_modules),
+            (os.path.join(HERE, "extract_all.py"), stdlib_allowed | project_modules),
+            *((os.path.join(HERE, n), stdlib_allowed)
+              for n in ("iso_extract.py", "atlas_patch.py", "bpar_tool.py", "armips_patch.py", "png_to_gim.py")),
+        ]
+        for path, allowed in targets:
+            with self.subTest(script=os.path.relpath(path, repo_root)):
+                self.assertTrue(os.path.isfile(path), f"Missing expected build module: {path}")
                 with open(path, encoding="utf-8") as fh:
                     tree = ast.parse(fh.read(), filename=path, feature_version=(3, 8))
                 for node in ast.walk(tree):
