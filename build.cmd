@@ -26,7 +26,6 @@ if exist build rmdir /S /Q build
 mkdir build
 
 set "atlas=%baseDir%tools\Atlas\Atlas.exe"
-set "bpar=%baseDir%tools\bpar\bpar_cosmo.com"
 set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
 set "pngquant=%baseDir%tools\pngquant\pngquant.exe"
 set "armips=%baseDir%tools\armips\armips.exe"
@@ -120,12 +119,11 @@ if errorlevel 1 (
 )
 move /Y BOOT.patched.BIN build\PSP_GAME\SYSDIR\BOOT.BIN
 del BOOT.BIN
-:: bpar finds the file inside DATA.BP by the name it is given, and on Windows the name has to start with .\
-:: Without it bpar asks a question that is never shown, and waits for ever.
-pushd patches\ime
-"%bpar%" id "%databp%" ".\GUI\DIC\NJBASE.A"
-"%bpar%" id "%databp%" ".\GUI\DIC\NJLEARN.A"
-popd
+%py% scripts\bpar_tool.py inject "%databp%" --map "patches\ime\GUI\DIC\NJBASE.A=GUI\DIC\NJBASE.A" --map "patches\ime\GUI\DIC\NJLEARN.A=GUI\DIC\NJLEARN.A" --deep
+if errorlevel 1 (
+    echo Failed to inject IME dictionaries into DATA.BP.
+    goto Fail
+)
 
 :: Apply Atlas text patches to BOOT.BIN and .KSC files
 echo Patch game files
@@ -141,24 +139,15 @@ copy xmb\ICON1.PMF build\PSP_GAME\ICON1.PMF
 :: Replace EBOOT.BIN with BOOT.BIN so the game always loads our modified BOOT.BIN
 copy /Y build\PSP_GAME\SYSDIR\BOOT.BIN build\PSP_GAME\SYSDIR\EBOOT.BIN
 
-:: Use bpar to extract the original KSC files from DATA.BP
-if not exist "extract" (
-    mkdir "extract"
-)
+:: Extract the original KSC and DIC files from DATA.BP
+if not exist "extract" mkdir "extract"
 if not exist "extract\NEKO.KSC" (
-    pushd extract
-    echo Extracting files from DATA.BP
-    :: Extract BPM archives from DATA.BP - hide magic header warnings
-    "%bpar%" -x "%databp%">nul
-
-    :: Extract KSC/DIC files from BPMs containing Pokepi text
-    for %%f in (KS*.BPM) do (
-        "%bpar%" -x %%f
+    echo Extracting original KSC/DIC files from DATA.BP...
+    %py% scripts\bpar_tool.py extract "%databp%" -o extract --deep --bpm "KS*.BPM"
+    if errorlevel 1 (
+        echo Failed to extract KSC/DIC files from DATA.BP.
+        goto Fail
     )
-    
-    :: Clean up BPMs after extracting
-    del "*.BPM"
-    popd
 )
 
 if exist insert del /S /Q insert>nul
@@ -197,18 +186,11 @@ for %%P in (
 )
 
 echo Inserting text files...
-pushd insert
-for %%f in (*) do (
-    echo Inserting "%%f"...
-    "%bpar%" id "%databp%" "%%~nxf"
-    :: "Archive corrupt" error
-    if errorlevel 2 (
-        popd
-        echo Failed to inject file
-        goto Fail
-    )
+%py% scripts\bpar_tool.py inject "%databp%" --from-dir insert --glob "*.KSC" --glob "*.DIC" --deep
+if errorlevel 1 (
+    echo Failed to inject text files into DATA.BP.
+    goto Fail
 )
-popd
 
 :: Delete converted image files
 del /S /Q textures\*.GIM>nul 2>nul
@@ -232,21 +214,11 @@ for /R textures %%f in (*.png) do (
 
 :: Insert modified .GIM image files back into DATA.BP
 echo Inserting GIM textures...
-pushd textures
-for /R %%f in (*.GIM) do (
-    rem Remove the base directory part from the full path to get the relative path
-    set "relPath=%%f"
-    set "relPath=.!relPath:%cd%=!"
-    echo Inserting "!relPath!"...
-    "%bpar%" id "%databp%" "!relPath!"
-    rem "Archive corrupt" error
-    if errorlevel 2 (
-        popd
-        echo Failed to inject file
-        goto Fail
-    )
+%py% scripts\bpar_tool.py inject "%databp%" --from-dir textures --glob "*.GIM" --deep
+if errorlevel 1 (
+    echo Failed to inject GIM textures into DATA.BP.
+    goto Fail
 )
-popd
 
 :: Delete converted image files
 del /S /Q textures\*.GIM>nul 2>nul

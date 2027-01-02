@@ -275,8 +275,9 @@ class IsoExtractTest(unittest.TestCase):
                         fn(iso)
 
     def test_python38_ast_and_stdlib_only(self):
-        allowed = {"argparse", "collections", "contextlib", "dataclasses", "datetime",
-                   "hashlib", "io", "math", "os", "re", "shutil", "struct", "sys", "typing", "zlib"}
+        allowed = {"__future__", "argparse", "ast", "collections", "contextlib", "dataclasses", "datetime",
+                   "fnmatch", "hashlib", "io", "math", "operator", "os", "pathlib", "re", "shutil", "struct",
+                   "sys", "tempfile", "time", "typing", "zlib"}
         for name in ("iso_extract.py", "atlas_patch.py", "bpar_tool.py", "armips_patch.py", "png_to_gim.py"):
             path = os.path.join(HERE, name)
             if not os.path.isfile(path):

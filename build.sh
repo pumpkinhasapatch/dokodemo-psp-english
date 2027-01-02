@@ -114,30 +114,6 @@ if ! command -v wine > /dev/null 2>&1; then
   missing_program "Wine" "It is needed to run Atlas and GimConv. Install it using 'sudo apt install wine' or your package manager."
 fi
 
-# bpar reads and writes the game's DATA.BP archive. The source code is included
-# in this repository, so it can be compiled automatically when a C compiler
-# is available.
-if [ ! -f ./tools/bpar/bpar ] && [ -f ./tools/bpar/bpar.c ]; then
-  for compiler in cc gcc clang; do
-    if command -v "$compiler" > /dev/null 2>&1; then
-      echo Compiling tools/bpar/bpar.c...
-      # bpar prints warnings while compiling that are safe to ignore
-      if "$compiler" ./tools/bpar/bpar.c -O0 -g -o ./tools/bpar/bpar 2>/dev/null; then
-        chmod +x ./tools/bpar/bpar
-      fi
-      break
-    fi
-  done
-fi
-
-if [ ! -f ./tools/bpar/bpar ]; then
-  echo "bpar is missing (needed to read/write to the game's DATA.BP file)."
-  echo "Its source code is included, so install a C compiler such as gcc and run"
-  echo "this script again, or build it yourself with 'cc tools/bpar/bpar.c -O0 -g -o tools/bpar/bpar'."
-  echo " "
-  error=1
-fi
-
 # GimConv is proprietary Sony freeware that cannot be redistributed or
 # downloaded automatically, so the user has to supply it themselves
 if [ ! -f ./tools/GimConv/GimConv.exe ]; then
@@ -304,10 +280,10 @@ cp build/PSP_GAME/SYSDIR/BOOT.BIN BOOT.BIN
 wine tools/armips/armips.exe patches/ime/boot_ime_patch.asm
 mv -f BOOT.patched.BIN build/PSP_GAME/SYSDIR/BOOT.BIN
 rm -f BOOT.BIN
-cd patches/ime
-"$baseDir/tools/bpar/bpar" id "$baseDir/build/PSP_GAME/USRDIR/data/DATA.BP" "GUI\DIC\NJBASE.A"
-"$baseDir/tools/bpar/bpar" id "$baseDir/build/PSP_GAME/USRDIR/data/DATA.BP" "GUI\DIC\NJLEARN.A"
-cd "$baseDir"
+"$py" scripts/bpar_tool.py inject build/PSP_GAME/USRDIR/data/DATA.BP \
+  --map 'patches/ime/GUI/DIC/NJBASE.A=GUI\DIC\NJBASE.A' \
+  --map 'patches/ime/GUI/DIC/NJLEARN.A=GUI\DIC\NJLEARN.A' \
+  --deep
 
 echo Writing patches/boot.txt to build/PSP_GAME/SYSDIR/BOOT.BIN...
 wine tools/Atlas/Atlas.exe build/PSP_GAME/SYSDIR/BOOT.BIN patches/boot.txt
@@ -347,29 +323,14 @@ if [ ! -f ./extract/NEKO.KSC ] ||
    [ ! -f ./extract/USAGI.KSC ] ||
    [ ! -f ./extract/INU.KSC ] ||
    [ ! -f ./extract/KAERU.KSC ]; then
-  cd extract
-  echo Extracting original game files from DATA.BP, this will take a minute
-  # Hide output while bpar spams "magic number" warnings for unknown files
-  ../tools/bpar/bpar -x ../build/PSP_GAME/USRDIR/data/DATA.BP > /dev/null 2>&1
-
-  # Delete font files because there are thousands and they take forever to extract
-  echo Skipping font textures
-  # Find handles filenames directly and succeeds when there are no matches
-  find . -maxdepth 1 -type f -name 'F[0-9][0-9][0-9].BPM' -delete
-
-  echo Extracting BPM archives in the current directory
-  # Use ./KS*.BPM to only extract KSC/DIC archives or ./*.BPM to extract everything
-  for file in ./KS*.BPM; do
-    ../tools/bpar/bpar -x "$file"
-  done
-
-  echo Cleaning up BPM archives
-  rm *.BPM
-
-  cd ..
+  echo Extracting original KSC/DIC files from DATA.BP...
+  "$py" scripts/bpar_tool.py extract build/PSP_GAME/USRDIR/data/DATA.BP \
+    -o extract --deep --bpm "KS*.BPM"
 fi
 
 # Copy original KSC and DIC files to insert folder
+rm -rf insert
+mkdir insert
 cp -f ./extract/*.KSC ./insert
 cp -f ./extract/*.DIC ./insert
 
@@ -384,28 +345,21 @@ for name in NEKO ROBO USAGI INU KAERU; do
     KAERU)  patch=ricky ;;
   esac
 
-  ksc_found=no
-  dic_found=no
-
   for patch_file in "patches/$patch"*.txt; do
     [ -f "$patch_file" ] || continue
     # Dictionary patches (e.g. toro_dictionary.txt) write to the .DIC word list
     case "$patch_file" in
-      "patches/${patch}_dictionary.txt") target="insert/$name.DIC"; dic_found=yes ;;
-      *)                                 target="insert/$name.KSC"; ksc_found=yes ;;
+      "patches/${patch}_dictionary.txt") target="insert/$name.DIC" ;;
+      *)                                 target="insert/$name.KSC" ;;
     esac
     echo "Applying $patch_file to $target..."
     wine tools/Atlas/Atlas.exe "$target" "$patch_file" || exit 1
   done
-
-  for ext in KSC DIC; do
-    if [ "$ext" = KSC ]; then found=$ksc_found; else found=$dic_found; fi
-    [ "$found" = yes ] || continue
-    target="insert/$name.$ext"
-    echo "Writing $target to build/PSP_GAME/USRDIR/data/DATA.BP..."
-    ./tools/bpar/bpar id build/PSP_GAME/USRDIR/data/DATA.BP "$target" || exit 1
-  done
 done
+
+echo "Writing patched KSC/DIC files to build/PSP_GAME/USRDIR/data/DATA.BP..."
+"$py" scripts/bpar_tool.py inject build/PSP_GAME/USRDIR/data/DATA.BP \
+  --from-dir insert --glob "*.KSC" --glob "*.DIC" --deep
 
 # The conversion commands are used inside 'find -exec sh -c', so they have to
 # be exported to reach those subshells
@@ -450,13 +404,9 @@ export pngquant_cmd
   ' sh {} +
 
   echo Inserting GIM textures...
-  find . -type f -name '*.GIM' -exec sh -c '
-    for file do
-      printf "Inserting %s...\n" "$file"
-      ../tools/bpar/bpar id \
-        ../build/PSP_GAME/USRDIR/data/DATA.BP "$file" || exit 1
-    done
-  ' sh {} +
+  "$py" "$baseDir/scripts/bpar_tool.py" inject \
+    "$baseDir/build/PSP_GAME/USRDIR/data/DATA.BP" \
+    --from-dir "$baseDir/textures" --glob "*.GIM" --deep
 
   # Delete converted image files
   find . -type f -name '*.GIM' -delete

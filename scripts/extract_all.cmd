@@ -27,13 +27,6 @@ if not defined py (
     goto Fail
 )
 
-set "bpar=%baseDir%\tools\bpar\bpar_cosmo.com"
-
-if not exist "%bpar%" (
-    echo Could not find "%bpar%".
-    goto Fail
-)
-
 if "%~1"=="" goto FindIso
 if not exist "%databp%" (
     echo Could not find "%databp%".
@@ -65,28 +58,12 @@ if not exist "%databp%" (
 )
 
 :Extract
-pushd "%out%"
-echo Extracting archives from DATA.BP
-:: Hide magic header warnings
-"%bpar%" -x "%databp%" >nul
-if not exist "*.BPM" (
-    popd
-    echo No archives were found in DATA.BP.
+echo Extracting game files from DATA.BP (skipping font archives F000-F999)...
+%py% scripts\bpar_tool.py extract "%databp%" -o "%out%" --deep --exclude-bpm "F[0-9][0-9][0-9].BPM" -q
+if errorlevel 1 (
+    echo Failed to extract files from DATA.BP.
     goto Fail
 )
-
-:: Skip font files F000.BPM to F999.BPM (much faster; remove this line if you want to edit fonts)
-for /f "delims=" %%f in ('dir /b "F*.BPM" 2^>nul ^| "%SystemRoot%\System32\findstr.exe" /i /r "^F[0-9][0-9][0-9]\.BPM$"') do del "%%f"
-
-:: Extract all files from BPMs
-for %%f in (*.BPM) do (
-    echo Extracting %%f
-    "%bpar%" -x "%%f" >nul
-)
-
-:: Clean up BPMs after extracting
-del "*.BPM"
-popd
 if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
 
 if not exist "%out%\NEKO.KSC" (

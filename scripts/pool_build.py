@@ -43,21 +43,6 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
-
-def bpar_cmd():
-    d = os.path.join(ROOT, "tools", "bpar")
-    cosmo, native = os.path.join(d, "bpar_cosmo.com"), os.path.join(d, "bpar")
-    if os.name == "nt":
-        return [cosmo]
-    if os.access(native, os.X_OK):
-        return [native]
-    return ["sh", cosmo]
-
-
-def bpar(args, cwd):
-    return run_tool.run(bpar_cmd() + args, cwd=cwd, stdout=run_tool.PIPE, stderr=run_tool.STDOUT)
-
-
 # BOOT.BIN link addresses of "addiu $v0,$zero,8" that set the typed-word length limit
 WORD_MAX_SITES = (0x1F418, 0x1F8E0, 0x200A4)
 
@@ -118,6 +103,7 @@ def main():
     boot_new = os.path.join(work, "BOOT.BIN")
     shutil.copyfile(boot, boot_new)
     sys.path.insert(0, HERE)
+    import bpar_tool
     import ksc_pool
     if a.hooks:
         cur = open(boot_new, "rb").read()
@@ -130,18 +116,17 @@ def main():
                 shutil.rmtree(work)
                 sys.exit("\nBOOT.BIN was not changed. It does not look like an unpatched BOOT.BIN (the English IME patch uses the same space): run without --hooks.")
 
-    if True:
-        if not 8 <= a.word_max <= 16:
-            sys.exit("--word-max must be between 8 and 16 (a word is stored in 16 bytes).")
-        buf = bytearray(open(boot_new, "rb").read())
-        for vaddr in WORD_MAX_SITES:   # addiu $v0, $zero, <max chars>: the keyboard's length limit for typed words
-            o = vaddr + 0x80
-            if bytes(buf[o + 1:o + 4]) != b"\x00\x02\x24" or not 8 <= buf[o] <= 16:
-                shutil.rmtree(work)
-                sys.exit(f"BOOT.BIN at 0x{o:X} is not the keyboard length limit I expected; not patching.")
-            buf[o] = a.word_max
-        open(boot_new, "wb").write(buf)
-        print(f"Typed words may be {a.word_max} characters long (the original game allows 8).")
+    if not 8 <= a.word_max <= 16:
+        sys.exit("--word-max must be between 8 and 16 (a word is stored in 16 bytes).")
+    buf = bytearray(open(boot_new, "rb").read())
+    for vaddr in WORD_MAX_SITES:   # addiu $v0, $zero, <max chars>: the keyboard's length limit for typed words
+        o = vaddr + 0x80
+        if bytes(buf[o + 1:o + 4]) != b"\x00\x02\x24" or not 8 <= buf[o] <= 16:
+            shutil.rmtree(work)
+            sys.exit(f"BOOT.BIN at 0x{o:X} is not the keyboard length limit I expected; not patching.")
+        buf[o] = a.word_max
+    open(boot_new, "wb").write(buf)
+    print(f"Typed words may be {a.word_max} characters long (the original game allows 8).")
 
     patches = patch_files(base=not a.no_base, base_long=not (a.no_base or a.no_base_long))
 
@@ -150,45 +135,7 @@ def main():
     run_tool.run(py + [pool, "apply", orig_ksc, "--out", new_ksc, "--inplace"] + (["--no-op-rewrite"] if a.no_op_rewrite else []) + (["--hooks"] if a.hooks else []) + [
                          "--residual-dir", os.path.join(work, "resid")] + patches, check=True)
 
-    # How big is NEKO.KSC inside DATA.BP right now? (the original size on a fresh build, bigger on a rerun)
-    print("Reading the current NEKO.KSC from DATA.BP...")
-    pre = os.path.join(work, "pre")
-    os.makedirs(os.path.join(pre, "ks"))
-    bpar(["-x", databp], cwd=pre)
-    bpar(["-x", os.path.join(pre, "KSNEKO.BPM")], cwd=os.path.join(pre, "ks"))
-    cur_ksc = os.path.join(pre, "ks", "NEKO.KSC")
-    if not os.path.exists(cur_ksc):
-        sys.exit("bpar could not read NEKO.KSC out of DATA.BP.")
-    cur_size = os.path.getsize(cur_ksc)
-    shutil.rmtree(pre)
-    # bpar can grow a file but not shrink it: on a rerun with less pool text, pad with zeros up to the current size
-    new_size = os.path.getsize(new_ksc)
-    if new_size < cur_size:
-        with open(new_ksc, "ab") as f:
-            f.write(b"\0" * (cur_size - new_size))
-        print("New NEKO.KSC is %d bytes smaller than the one in DATA.BP; padded with zeros so bpar can insert it." % (cur_size - new_size))
-
-    print("Writing NEKO.KSC into DATA.BP...")
-    before = os.path.getsize(databp)
-    backup = databp + ".pool_backup"
-    shutil.copyfile(databp, backup)                          # a failed insert must not leave a damaged archive
-    r = bpar(["id", databp, "insert/NEKO.KSC"], cwd=work)   # bpar must run next to insert/
-    grew = os.path.getsize(databp) - before
-    if r.returncode != 0 or grew != os.path.getsize(new_ksc) - cur_size:
-        shutil.move(backup, databp)
-        print("DATA.BP was restored to how it was before this run.")
-        sys.exit("bpar did not insert NEKO.KSC correctly (DATA.BP grew by %d bytes, expected %d). Do not use this build.\n%s"
-                 % (grew, os.path.getsize(new_ksc) - cur_size, r.stdout.decode("latin1")[-1500:]))
-
-    os.remove(backup)
-    print("Checking that it reads back...")
-    chk = os.path.join(work, "check")
-    os.makedirs(os.path.join(chk, "ks"))
-    bpar(["-x", databp], cwd=chk)
-    bpar(["-x", os.path.join(chk, "KSNEKO.BPM")], cwd=os.path.join(chk, "ks"))
-    back = os.path.join(chk, "ks", "NEKO.KSC")
-    if not os.path.exists(back) or open(back, "rb").read() != open(new_ksc, "rb").read():
-        sys.exit("DATA.BP does not contain the new NEKO.KSC after bpar ran. Do not use this build.")
+    replacements = {"NEKO.KSC": open(new_ksc, "rb").read()}
 
     # Toro's word list (NEKO.DIC): same size as the original, so entries are written in place.
     # Start from the original file and apply the developer's patch and ours together.
@@ -198,6 +145,7 @@ def main():
     if os.path.isdir(dic_dir):
         dic_patches += sorted(os.path.join(dic_dir, n) for n in os.listdir(dic_dir) if n.endswith(".txt"))
     dic_patches = [p for p in dic_patches if os.path.exists(p)]
+    dic_done = 0
     if a.no_dic:
         print("Skipping the word list (--no-dic).")
     elif os.path.exists(orig_dic) and len(dic_patches) > 1:
@@ -205,7 +153,6 @@ def main():
         cp = ksc_pool._load("check_patches")
         tbl = ksc_pool.load_table(os.path.join(ROOT, "shiftjis.tbl"))
         dic = bytearray(open(orig_dic, "rb").read())
-        done = 0
         for pf in dic_patches:
             for e in cp.parse(pf):
                 off, n = e["offset"], e["length"]
@@ -216,7 +163,7 @@ def main():
                     print(f"skip  {os.path.basename(pf)}:{e['line']} ${off:X}: {len(raw)} bytes do not fit {n}")
                     continue
                 dic[off:off + n] = raw + b"\0" * (n - len(raw))
-                done += 1
+                dic_done += 1
         # Words whose display form is too short for the English name (one kanji = 2 bytes): the display and
         # reading strings sit side by side, so write the name over both and point both pointers at it.
         merge = os.path.join(ROOT, "patches", "pool", "dic_merge.txt")
@@ -238,15 +185,28 @@ def main():
                 for i in range(0, len(dic) - 3, 4):
                     if bytes(dic[i:i + 4]) == want:
                         dic[i:i + 4] = struct.pack("<I", 0x60000000 | d_off)
-                done += 1
-        os.makedirs(os.path.join(work, "dic", "insert"), exist_ok=True)
-        new_dic = os.path.join(work, "dic", "insert", "NEKO.DIC")
-        open(new_dic, "wb").write(dic)
-        before = os.path.getsize(databp)
-        r = bpar(["id", databp, "insert/NEKO.DIC"], cwd=os.path.join(work, "dic"))
-        if r.returncode != 0 or os.path.getsize(databp) != before:
-            sys.exit("bpar did not insert NEKO.DIC correctly. Do not use this build.\n" + r.stdout.decode("latin1")[-1500:])
-        print(f"  {done} word-list entries written.")
+                dic_done += 1
+        replacements["NEKO.DIC"] = bytes(dic)
+
+    print("Writing %s into DATA.BP..." % " and ".join(replacements))
+    try:
+        res = bpar_tool.inject(databp, replacements, deep=True)
+    except bpar_tool.BparError as exc:
+        shutil.rmtree(work)
+        sys.exit(f"Could not write into DATA.BP: {exc}. DATA.BP was not changed.")
+
+    if res.new_archive_size % bpar_tool.OUTER_ALIGN != 0:
+        shutil.rmtree(work)
+        sys.exit(f"DATA.BP size ({res.new_archive_size}) is not {bpar_tool.OUTER_ALIGN}-byte aligned. Do not use this build.")
+
+    print("Checking that it reads back...")
+    for name, expected_bytes in replacements.items():
+        if bpar_tool.read_member(databp, name) != expected_bytes:
+            shutil.rmtree(work)
+            sys.exit(f"DATA.BP does not contain the new {name} after injection. Do not use this build.")
+    bpar_tool.verify_archive(databp, deep=True)
+    if dic_done:
+        print(f"  {dic_done} word-list entries written.")
 
     shutil.copyfile(boot_new, boot)
     shutil.copyfile(boot_new, eboot)
