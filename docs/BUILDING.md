@@ -7,7 +7,35 @@
 
 The scripts check for Python before they start, so a missing Python is reported at the beginning, not after the long part.
 
-## Requirements
+## `build.py`
+
+`build.py` is the replacement for both scripts ([issue #16](https://github.com/pumpkinhasapatch/dokodemo-psp-english/issues/16)). One script for Windows, Linux and macOS, with no Windows programs:
+
+| Step | `build.cmd` / `build.sh` | `build.py` |
+|------|--------------------------|------------|
+| Extract the ISO | 7-Zip | hacktools (`pycdlib`) |
+| IME patch | armips / xdelta3 | hacktools (`pyarmips`) |
+| Atlas scripts | Atlas | `scripts/atlas.py` |
+| `DATA.BP` | bpar | `scripts/bp_archive.py` |
+| Textures | pngquant and GimConv | `scripts/gim.py` (`imagequant`, `Pillow`) |
+
+It needs Python 3.10 or newer:
+
+```
+python -m pip install -r requirements.txt
+python build.py path/to/game.iso
+```
+
+On Debian/Ubuntu, pip may ask for a virtual environment first: `python3 -m venv .venv && . .venv/bin/activate`.
+
+| Option | Effect |
+|--------|--------|
+| `--force` | Continue when the checksum of the ISO is wrong. |
+| `--no-run` | Do not start PPSSPP at the end. |
+
+`python scripts/test_build_tools.py` tests the replacements without the game.
+
+## Requirements for `build.cmd` / `build.sh`
 
 Everything the README lists, plus **Python 3.8+**. `pool_build.py` uses only the standard library. Nothing is installed with pip. You need your own copy of the game; no game data is in this repository.
 
@@ -56,7 +84,7 @@ Run `python scripts/pool_build.py --help` for the full list.
 - **`PermissionError` / WinError 32:** PPSSPP (or Explorer preview) has the files open. Close it and run again.
 - **`character 'X' is not in shiftjis.tbl`:** a patch line uses a character the game font table lacks (`>`, `<`, the em dash, `〜`). Use `^`, `-`, `～` or reword. The message names the file.
 - **Old text still shows:** build from a fresh clone. Stale files in `patches/` or `build/` from an older checkout are picked up.
-- **`bpar` errors:** run `build.cmd`/`build.sh` first; `pool_build.py` needs `build/` and `extract/` from it.
+- **`Cannot find ...`:** run a build script first; `pool_build.py` needs `build/` and `extract/` from it.
 
 ## Security scanners
 

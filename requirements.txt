@@ -1,0 +1,7 @@
+# Python packages used by build.py. Install them with:
+#   python -m pip install -r requirements.txt
+hacktools>=1.0.1
+pycdlib>=1.14
+pyarmips>=0.11
+imagequant>=1.1.4
+Pillow>=10

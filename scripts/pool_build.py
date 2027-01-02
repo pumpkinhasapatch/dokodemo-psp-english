@@ -37,25 +37,12 @@ normal build left them.
 import argparse
 import os
 import shutil
+import bp_archive
 import run_tool
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-
-
-def bpar_cmd():
-    d = os.path.join(ROOT, "tools", "bpar")
-    cosmo, native = os.path.join(d, "bpar_cosmo.com"), os.path.join(d, "bpar")
-    if os.name == "nt":
-        return [cosmo]
-    if os.access(native, os.X_OK):
-        return [native]
-    return ["sh", cosmo]
-
-
-def bpar(args, cwd):
-    return run_tool.run(bpar_cmd() + args, cwd=cwd, stdout=run_tool.PIPE, stderr=run_tool.STDOUT)
 
 
 # BOOT.BIN link addresses of "addiu $v0,$zero,8" that set the typed-word length limit
@@ -150,45 +137,10 @@ def main():
     run_tool.run(py + [pool, "apply", orig_ksc, "--out", new_ksc, "--inplace"] + (["--no-op-rewrite"] if a.no_op_rewrite else []) + (["--hooks"] if a.hooks else []) + [
                          "--residual-dir", os.path.join(work, "resid")] + patches, check=True)
 
-    # How big is NEKO.KSC inside DATA.BP right now? (the original size on a fresh build, bigger on a rerun)
-    print("Reading the current NEKO.KSC from DATA.BP...")
-    pre = os.path.join(work, "pre")
-    os.makedirs(os.path.join(pre, "ks"))
-    bpar(["-x", databp], cwd=pre)
-    bpar(["-x", os.path.join(pre, "KSNEKO.BPM")], cwd=os.path.join(pre, "ks"))
-    cur_ksc = os.path.join(pre, "ks", "NEKO.KSC")
-    if not os.path.exists(cur_ksc):
-        sys.exit("bpar could not read NEKO.KSC out of DATA.BP.")
-    cur_size = os.path.getsize(cur_ksc)
-    shutil.rmtree(pre)
-    # bpar can grow a file but not shrink it: on a rerun with less pool text, pad with zeros up to the current size
-    new_size = os.path.getsize(new_ksc)
-    if new_size < cur_size:
-        with open(new_ksc, "ab") as f:
-            f.write(b"\0" * (cur_size - new_size))
-        print("New NEKO.KSC is %d bytes smaller than the one in DATA.BP; padded with zeros so bpar can insert it." % (cur_size - new_size))
-
+    # A rerun with less pool text is fine: the archive pads a smaller file up to the size it has now
     print("Writing NEKO.KSC into DATA.BP...")
-    before = os.path.getsize(databp)
-    backup = databp + ".pool_backup"
-    shutil.copyfile(databp, backup)                          # a failed insert must not leave a damaged archive
-    r = bpar(["id", databp, "insert/NEKO.KSC"], cwd=work)   # bpar must run next to insert/
-    grew = os.path.getsize(databp) - before
-    if r.returncode != 0 or grew != os.path.getsize(new_ksc) - cur_size:
-        shutil.move(backup, databp)
-        print("DATA.BP was restored to how it was before this run.")
-        sys.exit("bpar did not insert NEKO.KSC correctly (DATA.BP grew by %d bytes, expected %d). Do not use this build.\n%s"
-                 % (grew, os.path.getsize(new_ksc) - cur_size, r.stdout.decode("latin1")[-1500:]))
-
-    os.remove(backup)
-    print("Checking that it reads back...")
-    chk = os.path.join(work, "check")
-    os.makedirs(os.path.join(chk, "ks"))
-    bpar(["-x", databp], cwd=chk)
-    bpar(["-x", os.path.join(chk, "KSNEKO.BPM")], cwd=os.path.join(chk, "ks"))
-    back = os.path.join(chk, "ks", "NEKO.KSC")
-    if not os.path.exists(back) or open(back, "rb").read() != open(new_ksc, "rb").read():
-        sys.exit("DATA.BP does not contain the new NEKO.KSC after bpar ran. Do not use this build.")
+    archive = bp_archive.Archive(databp)
+    archive.replace("NEKO.KSC", open(new_ksc, "rb").read())
 
     # Toro's word list (NEKO.DIC): same size as the original, so entries are written in place.
     # Start from the original file and apply the developer's patch and ours together.
@@ -239,14 +191,13 @@ def main():
                     if bytes(dic[i:i + 4]) == want:
                         dic[i:i + 4] = struct.pack("<I", 0x60000000 | d_off)
                 done += 1
-        os.makedirs(os.path.join(work, "dic", "insert"), exist_ok=True)
-        new_dic = os.path.join(work, "dic", "insert", "NEKO.DIC")
-        open(new_dic, "wb").write(dic)
-        before = os.path.getsize(databp)
-        r = bpar(["id", databp, "insert/NEKO.DIC"], cwd=os.path.join(work, "dic"))
-        if r.returncode != 0 or os.path.getsize(databp) != before:
-            sys.exit("bpar did not insert NEKO.DIC correctly. Do not use this build.\n" + r.stdout.decode("latin1")[-1500:])
+        archive.replace("NEKO.DIC", dic)
         print(f"  {done} word-list entries written.")
+
+    archive.save()
+    print("Checking that it reads back...")
+    if not bp_archive.Archive(databp).read("NEKO.KSC").startswith(open(new_ksc, "rb").read()):
+        sys.exit("DATA.BP does not contain the new NEKO.KSC. Do not use this build.")
 
     shutil.copyfile(boot_new, boot)
     shutil.copyfile(boot_new, eboot)

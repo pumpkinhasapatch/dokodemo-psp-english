@@ -84,9 +84,20 @@ See the [instruction booklet](https://github.com/pumpkinhasapatch/dokodemo-psp-e
 
 The translation project uses a custom build system that modifies an original copy of Doko Demo Issyo PSP by reading the original game files and inserting our custom text and images into them. You will need an original copy of the game and our Windows/Linux scripts to build the game.
 
+### Python build script (new)
+
+`build.py` does the same job as `build.cmd` and `build.sh` on Windows, Linux and macOS, without Wine or any of the programs below. It needs Python 3.10 or newer.
+
+```sh
+python -m pip install -r requirements.txt
+python build.py path/to/ddipsp.iso
+```
+
+You can also put the iso in the project folder and run `python build.py`. `build.cmd` and `build.sh` are still here until `build.py` has been tested with the real game. See [docs/BUILDING.md](docs/BUILDING.md).
+
 ### Dependencies
 
-The build scripts use the following programs. **Most of them are downloaded or built automatically the first time you run the build script**, so in practice you usually only need Wine (on Linux) and GimConv.
+`build.cmd` and `build.sh` use the following programs. **Most of them are downloaded or built automatically the first time you run the build script**, so in practice you usually only need Wine (on Linux) and GimConv.
 
 | Program | What it does | Source |
 |---------|--------------|---------------|

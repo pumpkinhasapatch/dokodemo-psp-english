@@ -22,6 +22,7 @@ Do not assume you can test end-to-end. See "Testing" below.
 
 | Path | What it is |
 |------|-----------|
+| `build.py` | Build script for every system. Replaces the two below once it is tested with the real game. |
 | `build.cmd` | Windows build script (batch). The reference implementation. |
 | `build.sh` | Linux build script (POSIX `sh`). Should match `build.cmd` in behaviour. |
 | `patches/` | Atlas text scripts. `boot.txt` and per-character message files. |
@@ -63,7 +64,8 @@ These cause real breakage. Check them before changing anything.
    proprietary Sony freeware. Python helpers belong in `scripts/`, not here.
 
 5. **Do not add new dependencies.** The toolchain is fixed: Atlas, bpar, GimConv,
-   pngquant, 7-Zip and Wine. If a change seems to need something else, that is a
+   pngquant, 7-Zip and Wine for `build.cmd`/`build.sh`, and the packages in
+   `requirements.txt` for `build.py`. If a change seems to need something else, that is a
    signal the approach is wrong. (Weblate is a hosting service for the
    translation CSVs, not a build dependency. `scripts/ksc_extract.py` needs
    `openpyxl` only when writing `.xlsx`; CSV output needs nothing extra.)
@@ -74,7 +76,10 @@ These cause real breakage. Check them before changing anything.
    The CSVs in `translation/` hold only the text strings, which is intentional.
    Do not add raw bytes, whole script dumps or other extracted files next to them.
 
-## The two build scripts must stay in sync
+## The build scripts must stay in sync
+
+Until `build.cmd` and `build.sh` are removed, a change to the build also has to go
+into `build.py`.
 
 `build.cmd` (Windows) and `build.sh` (Linux) do the same job. `build.cmd` is the
 reference. If you change one, check whether the other needs the same change, and
@@ -335,6 +340,13 @@ it runs without the game. Run it from the repo root:
 
 ```sh
 python3 weblate/test_ksc_bytes_check.py
+```
+
+The parts of `build.py` that replaced Atlas, bpar and GimConv have tests that need
+neither the game nor any packages:
+
+```sh
+python3 scripts/test_build_tools.py
 ```
 
 Clean up any temporary directories you create.
