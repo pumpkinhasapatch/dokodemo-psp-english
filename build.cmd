@@ -25,7 +25,6 @@ if not defined py (
 if exist build rmdir /S /Q build
 mkdir build
 
-set "atlas=%baseDir%tools\Atlas\Atlas.exe"
 set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
 set "pngquant=%baseDir%tools\pngquant\pngquant.exe"
 set "armips=%baseDir%tools\armips\armips.exe"
@@ -86,28 +85,6 @@ if errorlevel 1 (
     goto Fail
 )
 
-:: Write build date to game title
-set "_datetime="
-FOR /f "delims=" %%G in ('powershell.exe -NoProfile -Command "Get-Date -Format 'yyyy-MM-dd HH:mm'"') do @set "_datetime=%%G"
-if not defined _datetime (
-    echo Could not determine the build date.
-    goto Fail
-)
-
-echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
-
-#VAR(Table, TABLE)^
-
-#ADDTBL("shiftjis.tbl", Table)^
-
-#ACTIVETBL(Table)^
-
-#FIXEDLENGTH(128,0)^
-
-#JMP($158)^
-
-Doko Demo Issyo PSP English Fan Translation (build %_datetime%)^<END^>>patches\param.txt
-
 :: English IME: patch BOOT.BIN with armips and put the two dictionaries into DATA.BP
 echo Apply IME patch
 if not exist "extract" mkdir "extract"
@@ -125,10 +102,18 @@ if errorlevel 1 (
     goto Fail
 )
 
-:: Apply Atlas text patches to BOOT.BIN and .KSC files
+:: Apply text patches to BOOT.BIN and write build date to PARAM.SFO
 echo Patch game files
-"%atlas%" build\PSP_GAME\SYSDIR\BOOT.BIN patches\boot.txt > nul
-"%atlas%" build\PSP_GAME\PARAM.SFO patches\param.txt > nul
+%py% scripts\atlas_patch.py build\PSP_GAME\SYSDIR\BOOT.BIN patches\boot.txt
+if errorlevel 1 (
+    echo Failed to patch BOOT.BIN with patches\boot.txt.
+    goto Fail
+)
+%py% scripts\atlas_patch.py build\PSP_GAME\PARAM.SFO --param-sfo
+if errorlevel 1 (
+    echo Failed to update PARAM.SFO build title.
+    goto Fail
+)
 
 :: Replace game artwork that appears on the XMB/PPSSPP menu
 copy xmb\ICON0.png build\PSP_GAME\ICON0.PNG
@@ -174,10 +159,10 @@ for %%P in (
       if exist "%%~fF" (
         if /I "%%~nF"=="!p!_dictionary" (
           echo Patching insert\!q!.DIC with %%~nxF
-          "!atlas!" "insert\!q!.DIC" "%%~fF"
+          %py% scripts\atlas_patch.py "insert\!q!.DIC" "%%~fF"
         ) else (
           echo Patching !target! with %%~nxF
-          "!atlas!" "!target!" "%%~fF"
+          %py% scripts\atlas_patch.py "!target!" "%%~fF"
         )
         if errorlevel 1 goto Fail
       )
