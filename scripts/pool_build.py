@@ -62,7 +62,7 @@ def patch_files(base=True, base_long=True):
     return [p for p in layers + patches if os.path.exists(p)]
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--build", default=os.path.join(ROOT, "build"), help="the build folder (default: build)")
     ap.add_argument("--extract", default=os.path.join(ROOT, "extract"), help="folder with the original NEKO.KSC")
@@ -81,7 +81,7 @@ def main():
                     help="old method: put two handlers into BOOT.BIN instead of using script jumps. Do not use together with the English IME patch")
     ap.add_argument("--no-op-rewrite", action="store_true",
                     help="troubleshooting: do not move strings the script pushes with opcode 0x88 (leaves some choices untranslated)")
-    a = ap.parse_args()
+    a = ap.parse_args(argv)
 
     build = os.path.abspath(a.build)
     sysdir = os.path.join(build, "PSP_GAME", "SYSDIR")
