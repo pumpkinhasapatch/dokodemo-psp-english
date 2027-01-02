@@ -1,5 +1,5 @@
-// boot_ime_patch.xdelta rewritten for armips
-// Put the original BOOT.BIN next to this file, then:  armips boot_ime_patch.asm
+// BOOT.BIN Input Method Editor (IME) patch rewritten for armips
+// Put the original BOOT.BIN in the current directory, then run: armips path/to/boot_ime_patch.asm
 // RAM address = 0x08804000 + the addresses below.
 
 .psp

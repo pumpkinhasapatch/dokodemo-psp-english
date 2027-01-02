@@ -185,7 +185,6 @@ The following programs are included in the `tools` folder or required for the `b
 - [Atlas v1.12 by Steve Monaco "Klarth"](https://github.com/stevemonaco/Atlas) (older versions at [Romhacking.net](https://www.romhacking.net/utilities/224)) - A text patching tool and scripting language to insert new text over the Doko Demo Issyo game data.
 - bpar by swagtoys - https://code.neko.rehab/ddi-tools/file (dead link, [archived](https://github.com/pumpkinhasapatch/ddi-tools)) - To extract and insert files from the game's proprietary DATA.BP archive.
 - Sony's GimConv - A freeware/proprietary program for Windows developed by Sony for converting PNG images to the GIM format the game uses. GimConv is not included with the Patcher due to copyright reasons, and you may need to add it to the `tools` folder yourself.
-- [xdelta3](https://github.com/jmacd/xdelta) - open-source binary diff, delta/differential compression tools
 
 ### Other people who indirectly helped:
 - [Suzuki Log](https://suzukilog.jimdofree.com/) for transcribing some of Suzuki's text from the game into Japanese.

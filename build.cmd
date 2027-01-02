@@ -30,7 +30,6 @@ set "atlas=%baseDir%tools\Atlas\Atlas.exe"
 set "bpar=%baseDir%tools\bpar\bpar_cosmo.com"
 set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
 set "pngquant=%baseDir%tools\pngquant\pngquant.exe"
-set "xdelta=%baseDir%tools\xdelta3\xdelta3.exe"
 set "armips=%baseDir%tools\armips\armips.exe"
 set "databp=%baseDir%build\PSP_GAME\USRDIR\data\DATA.BP"
 :: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
