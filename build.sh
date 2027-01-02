@@ -59,43 +59,18 @@ if [ ! -d extract ]; then mkdir extract; fi
 if [ ! -d insert ]; then mkdir insert; fi
 if [ ! -d patches ]; then mkdir patches; fi
 if [ ! -d textures ]; then mkdir textures; fi
-if [ ! -d tools ]; then mkdir tools; fi
 
 error=0
-echo Checking for required files/programs...
+echo Checking for required programs...
 
 # Report a missing program and tell the user how to install it.
-# Every check runs before the build folder is touched so the script can stop
-# and list everything that is missing in one go.
 missing_program() {
   printf '%s was not found. %s\n' "$1" "$2"
   echo " "
   error=1
 }
 
-# Download a file into the tools folder. Tools that can be fetched legally and
-# without root are downloaded automatically, so most users only need to install
-# Wine themselves. Returns non-zero when the download is not possible.
-# Usage: fetch_tool <url> <output file> <description>
-fetch_tool() {
-  if ! command -v curl > /dev/null 2>&1; then
-    return 1
-  fi
-
-  printf 'Downloading %s...\n' "$3"
-  # -f fails on HTTP errors instead of saving an error page, -L follows
-  # redirects, and the file is only moved into place once it is complete
-  if curl -fL --retry 2 "$1" -o "$2.part"; then
-    mv -f "$2.part" "$2"
-    return 0
-  fi
-
-  rm -f "$2.part"
-  printf 'Could not download %s.\n' "$3"
-  return 1
-}
-
-# Python 3 runs scripts/pool_build.py, the last build step (long text, word limit, extra translations)
+# Python 3.8+ (standard library only) runs every step of the build
 py=""
 for candidate in python3 python; do
   if command -v "$candidate" > /dev/null 2>&1 &&
@@ -105,78 +80,13 @@ for candidate in python3 python; do
   fi
 done
 if [ -z "$py" ]; then
-  missing_program "Python 3.8 or newer" "It runs the last build step (scripts/pool_build.py). Install it using 'sudo apt install python3' or your package manager."
+  missing_program "Python 3.8 or newer" "It runs the build scripts (standard library only). Install it using 'sudo apt install python3' or your package manager."
 fi
 
-# Wine runs the Windows tools this project depends on (Atlas and GimConv),
-# so without it the build cannot do anything useful
-if ! command -v wine > /dev/null 2>&1; then
-  missing_program "Wine" "It is needed to run Atlas and GimConv. Install it using 'sudo apt install wine' or your package manager."
-fi
-
-# GimConv is proprietary Sony freeware that cannot be redistributed or
-# downloaded automatically, so the user has to supply it themselves
-if [ ! -f ./tools/GimConv/GimConv.exe ]; then
-  mkdir -p ./tools/GimConv
-  echo "GimConv.exe is missing (needed to convert the textures to the game's GIM format)."
-  echo "It is proprietary Sony software, so this script cannot download it for you."
-  echo "Get it from the RCOMage release at https://github.com/kakaroto/RCOMage/releases/tag/1.1.1"
-  echo "and place GimConv.exe and its files in the tools/GimConv/ folder."
-  echo "See tools/GimConv/README.md for more details."
-  echo " "
-  error=1
-fi
-
-# pngquant reduces the textures to an indexed palette before GimConv converts
-# them, which keeps the GIM files the same size as the originals.
-# Prefer a native pngquant and fall back to the bundled Windows build via Wine.
-# pngquant is free software with an official static Linux build, so download it
-# when it is not installed. This avoids needing Wine for the image conversion.
-if ! command -v pngquant > /dev/null 2>&1 &&
-   [ ! -f ./tools/pngquant/pngquant ] &&
-   [ ! -f ./tools/pngquant/pngquant.exe ]; then
-  mkdir -p ./tools/pngquant
-  if fetch_tool "https://pngquant.org/pngquant-linux.tar.bz2" \
-       ./tools/pngquant/pngquant.tar.bz2 "pngquant for Linux"; then
-    if command -v tar > /dev/null 2>&1; then
-      # The program sits at the root of this archive
-      tar -xf ./tools/pngquant/pngquant.tar.bz2 -C ./tools/pngquant
-      if [ -f ./tools/pngquant/pngquant ]; then
-        chmod +x ./tools/pngquant/pngquant
-      fi
-    fi
-    rm -f ./tools/pngquant/pngquant.tar.bz2
-  fi
-fi
-
-if command -v pngquant > /dev/null 2>&1; then
-  pngquant_cmd="pngquant"
-elif [ -x ./tools/pngquant/pngquant ]; then
-  # Use an absolute path because the conversion runs from the textures folder
-  pngquant_cmd="$baseDir/tools/pngquant/pngquant"
-elif [ -f ./tools/pngquant/pngquant.exe ]; then
-  pngquant_cmd="wine $baseDir/tools/pngquant/pngquant.exe"
-else
-  mkdir -p ./tools/pngquant
-  echo "pngquant is missing (needed to reduce the texture palette before GIM conversion)."
-  echo "Download it from https://pngquant.org and place the program in tools/pngquant/,"
-  echo "or install it with your package manager (for example 'sudo apt install pngquant')."
-  echo " "
-  error=1
-fi
-
-# Standard utilities the script calls directly. These are normally installed
-# on any Linux system, but check them so the user gets a clear message
-# instead of a confusing failure in the middle of the build.
-if ! command -v find > /dev/null 2>&1; then
-  missing_program "find" "It is needed to locate the texture files. Install the 'findutils' package."
-fi
-
-# Stop before touching the build folder if any program or file is missing,
-# so the user can install everything that was listed above in one go.
+# Stop before touching the build folder if Python 3.8+ is missing.
 # Use a POSIX-compatible numeric comparison because this script runs with sh.
 if [ "$error" -eq 1 ]; then
-  echo "Some required programs or files are missing. Please install them and run the build script again."
+  echo "Some required programs are missing. Please install them and run the build script again."
   exit 1
 fi
 
@@ -310,57 +220,20 @@ echo "Writing patched KSC/DIC files to build/PSP_GAME/USRDIR/data/DATA.BP..."
 "$py" scripts/bpar_tool.py inject build/PSP_GAME/USRDIR/data/DATA.BP \
   --from-dir insert --glob "*.KSC" --glob "*.DIC" --deep
 
-# The conversion commands are used inside 'find -exec sh -c', so they have to
-# be exported to reach those subshells
-export pngquant_cmd
+gim_tmp=$(mktemp -d)
+trap 'rm -rf "$gim_tmp"' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
 
-(
-  cd textures
+echo Converting .png textures to .GIM format...
+"$py" scripts/png_to_gim.py --batch-dir textures --out-dir "$gim_tmp"
 
-  # Delete converted image files from a previous run
-  find . -type f -name '*.GIM' -delete
-  find . -type f -name '*-fs8.png' -delete
+echo Inserting GIM textures...
+"$py" scripts/bpar_tool.py inject build/PSP_GAME/USRDIR/data/DATA.BP \
+  --from-dir "$gim_tmp" --deep
 
-  echo Converting .png textures to .GIM format
-  # Skip any -fs8.png that pngquant creates while find is still running
-  find . -type f -name '*.png' ! -name '*-fs8.png' -exec sh -c '
-    for file do
-      printf "Converting %s to GIM...\n" "$file"
-      quantized="${file%.png}-fs8.png"
-
-      # Convert every image to the 8-bit paletted PNG format with alpha that
-      # GimConv expects. 16 colours keeps the palette within index4 range.
-      # Pass the output path explicitly: pngquant otherwise picks the suffix
-      # itself and writes -or8.png instead of -fs8.png when it does not use
-      # Floyd-Steinberg dithering.
-      # --force overwrites a leftover file instead of failing.
-      $pngquant_cmd --force 16 -o "$quantized" "$file" || exit 1
-
-      # Stop if pngquant did not produce an 8-bit alpha (colour type 3) PNG,
-      # because GimConv would silently write a GIM the game cannot use
-      if [ ! -f "$quantized" ]; then
-        printf "pngquant did not write %s\n" "$quantized" >&2
-        exit 1
-      fi
-
-      # Use -bpp4 -N to save all GIMs with image_format = index4
-      # and pixel_order = normal
-      wine ../tools/GimConv/GimConv.exe \
-        "$quantized" -bpp4 -N -o "${file%.png}.GIM" || exit 1
-
-      rm -f "$quantized"
-    done
-  ' sh {} +
-
-  echo Inserting GIM textures...
-  "$py" "$baseDir/scripts/bpar_tool.py" inject \
-    "$baseDir/build/PSP_GAME/USRDIR/data/DATA.BP" \
-    --from-dir "$baseDir/textures" --glob "*.GIM" --deep
-
-  # Delete converted image files
-  find . -type f -name '*.GIM' -delete
-  find . -type f -name '*-fs8.png' -delete
-)
+rm -rf "$gim_tmp"
+trap - EXIT INT TERM
 
 # Long text pool, 16-character typed words and the extra Toro translations
 # (Atlas cannot make a line longer than the Japanese original)

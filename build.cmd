@@ -9,27 +9,22 @@ set "baseDir=%~dp0"
 :: Change to the directory where the batch file is stored
 cd /d "%baseDir%"
 
-:: Python 3.8+ runs ISO extraction and scripts\pool_build.py.
-:: Check for it now so the build does not fail partway through.
+:: Python 3.8+ (standard library only) runs every step of the build.
+:: Check for it now before touching the build folder.
 set "py="
 python -c "import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)" >nul 2>nul && set "py=python"
 if not defined py py -3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)" >nul 2>nul && set "py=py -3"
 if not defined py (
     echo Python 3.8 or newer was not found.
     echo Install it from https://www.python.org/downloads and tick "Add python.exe to PATH", then run this script again.
-    pause
-    exit /b 1
+    goto Fail
 )
 
 :: Clear folder from previous builds
 if exist build rmdir /S /Q build
 mkdir build
 
-set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
-set "pngquant=%baseDir%tools\pngquant\pngquant.exe"
 set "databp=%baseDir%build\PSP_GAME\USRDIR\data\DATA.BP"
-:: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
-set "findexe=%SystemRoot%\System32\find.exe"
 
 title Doko Demo Issyo PSP Patcher
 
@@ -174,37 +169,27 @@ if errorlevel 1 (
     goto Fail
 )
 
-:: Delete converted image files
-del /S /Q textures\*.GIM>nul 2>nul
-del /S /Q textures\*-fs8.png>nul 2>nul
-if exist textures\md5.txt del textures\md5.txt
-
-echo Converting .png textures to .GIM format
-for /R textures %%f in (*.png) do (
-    rem Remove the base directory part from the full path to get the relative path
-    set "relPath=%%f"
-    set "relPath=.!relPath:%cd%\textures=!"
-    for /f %%h in ('certutil -hashfile "%%f" MD5 ^| "%findexe%" /i /v "certutil" ^| "%findexe%" /i /v "hash"') do set "filehash=%%h"
-    echo hashed file !relPath! !filehash!
-    echo !relPath! !filehash!>>textures\md5.txt
-
-    rem Use pngquant to convert all images to 8-bit alpha
-    rem Use option -bpp4 -N to save all GIMs with image_format = index4 and pixel_order = normal
-    "%pngquant%" 16 "%%f"
-    "%gimconv%" "%%~dpnf-fs8.png" -o "%%~nf.GIM" -bpp4 -N
+:: Convert PNG textures to PSP GIM format in a temporary folder and inject in one pass
+set "gimTmp=%baseDir%build\_gim_tmp"
+if exist "%gimTmp%" rmdir /S /Q "%gimTmp%"
+echo Converting .png textures to .GIM format...
+%py% scripts\png_to_gim.py --batch-dir textures --out-dir "%gimTmp%"
+if errorlevel 1 (
+    if exist "%gimTmp%" rmdir /S /Q "%gimTmp%"
+    echo Failed to convert PNG textures to GIM format.
+    goto Fail
 )
 
 :: Insert modified .GIM image files back into DATA.BP
 echo Inserting GIM textures...
-%py% scripts\bpar_tool.py inject "%databp%" --from-dir textures --glob "*.GIM" --deep
+%py% scripts\bpar_tool.py inject "%databp%" --from-dir "%gimTmp%" --deep
 if errorlevel 1 (
+    if exist "%gimTmp%" rmdir /S /Q "%gimTmp%"
     echo Failed to inject GIM textures into DATA.BP.
     goto Fail
 )
 
-:: Delete converted image files
-del /S /Q textures\*.GIM>nul 2>nul
-del /S /Q textures\*-fs8.png>nul 2>nul
+if exist "%gimTmp%" rmdir /S /Q "%gimTmp%"
 
 :: Long text pool, 16-character typed words and the extra Toro translations (Atlas cannot make lines longer)
 echo Applying long text and the typed-word limit...
