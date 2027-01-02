@@ -248,11 +248,8 @@ cp -f xmb/PIC0.png build/PSP_GAME/PIC0.PNG
 cp -f xmb/ICON1.PMF build/PSP_GAME/ICON1.PMF
 
 echo Apply IME patch
-# armips reads BOOT.BIN from the current folder and writes BOOT.patched.BIN
-cp build/PSP_GAME/SYSDIR/BOOT.BIN BOOT.BIN
-wine tools/armips/armips.exe patches/ime/boot_ime_patch.asm
-mv -f BOOT.patched.BIN build/PSP_GAME/SYSDIR/BOOT.BIN
-rm -f BOOT.BIN
+"$py" scripts/armips_patch.py --base-dir build/PSP_GAME/SYSDIR patches/ime/boot_ime_patch.asm
+mv -f build/PSP_GAME/SYSDIR/BOOT.patched.BIN build/PSP_GAME/SYSDIR/BOOT.BIN
 "$py" scripts/bpar_tool.py inject build/PSP_GAME/USRDIR/data/DATA.BP \
   --map 'patches/ime/GUI/DIC/NJBASE.A=GUI\DIC\NJBASE.A' \
   --map 'patches/ime/GUI/DIC/NJLEARN.A=GUI\DIC\NJLEARN.A' \

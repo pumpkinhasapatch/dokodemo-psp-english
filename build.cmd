@@ -27,7 +27,6 @@ mkdir build
 
 set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
 set "pngquant=%baseDir%tools\pngquant\pngquant.exe"
-set "armips=%baseDir%tools\armips\armips.exe"
 set "databp=%baseDir%build\PSP_GAME\USRDIR\data\DATA.BP"
 :: Use Windows find.exe explicitly; Git Bash/MSYS put a Unix find earlier on PATH
 set "findexe=%SystemRoot%\System32\find.exe"
@@ -85,17 +84,15 @@ if errorlevel 1 (
     goto Fail
 )
 
-:: English IME: patch BOOT.BIN with armips and put the two dictionaries into DATA.BP
+:: English IME: assemble patches\ime\boot_ime_patch.asm onto BOOT.BIN and put the two dictionaries into DATA.BP
 echo Apply IME patch
 if not exist "extract" mkdir "extract"
-copy /Y build\PSP_GAME\SYSDIR\BOOT.BIN .
-"%armips%" patches\ime\boot_ime_patch.asm
+%py% scripts\armips_patch.py --base-dir build\PSP_GAME\SYSDIR patches\ime\boot_ime_patch.asm
 if errorlevel 1 (
     echo The IME patch could not be applied to BOOT.BIN.
     goto Fail
 )
-move /Y BOOT.patched.BIN build\PSP_GAME\SYSDIR\BOOT.BIN
-del BOOT.BIN
+move /Y build\PSP_GAME\SYSDIR\BOOT.patched.BIN build\PSP_GAME\SYSDIR\BOOT.BIN
 %py% scripts\bpar_tool.py inject "%databp%" --map "patches\ime\GUI\DIC\NJBASE.A=GUI\DIC\NJBASE.A" --map "patches\ime\GUI\DIC\NJLEARN.A=GUI\DIC\NJLEARN.A" --deep
 if errorlevel 1 (
     echo Failed to inject IME dictionaries into DATA.BP.
