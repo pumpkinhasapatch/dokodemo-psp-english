@@ -20,7 +20,6 @@ What changes versus the original game:
   * Everything else is the original Japanese game.
 """
 import argparse
-import hashlib
 import os
 import shutil
 import struct
@@ -30,70 +29,10 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))   # scripts/
 ROOT = os.path.dirname(HERE)                          # repository root
 ISO_MD5 = "a7d8ff8050ac0d1fd6b0d5970eecbd8d"
-
-
-# ------------------------------------------------------------ ISO9660 (read only)
-class Iso:
-    def __init__(self, path):
-        self.f = open(path, "rb")
-
-    def read(self, lba, n):
-        self.f.seek(lba * 2048)
-        return self.f.read(n)
-
-    def _records(self, data):
-        p = 0
-        while p < len(data):
-            n = data[p]
-            if n == 0:
-                p = (p // 2048 + 1) * 2048
-                continue
-            lba, size = struct.unpack_from("<I", data, p + 2)[0], struct.unpack_from("<I", data, p + 10)[0]
-            is_dir = data[p + 25] & 2
-            name = data[p + 33:p + 33 + data[p + 32]].decode("latin1").split(";")[0]
-            yield name, lba, size, is_dir
-            p += n
-
-    def walk(self, lba=None, size=None, path=""):
-        if lba is None:
-            root = self.read(16, 2048)[156:190]
-            lba, size = struct.unpack_from("<I", root, 2)[0], struct.unpack_from("<I", root, 10)[0]
-        for name, l, s, d in self._records(self.read(lba, size)):
-            if name in ("\x00", "\x01"):
-                continue
-            full = path + "/" + name
-            if d:
-                yield from self.walk(l, s, full)
-            else:
-                yield full, l, s
-
-    def extract(self, lba, size, dest):
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        self.f.seek(lba * 2048)
-        with open(dest, "wb") as out:
-            left = size
-            while left:
-                chunk = self.f.read(min(left, 1 << 22))
-                if not chunk:
-                    raise IOError("ISO ended early")
-                out.write(chunk)
-                left -= len(chunk)
-
-
-# ------------------------------------------------------------ bpar
-def bpar_cmd():
-    d = os.path.join(ROOT, "tools", "bpar")
-    cosmo, native = os.path.join(d, "bpar_cosmo.com"), os.path.join(d, "bpar")
-    if os.name == "nt":
-        return [cosmo]
-    if os.access(native, os.X_OK):
-        return [native]
-    return ["sh", cosmo]
-
-
-def bpar(args, cwd=None):
-    r = run_tool.run(bpar_cmd() + args, cwd=cwd, stdout=run_tool.PIPE, stderr=run_tool.STDOUT)
-    return r
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import bpar_tool  # noqa: E402
+import iso_extract  # noqa: E402
 
 
 def set_sfo_title(path, title):
@@ -128,21 +67,15 @@ def main():
         sys.exit(f"{out} already exists and is not empty. Delete it or pass --out NEWNAME.")
 
     print("Checking the ISO (MD5)...")
-    try:   # MD5 only identifies the Redump disc image (the build's own check), it is not used for security
-        h = hashlib.md5(usedforsecurity=False)
-    except TypeError:   # Python before 3.9
-        h = hashlib.md5()  # nosec B324
-    with open(a.iso, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 22), b""):
-            h.update(chunk)
-    if h.hexdigest() != ISO_MD5:
-        sys.exit(f"Wrong ISO: MD5 is {h.hexdigest()}, expected {ISO_MD5} (the Redump Japanese PSP version).")
+    actual_md5 = iso_extract.md5_file(a.iso)
+    if actual_md5 != ISO_MD5:
+        sys.exit(f"Wrong ISO: MD5 is {actual_md5}, expected {ISO_MD5} (the Redump Japanese PSP version).")
 
     print("Extracting the game into", out)
-    iso = Iso(a.iso)
-    for path, lba, size in iso.walk():
-        if path.startswith("/PSP_GAME/"):
-            iso.extract(lba, size, os.path.join(out, path.lstrip("/").replace("/", os.sep)))
+    with iso_extract.Iso9660(a.iso) as iso:
+        for entry in iso.walk():
+            if entry.path.startswith("PSP_GAME/"):
+                iso.extract_entry(entry, os.path.join(out, *entry.path.split("/")))
 
     sysdir = os.path.join(out, "PSP_GAME", "SYSDIR")
     boot, eboot = os.path.join(sysdir, "BOOT.BIN"), os.path.join(sysdir, "EBOOT.BIN")
@@ -158,16 +91,13 @@ def main():
 
     work = os.path.join(out, "_work")
     os.makedirs(work)
-    print("Reading Toro's script (NEKO.KSC) out of DATA.BP (about a minute)...")
-    bpar(["-x", databp], cwd=work)
-    if not os.path.exists(os.path.join(work, "KSNEKO.BPM")):
-        sys.exit("bpar could not extract KSNEKO.BPM. Is tools/bpar/bpar_cosmo.com runnable here?")
+    print("Reading Toro's script (NEKO.KSC) out of DATA.BP...")
     ks = os.path.join(work, "ks")
     os.makedirs(ks)
-    bpar(["-x", os.path.join(work, "KSNEKO.BPM")], cwd=ks)
+    bpar_tool.extract(databp, ks, deep=True, members=["NEKO.KSC"], quiet=True)
     orig_ksc = os.path.join(ks, "NEKO.KSC")
     if not os.path.exists(orig_ksc):
-        sys.exit("bpar could not extract NEKO.KSC")
+        sys.exit("Could not extract NEKO.KSC from DATA.BP.")
     ins = os.path.join(work, "insert")
     os.makedirs(ins)
     new_ksc = os.path.join(ins, "NEKO.KSC")
@@ -185,23 +115,18 @@ def main():
                         + (["--inplace"] if a.with_real else []) + patches, check=True)
 
     print("Writing the new NEKO.KSC back into DATA.BP...")
-    # bpar only strips ONE leading path component and silently injects nothing otherwise,
-    # so it must be run from the folder that contains "insert/NEKO.KSC".
-    before = os.path.getsize(databp)
-    r = bpar(["id", databp, "insert/NEKO.KSC"], cwd=work)
-    log = r.stdout.decode("latin1")
-    grew = os.path.getsize(databp) - before
-    if r.returncode != 0 or grew != os.path.getsize(new_ksc) - os.path.getsize(orig_ksc):
-        sys.exit("bpar did not insert NEKO.KSC correctly (DATA.BP grew by %d bytes).\n%s" % (grew, log[-1500:]))
+    new_ksc_bytes = open(new_ksc, "rb").read()
+    try:
+        res = bpar_tool.inject(databp, {"NEKO.KSC": new_ksc_bytes}, deep=True)
+    except bpar_tool.BparError as exc:
+        sys.exit(f"Could not insert NEKO.KSC into DATA.BP: {exc}")
+    if res.new_archive_size % bpar_tool.OUTER_ALIGN != 0:
+        sys.exit(f"DATA.BP size ({res.new_archive_size}) is not {bpar_tool.OUTER_ALIGN}-byte aligned.")
 
     print("Checking that the new NEKO.KSC reads back from DATA.BP...")
-    chk = os.path.join(work, "check")
-    os.makedirs(os.path.join(chk, "ks"))
-    bpar(["-x", databp], cwd=chk)
-    bpar(["-x", os.path.join(chk, "KSNEKO.BPM")], cwd=os.path.join(chk, "ks"))
-    back = os.path.join(chk, "ks", "NEKO.KSC")
-    if not os.path.exists(back) or open(back, "rb").read() != open(new_ksc, "rb").read():
-        sys.exit("DATA.BP does not contain the new NEKO.KSC after bpar ran. Do not use this build.")
+    if bpar_tool.read_member(databp, "NEKO.KSC") != new_ksc_bytes:
+        sys.exit("DATA.BP does not contain the new NEKO.KSC after injection. Do not use this build.")
+    bpar_tool.verify_archive(databp, deep=True)
 
     if not a.keep_work:
         shutil.rmtree(work)

@@ -1,34 +1,29 @@
 # Building
 
-`build.cmd` / `build.sh` do everything in one go. The build has two parts:
+`build.py` (or the `build.cmd` / `build.sh` wrappers) does everything in one go. The build has two parts:
 
-1. **Atlas and textures** (the original build): extracts the game, runs Atlas with the hand-written patches, converts textures, repacks `DATA.BP`. Atlas can only write text that is **no longer than the Japanese original**.
-2. **`scripts/pool_build.py`**, run automatically at the end: adds what Atlas cannot do: lines longer than the original, the string-table and word-list text, and the 16-character typed-word limit.
-
-The scripts check for Python before they start, so a missing Python is reported at the beginning, not after the long part.
+1. **Base patch and textures:** extracts the ISO, applies the English IME patch and fixed-length text scripts, converts PNG textures to PSP GIM, and writes everything into `DATA.BP`. Fixed-length Atlas scripts can only write text that is **no longer than the Japanese original**.
+2. **`scripts/pool_build.py`**, run automatically at the end: adds what fixed-length patching cannot do — lines longer than the original, Toro's string-table and word-list text, and the 16-character typed-word limit.
 
 ## Requirements
 
-Everything the README lists, plus **Python 3.8+**. `pool_build.py` uses only the standard library. Nothing is installed with pip. You need your own copy of the game; no game data is in this repository.
+**Python 3.8+** (standard library only — nothing is installed with `pip`) and your own copy of the original Japanese PSP `.iso`. No game data is in this repository.
 
-## Windows
+## Running the build
 
-```
+```sh
 git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english.git
 cd dokodemo-psp-english
-:: put your original game .iso in this folder
-.\build.cmd
+python3 build.py path/to/game.iso
 ```
 
-## Linux
-
-```
-./build.sh path/to/game.iso
-```
+Or use the platform wrappers:
+- **Windows:** put your `.iso` in the project folder and run `.\build.cmd` (or double-click it).
+- **Linux / macOS:** `./build.sh path/to/game.iso` (pass `--no-launch` to skip opening PPSSPP).
 
 Then open the `build` folder in PPSSPP (Load Directory), or `build/PSP_GAME/SYSDIR/EBOOT.BIN`. Start a new game or a save made with the patched build, not an old save state.
 
-To run only the last step again (for example after editing a patch file), use `python scripts/pool_build.py` (close PPSSPP first).
+To run only the last step again (for example after editing a patch file in `patches/pool/`), use `python3 scripts/pool_build.py` (close PPSSPP first).
 
 ## What `pool_build.py` does
 
@@ -56,11 +51,11 @@ Run `python scripts/pool_build.py --help` for the full list.
 - **`PermissionError` / WinError 32:** PPSSPP (or Explorer preview) has the files open. Close it and run again.
 - **`character 'X' is not in shiftjis.tbl`:** a patch line uses a character the game font table lacks (`>`, `<`, the em dash, `〜`). Use `^`, `-`, `～` or reword. The message names the file.
 - **Old text still shows:** build from a fresh clone. Stale files in `patches/` or `build/` from an older checkout are picked up.
-- **`bpar` errors:** run `build.cmd`/`build.sh` first; `pool_build.py` needs `build/` and `extract/` from it.
+- **`DATA.BP` / missing file errors:** run `build.py` (`build.cmd` / `build.sh`) first; `pool_build.py` needs `build/` and `extract/` from it.
 
 ## Security scanners
 
-Starting other programs goes through one helper, `scripts/run_tool.py`. It runs argument lists only (no shell) and refuses anything except the running Python, `sh`, or a program inside `tools/` or `scripts/`. Static analysers (Codacy, Bandit, Semgrep) flag any subprocess call; the remaining ones are false positives for that reason and are marked in the code.
+Starting other programs goes through one helper, `scripts/run_tool.py`. It runs argument lists only (no shell) and restricts `run()` to the running Python or scripts inside `scripts/` (plus launching an installed PPSSPP binary if requested). Static analysers (Codacy, Bandit, Semgrep) flag any subprocess call; those calls are audited and marked in `scripts/run_tool.py`.
 
 ## Checking patch files
 

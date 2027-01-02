@@ -73,7 +73,8 @@ def build_handler(cave, tail):
 
     def A(line):
         enc, _ = ks.asm(line, 0)
-        assert len(enc) == 4, line
+        if len(enc) != 4:
+            raise ValueError(f"expected 4-byte MIPS instruction, got {len(enc)} bytes for: {line}")
         return int.from_bytes(bytes(enc), "little")
 
     def hi_lo(v):
@@ -123,7 +124,8 @@ def hook_patches():
     out = []
     for opc, (_like, cave, tail) in sorted(HOOKS.items()):
         code = get_handler(opc)
-        assert len(code) <= 128
+        if len(code) > 128:
+            raise ValueError(f"handler for opcode 0x{opc:02X} is {len(code)} bytes (max 128)")
         out.append((cave + TEXT_OFFSET, code, f"handler for opcode 0x{opc:02X}"))
         out.append((JUMP_TABLE + 4 * opc + TEXT_OFFSET, struct.pack("<I", cave), f"jump table entry 0x{opc:02X}"))
     return out

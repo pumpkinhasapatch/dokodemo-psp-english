@@ -79,6 +79,7 @@ def extract_strings(filepath):
         # Check for valid start marker (48 or 8E), ensuring it's not part of SJIS
         if is_valid_marker(data, i):
             start = i + 1
+            chunks = []
             text_bytes = bytearray()
             j = start
             
@@ -91,7 +92,10 @@ def extract_strings(filepath):
                 
                 # Check for heart symbol: 85 40
                 if b == 0x85 and j + 1 < len(data) and data[j+1] == 0x40:
-                    text_bytes.extend(b'♥')
+                    if text_bytes:
+                        chunks.append(bytes(text_bytes))
+                        text_bytes.clear()
+                    chunks.append("♥")
                     j += 2
                     continue
                 
@@ -162,9 +166,14 @@ def extract_strings(filepath):
             
             # Minimum string length
             if j - start >= 6:
+                if text_bytes:
+                    chunks.append(bytes(text_bytes))
                 try:
                     # Validate the extracted string
-                    text = text_bytes.decode('shift_jis', errors='strict')
+                    text = "".join(
+                        chunk.decode('shift_jis', errors='strict') if isinstance(chunk, bytes) else chunk
+                        for chunk in chunks
+                    )
                     
                     # Check for invalid control characters
                     has_invalid = any(ord(c) < 32 and c not in '\n\r\t' for c in text)
@@ -194,7 +203,8 @@ def extract_strings(filepath):
                                 'text': text
                             })
                 except UnicodeDecodeError:
-                    pass
+                    i += 1
+                    continue
         
         i += 1
     
@@ -233,18 +243,18 @@ def main():
             f.write(f"Offset: {s['offset']} | Length: {s['length']:4d} | Text: {s['text']}\n")
     
     print(f"\nExtracted {len(strings)} strings")
-    print(f"\nOutput files:")
+    print("\nOutput files:")
     print(f"  - {csv_file}")
     print(f"  - {txt_file}")
     
     # Show statistics
     word_count = sum(1 for s in strings if '[WORD' in s['text'])
-    var_count = sum(1 for s in strings if any(f'[VAR' in s['text'] for i in range(256)))
+    var_count = sum(1 for s in strings if '[VAR' in s['text'])
     meow_count = sum(1 for s in strings if '[NYA]' in s['text'])
     kero_count = sum(1 for s in strings if '[KERO]' in s['text'])
     heart_count = sum(1 for s in strings if '♥' in s['text'])
     
-    print(f"\nStatistics:")
+    print("\nStatistics:")
     print(f"  Strings with [WORDn]: {word_count}")
     print(f"  Strings with [VARn]: {var_count}")
     print(f"  Strings with [NYA]: {meow_count}")

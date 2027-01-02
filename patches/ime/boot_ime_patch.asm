@@ -1,5 +1,5 @@
-// BOOT.BIN Input Method Editor (IME) patch rewritten for armips
-// Put the original BOOT.BIN in the current directory, then run: armips path/to/boot_ime_patch.asm
+// BOOT.BIN Input Method Editor (IME) patch in armips syntax
+// Assembled by scripts/armips_patch.py: python3 scripts/armips_patch.py --base-dir build/PSP_GAME/SYSDIR patches/ime/boot_ime_patch.asm
 // RAM address = 0x08804000 + the addresses below.
 
 .psp

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Insert replacement character models into a built game.
 
-Run this AFTER build.cmd / build.sh (building again removes the models).
+Run this AFTER build.py / build.cmd / build.sh (building again removes the models).
 
     python scripts/insert_models.py                       ask which models to install
     python scripts/insert_models.py koneko_toro L_suzuki  install these two
@@ -29,13 +29,16 @@ import mmap
 import os
 import shutil
 import struct
-import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-WINDOWS = os.name == "nt"
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+import bpar_tool  # noqa: E402
+
 EXTENSIONS = {".DVS", ".DAK", ".GIM"}
 TITLE = "CHARMODEL_TITLE"
 MAIN_FOLDERS = {"NEKO", "ROBO", "USAGI", "INU", "KAERU"}
@@ -228,62 +231,21 @@ def patch_boot(path, writes):
 
 # ---------------------------------------------------------------- inserting
 
-def bpar_program():
-    if WINDOWS:
-        exe = ROOT / "tools" / "bpar" / "bpar_cosmo.com"
-    else:
-        exe = ROOT / "tools" / "bpar" / "bpar"
-        if not exe.is_file():
-            subprocess.run(["cc", str(exe) + ".c", "-O0", "-o", str(exe)], check=True)
-    if not exe.is_file():
-        raise Stop("bpar not found at %s" % exe)
-    return exe
-
-
-def run_bpar(exe, archive, internal, cwd):
-    # bpar finds the entry by the name it is given. The leading .\ (./ on Linux)
-    # is required, or it only matches the last part of the path and asks
-    # "is this correct?". Answer "n" to any such question about another file.
-    name = ".\\" + internal if WINDOWS else "./" + internal.replace("\\", "/")
-    result = subprocess.run([str(exe), "i", str(archive), name], cwd=str(cwd),
-                            input=b"n\n" * 200, timeout=600,
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    if result.returncode != 0:
-        raise Stop("bpar failed (code %d) while inserting %s" % (result.returncode, internal))
-
-
-def padded(data, old_size, align):
-    """bpar only updates the file table when a file GROWS, so never shrink one,
-    and grow in whole blocks so the files after it stay aligned."""
-    if len(data) <= old_size:
-        return data.ljust(old_size, b"\0")
-    grow = (len(data) - old_size + align - 1) // align * align
-    return data.ljust(old_size + grow, b"\0")
-
-
-def stage(folder, internal, data):
-    path = folder.joinpath(*internal.split("\\"))
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(data)
-
-
 def insert(chosen, data_bp, work, dry_run):
     """Build the patched archive in work/DATA.BP. Return its path, or None."""
     wanted = {name: path for m in chosen for name, path in m.files.items()}
     archive = map_archive(data_bp)
     try:
-        bpms = {}     # BPM name -> (offset, size)
         changes = {}  # BPM name -> {internal name: new bytes}
         found = set()
-        for bpm, start, size in entries(archive):
-            bpms[bpm] = (start, size)
+        for bpm, start, _ in entries(archive):
             if not bpm.upper().endswith(".BPM"):
                 continue
             for name, offset, old_size in entries(archive, start):
                 key = name.upper()
                 if key in wanted:
                     found.add(key)
-                    new = padded(wanted[key].read_bytes(), old_size, 16)
+                    new = wanted[key].read_bytes()
                     if new != archive[offset:offset + old_size]:
                         changes.setdefault(bpm, {})[name] = new
         missing = sorted(set(wanted) - found)
@@ -299,29 +261,17 @@ def insert(chosen, data_bp, work, dry_run):
         if dry_run or not changes:
             return None
 
-        exe = bpar_program()
         out = work / "DATA.BP"
-        staging = work / "files"
-        shutil.copyfile(data_bp, out)
-
-        # Insert into a small copy of each .BPM first, then put that .BPM into
-        # DATA.BP. Much faster than rewriting the 400 MB archive for every file.
-        done = 0
-        new_bpms = {}
-        for bpm, files in changes.items():
-            start, size = bpms[bpm]
-            small = work / bpm
-            small.write_bytes(archive[start:start + size])
-            for name, new in files.items():
-                stage(staging, name, new)
-                run_bpar(exe, small, name, staging)
-                done += 1
-                if done % 25 == 0 or done == total:
-                    print("  %d/%d" % (done, total))
-            new_bpms[bpm] = padded(small.read_bytes(), size, 2048)
-            stage(staging, bpm, new_bpms[bpm])
-            print("Writing %s into DATA.BP..." % bpm)
-            run_bpar(exe, out, bpm, staging)
+        replacements = {
+            f"{bpm}:{name}": data
+            for bpm, files in changes.items()
+            for name, data in files.items()
+        }
+        print("Writing %d replacement(s) into DATA.BP..." % total)
+        try:
+            bpar_tool.inject(data_bp, replacements, deep=True, output_path=out)
+        except bpar_tool.BparError as exc:
+            raise Stop("Failed to inject model files into DATA.BP: %s" % exc)
 
         print("Checking the new DATA.BP...")
         verify(archive, out, changes)
@@ -386,10 +336,10 @@ def main():
     data_bp = game / "USRDIR" / "data" / "DATA.BP"
     boot = game / "SYSDIR" / "BOOT.BIN"
     if not data_bp.is_file() or not boot.is_file():
-        raise Stop("No built game in %s. Run build.cmd or build.sh first." % args.build)
+        raise Stop("No built game in %s. Run build.py (or build.cmd / build.sh) first." % args.build)
     copies = plan_title_copies(chosen, game_files(data_bp))
     check_conflicts(chosen)
-    # The Windows build also copies BOOT.BIN to EBOOT.BIN, which is what the game runs
+    # build.py copies BOOT.BIN to EBOOT.BIN, which is what the game runs
     boots = [p for p in (boot, boot.with_name("EBOOT.BIN")) if p.is_file()]
     patched_boots = [(p, patch_boot(p, writes)) for p in boots]
 
