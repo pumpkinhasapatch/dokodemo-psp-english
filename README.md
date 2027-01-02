@@ -111,7 +111,7 @@ If a program is missing, the build script tells you exactly what it needs and st
 2. Place your original unmodified game iso in the project folder. 
 3. In Command Prompt or PowerShell, run `.\build.cmd`.
 4. The game files will be extracted to the `build` folder and modified.
-5. The last step of the script (`scripts\pool_build.py`) lets English text be longer than the Japanese original and raises the typed-word limit from 8 to 16 characters (see [docs/BUILDING.md](docs/BUILDING.md)). Close PPSSPP first, it locks the files.
+5. The last step of the script (`scripts\pool_build.py`) lets English text be longer than the Japanese original and raises the typed-word limit from 8 to 16 characters and the player and pet name limit from 4 to 15 letters (see [docs/BUILDING.md](docs/BUILDING.md)). Close PPSSPP first, it locks the files.
 6. If it all works, you can launch the game directly from the `build` folder in [PPSSPP](https://ppsspp.org) when finished.
 
 ### Linux
