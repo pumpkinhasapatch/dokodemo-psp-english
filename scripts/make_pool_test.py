@@ -20,7 +20,6 @@ What changes versus the original game:
   * Everything else is the original Japanese game.
 """
 import argparse
-import hashlib
 import os
 import shutil
 import struct
@@ -30,54 +29,9 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))   # scripts/
 ROOT = os.path.dirname(HERE)                          # repository root
 ISO_MD5 = "a7d8ff8050ac0d1fd6b0d5970eecbd8d"
-
-
-# ------------------------------------------------------------ ISO9660 (read only)
-class Iso:
-    def __init__(self, path):
-        self.f = open(path, "rb")
-
-    def read(self, lba, n):
-        self.f.seek(lba * 2048)
-        return self.f.read(n)
-
-    def _records(self, data):
-        p = 0
-        while p < len(data):
-            n = data[p]
-            if n == 0:
-                p = (p // 2048 + 1) * 2048
-                continue
-            lba, size = struct.unpack_from("<I", data, p + 2)[0], struct.unpack_from("<I", data, p + 10)[0]
-            is_dir = data[p + 25] & 2
-            name = data[p + 33:p + 33 + data[p + 32]].decode("latin1").split(";")[0]
-            yield name, lba, size, is_dir
-            p += n
-
-    def walk(self, lba=None, size=None, path=""):
-        if lba is None:
-            root = self.read(16, 2048)[156:190]
-            lba, size = struct.unpack_from("<I", root, 2)[0], struct.unpack_from("<I", root, 10)[0]
-        for name, l, s, d in self._records(self.read(lba, size)):
-            if name in ("\x00", "\x01"):
-                continue
-            full = path + "/" + name
-            if d:
-                yield from self.walk(l, s, full)
-            else:
-                yield full, l, s
-
-    def extract(self, lba, size, dest):
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        self.f.seek(lba * 2048)
-        with open(dest, "wb") as out:
-            left = size
-            while left:
-                chunk = self.f.read(min(left, 1 << 22))
-                if not chunk:
-                    raise IOError("ISO ended early")
-                out.write(chunk)
-                left -= len(chunk)
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import iso_extract  # noqa: E402
 
 
 # ------------------------------------------------------------ bpar
@@ -128,21 +82,15 @@ def main():
         sys.exit(f"{out} already exists and is not empty. Delete it or pass --out NEWNAME.")
 
     print("Checking the ISO (MD5)...")
-    try:   # MD5 only identifies the Redump disc image (the build's own check), it is not used for security
-        h = hashlib.md5(usedforsecurity=False)
-    except TypeError:   # Python before 3.9
-        h = hashlib.md5()  # nosec B324
-    with open(a.iso, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 22), b""):
-            h.update(chunk)
-    if h.hexdigest() != ISO_MD5:
-        sys.exit(f"Wrong ISO: MD5 is {h.hexdigest()}, expected {ISO_MD5} (the Redump Japanese PSP version).")
+    actual_md5 = iso_extract.md5_file(a.iso)
+    if actual_md5 != ISO_MD5:
+        sys.exit(f"Wrong ISO: MD5 is {actual_md5}, expected {ISO_MD5} (the Redump Japanese PSP version).")
 
     print("Extracting the game into", out)
-    iso = Iso(a.iso)
-    for path, lba, size in iso.walk():
-        if path.startswith("/PSP_GAME/"):
-            iso.extract(lba, size, os.path.join(out, path.lstrip("/").replace("/", os.sep)))
+    with iso_extract.Iso9660(a.iso) as iso:
+        for entry in iso.walk():
+            if entry.path.startswith("PSP_GAME/"):
+                iso.extract_entry(entry, os.path.join(out, *entry.path.split("/")))
 
     sysdir = os.path.join(out, "PSP_GAME", "SYSDIR")
     boot, eboot = os.path.join(sysdir, "BOOT.BIN"), os.path.join(sysdir, "EBOOT.BIN")

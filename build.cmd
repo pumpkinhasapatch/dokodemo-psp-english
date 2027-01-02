@@ -9,13 +9,13 @@ set "baseDir=%~dp0"
 :: Change to the directory where the batch file is stored
 cd /d "%baseDir%"
 
-:: Python 3 runs scripts\pool_build.py at the end of the build (long text, word limit, extra translations).
-:: Check for it now so the build does not fail at the very end.
+:: Python 3.8+ runs ISO extraction and scripts\pool_build.py.
+:: Check for it now so the build does not fail partway through.
 set "py="
-where python >nul 2>nul && set "py=python"
-if not defined py where py >nul 2>nul && set "py=py -3"
+python -c "import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)" >nul 2>nul && set "py=python"
+if not defined py py -3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)" >nul 2>nul && set "py=py -3"
 if not defined py (
-    echo Python 3 was not found. It is needed for the last build step ^(scripts\pool_build.py^).
+    echo Python 3.8 or newer was not found.
     echo Install it from https://www.python.org/downloads and tick "Add python.exe to PATH", then run this script again.
     pause
     exit /b 1
@@ -25,7 +25,6 @@ if not defined py (
 if exist build rmdir /S /Q build
 mkdir build
 
-set "sevenzip=%baseDir%tools\7-Zip\7z.exe"
 set "atlas=%baseDir%tools\Atlas\Atlas.exe"
 set "bpar=%baseDir%tools\bpar\bpar_cosmo.com"
 set "gimconv=%baseDir%tools\GimConv\GimConv.exe"
@@ -53,10 +52,8 @@ set "gameiso="
 for %%f in ("*.iso") do (
     echo Checking %%f...
     set "lastiso=%%f"
-    for /f %%h in ('certutil -hashfile "%%f" MD5 ^| "%findexe%" /i /v "certutil" ^| "%findexe%" /i /v "hash"') do set "filehash=%%h"
-    echo !filehash!
-
-    if "!expectedhash!"=="!filehash!" (
+    %py% scripts\iso_extract.py "%%f" --md5 %expectedhash%
+    if not errorlevel 1 (
         echo Checksum is correct
         set "gameiso=%%f"
     )
@@ -83,15 +80,19 @@ if "!gameiso!"=="" (
     )
 )
 
-:: Extract game ISO to build folder with 7-Zip
-"!sevenzip!" x -o"build" "!gameiso!"
+:: Extract game ISO to build folder
+%py% scripts\iso_extract.py "!gameiso!" -o build --overwrite
+if errorlevel 1 (
+    echo Could not extract game ISO.
+    goto Fail
+)
 
 :: Write build date to game title
 set "_datetime="
 FOR /f "delims=" %%G in ('powershell.exe -NoProfile -Command "Get-Date -Format 'yyyy-MM-dd HH:mm'"') do @set "_datetime=%%G"
 if not defined _datetime (
     echo Could not determine the build date.
-    goto End
+    goto Fail
 )
 
 echo #SETTARGETFILE("build/PSP_GAME/PARAM.SFO")^
@@ -115,8 +116,7 @@ copy /Y build\PSP_GAME\SYSDIR\BOOT.BIN .
 "%armips%" patches\ime\boot_ime_patch.asm
 if errorlevel 1 (
     echo The IME patch could not be applied to BOOT.BIN.
-    pause
-    goto End
+    goto Fail
 )
 move /Y BOOT.patched.BIN build\PSP_GAME\SYSDIR\BOOT.BIN
 del BOOT.BIN
@@ -190,7 +190,7 @@ for %%P in (
           echo Patching !target! with %%~nxF
           "!atlas!" "!target!" "%%~fF"
         )
-        if errorlevel 1 exit /b 1
+        if errorlevel 1 goto Fail
       )
     )
   )
@@ -203,9 +203,9 @@ for %%f in (*) do (
     "%bpar%" id "%databp%" "%%~nxf"
     :: "Archive corrupt" error
     if errorlevel 2 (
+        popd
         echo Failed to inject file
-        pause
-        goto End
+        goto Fail
     )
 )
 popd
@@ -241,9 +241,9 @@ for /R %%f in (*.GIM) do (
     "%bpar%" id "%databp%" "!relPath!"
     rem "Archive corrupt" error
     if errorlevel 2 (
+        popd
         echo Failed to inject file
-        pause
-        goto End
+        goto Fail
     )
 )
 popd
@@ -258,8 +258,7 @@ echo Applying long text and the typed-word limit...
 if errorlevel 1 (
     echo.
     echo scripts\pool_build.py failed, see the message above. If PPSSPP is open, close it and run this script again.
-    pause
-    goto End
+    goto Fail
 )
 
 echo Patching finished. Have fun!
@@ -268,4 +267,9 @@ if exist "C:\Program Files\PPSSPP\PPSSPPWindows.exe" "C:\Program Files\PPSSPP\PP
 
 :End
 endlocal
-exit /b
+exit /b 0
+
+:Fail
+pause
+endlocal
+exit /b 1

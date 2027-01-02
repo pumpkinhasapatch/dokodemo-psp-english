@@ -14,12 +14,20 @@ set "databp=%~f1"
 cd /d "%~dp0.."
 set "baseDir=%cd%"
 
-set "sevenzip=%baseDir%\tools\7-Zip\7z.exe"
-set "bpar=%baseDir%\tools\bpar\bpar_cosmo.com"
 set "out=%baseDir%\extract"
 set "tmpDir=%out%\_iso"
 :: MD5 hash from an original Doko Demo Issyo PSP ISO http://redump.org/disc/39834/
 set "expectedhash=a7d8ff8050ac0d1fd6b0d5970eecbd8d"
+
+set "py="
+python -c "import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)" >nul 2>nul && set "py=python"
+if not defined py py -3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)" >nul 2>nul && set "py=py -3"
+if not defined py (
+    echo Python 3.8 or newer was not found.
+    goto Fail
+)
+
+set "bpar=%baseDir%\tools\bpar\bpar_cosmo.com"
 
 if not exist "%bpar%" (
     echo Could not find "%bpar%".
@@ -38,7 +46,7 @@ goto Extract
 set "gameiso="
 for %%f in ("*.iso") do if not defined gameiso (
     echo Checking %%f...
-    certutil -hashfile "%%f" MD5 | "%SystemRoot%\System32\findstr.exe" /i "%expectedhash%" >nul && set "gameiso=%%~ff"
+    %py% scripts\iso_extract.py "%%f" --md5 %expectedhash% -q >nul 2>nul && set "gameiso=%%~ff"
 )
 if not defined gameiso (
     echo No original, unmodified copy of Doko Demo Issyo for PSP was found.
@@ -49,7 +57,7 @@ if not defined gameiso (
 echo Extracting DATA.BP from the game
 if not exist "%out%" mkdir "%out%"
 if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
-"%sevenzip%" e -y -o"%tmpDir%" "%gameiso%" "PSP_GAME\USRDIR\data\DATA.BP" >nul
+%py% scripts\iso_extract.py "%gameiso%" -o "%tmpDir%" --only "PSP_GAME\USRDIR\data\DATA.BP" --flat --overwrite
 set "databp=%tmpDir%\DATA.BP"
 if not exist "%databp%" (
     echo Could not extract DATA.BP from the game.
@@ -90,6 +98,6 @@ echo Done. The original game files are in "%out%".
 exit /b 0
 
 :Fail
-if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
+if defined tmpDir if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
 pause
 exit /b 1

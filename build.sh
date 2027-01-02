@@ -17,34 +17,12 @@ iso=${1:-}
 # MD5 hash from an original Doko Demo Issyo PSP ISO http://redump.org/disc/39834/
 expectedhash=a7d8ff8050ac0d1fd6b0d5970eecbd8d
 
-# Print the MD5 checksum of a file using whichever tool this system provides
-file_md5() {
-  if command -v md5sum > /dev/null 2>&1; then
-    md5sum "$1" | cut -d ' ' -f 1
-  elif command -v md5 > /dev/null 2>&1; then
-    # BSD/MacOS
-    md5 -q "$1"
-  elif command -v openssl > /dev/null 2>&1; then
-    openssl dgst -md5 "$1" | sed 's/.*= *//'
-  else
-    return 1
-  fi
-}
-
 # Compare a game ISO against the checksum of an original, unmodified disc image.
 # Returns 0 when the build may continue, 1 when the user wants to stop.
 verify_iso() {
   printf 'Checking %s...\n' "$1"
 
-  if ! filehash=$(file_md5 "$1"); then
-    echo "No MD5 program was found (md5sum, md5 or openssl), skipping checksum verification."
-    echo " "
-    return 0
-  fi
-
-  echo "$filehash"
-
-  if [ "$filehash" = "$expectedhash" ]; then
+  if "$py" scripts/iso_extract.py "$1" --md5 "$expectedhash"; then
     echo "Checksum is correct"
     echo " "
     return 0
@@ -173,35 +151,14 @@ if [ ! -f ./tools/GimConv/GimConv.exe ]; then
   error=1
 fi
 
-# 7-Zip extracts the game ISO and the Atlas download below.
-# It is downloaded first because the other tools need it.
-if [ ! -f ./tools/7zip/7zz ]; then
-  mkdir -p ./tools/7zip
-  if fetch_tool "https://github.com/ip7z/7zip/releases/download/24.08/7z2408-linux-x64.tar.xz" \
-       ./tools/7zip/7zip.tar.xz "7-Zip 24.08"; then
-    if command -v tar > /dev/null 2>&1; then
-      tar -xf ./tools/7zip/7zip.tar.xz -C ./tools/7zip
-    fi
-    rm -f ./tools/7zip/7zip.tar.xz
-  fi
-fi
-
-if [ ! -f ./tools/7zip/7zz ]; then
-  echo "7-Zip is missing (needed to extract the game ISO)."
-  echo "Download the Linux version from https://www.7-zip.org/download.html"
-  echo "and place the 7zz program in the tools/7zip/ folder."
-  echo " "
-  error=1
-fi
-
 # Use Atlas through Wine to apply the project's text patches.
 # Atlas is free software, so it can be downloaded automatically.
-if [ ! -f ./tools/Atlas/Atlas.exe ] && [ -f ./tools/7zip/7zz ]; then
+if [ ! -f ./tools/Atlas/Atlas.exe ] && [ -n "$py" ]; then
   mkdir -p ./tools/Atlas
   if fetch_tool "https://github.com/stevemonaco/Atlas/releases/download/v1.12/Atlas.v1.12.zip" \
        ./tools/Atlas/atlas.zip "Atlas v1.12"; then
     # The zip stores the files in an Atlas/ folder, so extract and move them up
-    ./tools/7zip/7zz x -y -o./tools/Atlas ./tools/Atlas/atlas.zip > /dev/null 2>&1
+    "$py" -m zipfile -e ./tools/Atlas/atlas.zip ./tools/Atlas > /dev/null 2>&1
     if [ -f ./tools/Atlas/Atlas/Atlas.exe ]; then
       cp -f ./tools/Atlas/Atlas/Atlas.exe ./tools/Atlas/Atlas.exe
     fi
@@ -312,7 +269,7 @@ elif [ -f "$iso" ]; then
   echo Trying to extract game into build folder
   # Extract from the project directory so both relative and absolute ISO paths work
   # Quote the path to preserve spaces in filenames
-  ./tools/7zip/7zz x -y -obuild "$iso"
+  "$py" scripts/iso_extract.py "$iso" -o build --overwrite
 else
   printf 'ISO file not found: %s\n' "$iso" >&2
   exit 1
