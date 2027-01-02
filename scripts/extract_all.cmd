@@ -1,32 +1,95 @@
+@echo off
+setlocal DisableDelayedExpansion
 
-set "baseDir=%~dp0"
-:: Change to the directory where the batch file is stored
-cd /d "%baseDir%"
-cd ..
+:: Extract every original game file from DATA.BP into the "extract" folder.
+::
+::   scripts\extract_all.cmd                  use the original game .iso in the project folder
+::   scripts\extract_all.cmd path\to\DATA.BP  use this DATA.BP instead (it must be unmodified)
+::
+:: DATA.BP is not taken from the "build" folder, because the build puts translated files in it.
+:: The build needs the files in "extract" to be the originals.
+
+:: Run from the project folder, whatever folder the script was started from
+set "databp=%~f1"
+cd /d "%~dp0.."
 set "baseDir=%cd%"
 
-set "bpar=%baseDir%tools\bpar\bpar_cosmo.com"
-set "databp=%baseDir%build\PSP_GAME\USRDIR\data\DATA.BP"
+set "sevenzip=%baseDir%\tools\7-Zip\7z.exe"
+set "bpar=%baseDir%\tools\bpar\bpar_cosmo.com"
+set "out=%baseDir%\extract"
+set "tmpDir=%out%\_iso"
+:: MD5 hash from an original Doko Demo Issyo PSP ISO http://redump.org/disc/39834/
+set "expectedhash=a7d8ff8050ac0d1fd6b0d5970eecbd8d"
 
-:: Use bpar to extract files from DATA.BP
-if not exist "extract" (
-    mkdir "extract"
+if not exist "%bpar%" (
+    echo Could not find "%bpar%".
+    goto Fail
 )
-if not exist "extract\NEKO.KSC" (
-    cd extract
-    echo Extracting files from DATA.BP
-    :: Extract BPM archives from DATA.BP - hide magic header warnings
-    ..\%bpar% -x ..\%databp%>nul
 
-    :: Skip font files (much faster; remove this line if you want to edit fonts)
-    del "F*.BPM"
-
-    :: Extract all files from BPMs
-    for %%f in (*.BPM) do (
-        ..\%bpar% -x %%f
-    )
-    
-    :: Clean up BPMs after extracting
-    del "*.BPM"
-    cd ..
+if "%~1"=="" goto FindIso
+if not exist "%databp%" (
+    echo Could not find "%databp%".
+    goto Fail
 )
+if not exist "%out%" mkdir "%out%"
+goto Extract
+
+:FindIso
+set "gameiso="
+for %%f in ("*.iso") do if not defined gameiso (
+    echo Checking %%f...
+    certutil -hashfile "%%f" MD5 | "%SystemRoot%\System32\findstr.exe" /i "%expectedhash%" >nul && set "gameiso=%%~ff"
+)
+if not defined gameiso (
+    echo No original, unmodified copy of Doko Demo Issyo for PSP was found.
+    echo Put your game .iso in the project folder, then run this script again.
+    goto Fail
+)
+
+echo Extracting DATA.BP from the game
+if not exist "%out%" mkdir "%out%"
+if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
+"%sevenzip%" e -y -o"%tmpDir%" "%gameiso%" "PSP_GAME\USRDIR\data\DATA.BP" >nul
+set "databp=%tmpDir%\DATA.BP"
+if not exist "%databp%" (
+    echo Could not extract DATA.BP from the game.
+    goto Fail
+)
+
+:Extract
+pushd "%out%"
+echo Extracting archives from DATA.BP
+:: Hide magic header warnings
+"%bpar%" -x "%databp%" >nul
+if not exist "*.BPM" (
+    popd
+    echo No archives were found in DATA.BP.
+    goto Fail
+)
+
+:: Skip font files F000.BPM to F999.BPM (much faster; remove this line if you want to edit fonts)
+for /f "delims=" %%f in ('dir /b "F*.BPM" 2^>nul ^| "%SystemRoot%\System32\findstr.exe" /i /r "^F[0-9][0-9][0-9]\.BPM$"') do del "%%f"
+
+:: Extract all files from BPMs
+for %%f in (*.BPM) do (
+    echo Extracting %%f
+    "%bpar%" -x "%%f" >nul
+)
+
+:: Clean up BPMs after extracting
+del "*.BPM"
+popd
+if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
+
+if not exist "%out%\NEKO.KSC" (
+    echo Something went wrong: NEKO.KSC was not extracted.
+    goto Fail
+)
+echo.
+echo Done. The original game files are in "%out%".
+exit /b 0
+
+:Fail
+if exist "%tmpDir%" rmdir /S /Q "%tmpDir%"
+pause
+exit /b 1
