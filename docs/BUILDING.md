@@ -32,7 +32,7 @@ To run only the last step again (for example after editing a patch file), use `p
 
 ## What `pool_build.py` does
 
-1. Raises the typed-word limit in `BOOT.BIN` and copies it to `EBOOT.BIN` (see [TYPED_WORD_LIMIT.md](TYPED_WORD_LIMIT.md)). Nothing else in `BOOT.BIN` is touched, so it works on top of the English IME patch.
+1. Raises the typed-word limit and the player/pet name limit in `BOOT.BIN` and copies it to `EBOOT.BIN` (see [TYPED_WORD_LIMIT.md](TYPED_WORD_LIMIT.md) and [NAME_LIMIT.md](NAME_LIMIT.md)). Nothing else in `BOOT.BIN` is touched, so it works on top of the English IME patch.
 2. Rebuilds Toro's `NEKO.KSC` from the **original** (`extract/NEKO.KSC`) with all of Toro's patch files, moving long lines into the pool (see [LONG_TEXT_POOL.md](LONG_TEXT_POOL.md)), and writes it back into `DATA.BP`.
 3. Rebuilds `NEKO.DIC` (Toro's word list) from the original with the English words.
 
@@ -43,6 +43,7 @@ It is safe to run twice: it always starts from the original files, never from it
 | Option | Effect |
 |--------|--------|
 | `--word-max N` | Typed-word limit, 8 to 16. Default 16 (the original game: 8). |
+| `--name-max N` | Player and pet name limit, 8 to 15 (English letters; Japanese characters count as two). Default 15. 4 keeps the original game's limit. |
 | `--no-base` | Leave out both machine-translated base layers (untranslated Japanese remains where only they cover it). |
 | `--no-base-long` | Leave out only the base layer that makes `NEKO.KSC` larger. |
 | `--no-dic` | Do not touch `NEKO.DIC`. |
