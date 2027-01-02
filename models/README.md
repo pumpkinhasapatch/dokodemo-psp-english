@@ -12,9 +12,9 @@ the same way as the files inside `DATA.BP`.
 
 ## Installing
 
-Build the game first (`build.cmd` on Windows, `build.sh` on Linux), then run
+Build the game first (`python3 build.py`, or `build.cmd` on Windows / `build.sh` on Linux/macOS), then run
 these from the top folder of the repository. Use `python3` instead of `py` on
-Linux.
+Linux/macOS.
 
 ```
 py scripts\insert_models.py koneko_toro

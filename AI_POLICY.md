@@ -72,26 +72,23 @@ cannot.
 
 ## Code and build scripts
 
-AI coding assistants are fine for `build.cmd`, `build.sh`, the Python helpers in
+AI coding assistants are fine for `build.py`, `build.cmd`, `build.sh`, the Python helpers in
 `scripts/` and the Atlas scripts in `patches/`, with the same conditions: you
 read it, you understand it, you tested it.
 
 Specifically, before submitting AI-assisted code:
 
-- **Run it.** `./build.sh` on Linux or `.\build.cmd` on Windows should complete
+- **Run it.** `python3 build.py` (or `./build.sh` / `.\build.cmd`) should complete
   against a real copy of the game.
 - **Check the result in-game.** A build that completes without errors can still
   produce a game that does not boot or has corrupted text.
-- **Do not let a model invent dependencies.** This project deliberately uses a
-  small, fixed set of tools (Atlas, bpar, GimConv, pngquant, 7-Zip, Wine). Do
-  not add new ones to make a suggestion work.
-- **Watch the file formats.** GIM images must keep the same width, height and
-  file size as the original or the DATA.BP archive can be corrupted, and bpar
-  has known bugs when resizing files. See `tools/bpar/README.md` and
-  `tools/GimConv/README.md`.
+- **Do not add dependencies.** The build toolchain uses only the Python 3.8+
+  standard library. Do not add third-party packages or binaries to make a
+  suggestion work.
+- **Watch the file formats.** GIM images must keep the original width, height
+  and index4 normal layout (`scripts/png_to_gim.py` writes exact-size GIMs).
 - **Keep the line endings.** Files in `patches/` and `shiftjis.tbl` must stay
-  CRLF, and `*.sh` must stay LF, as set in `.gitattributes`. Older Atlas
-  versions require LF line endings.
+  CRLF, and `*.sh` must stay LF, as set in `.gitattributes`.
 
 Disclosing AI-assisted code in a pull request is appreciated but not required.
 The code either works or it does not, and it gets tested either way.

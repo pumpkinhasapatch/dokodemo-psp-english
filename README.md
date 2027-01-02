@@ -82,80 +82,32 @@ See the [instruction booklet](https://github.com/pumpkinhasapatch/dokodemo-psp-e
 
 ## Building
 
-The translation project uses a custom build system that modifies an original copy of Doko Demo Issyo PSP by reading the original game files and inserting our custom text and images into them. You will need an original copy of the game and our Windows/Linux scripts to build the game.
+The build system reads your original copy of Doko Demo Issyo PSP, applies the English text, IME patch, and UI textures, and writes the playable result into `build/`.
 
-### Dependencies
+### Requirements
 
-The build scripts use the following programs. **Most of them are downloaded or built automatically the first time you run the build script**, so in practice you usually only need Wine (on Linux) and GimConv.
+You only need **Python 3.8 or newer** (standard library only, nothing to install with `pip`) and your own copy of the original Japanese PSP `.iso`.
 
-| Program | What it does | Source |
-|---------|--------------|---------------|
-| **GimConv** | Sony freeware that converts PNG textures to the game's GIM format | Uses the version of GimConv included with [RCOMage](https://github.com/kakaroto/RCOMage/releases/tag/1.1.1) including its configuration file `GimConv.cfg`. |
-| **Wine** | Runs the Windows tools (Atlas, GimConv) on Linux | Install with your package manager, for example `sudo apt install wine`. Not needed on Windows. |
-| **Atlas** | Inserts the translated text into the game files | Downloaded automatically from [its releases page](https://github.com/stevemonaco/Atlas/releases). |
-| **bpar** | Reads and writes the game's `DATA.BP` archive | Built automatically from the included `tools/bpar/bpar.c` if you have a C compiler (`cc`, `gcc` or `clang`). |
-| **pngquant** | Converts textures to 8-bit alpha PNG before GimConv | Downloaded automatically from [pngquant.org](https://pngquant.org), or install it with `sudo apt install pngquant`. |
-| **7-Zip** | Extracts the game ISO | Downloaded automatically from [its releases page](https://github.com/ip7z/7zip/releases). |
-| **curl**, **tar** | Used to download the tools above | Usually already installed. Only needed for the automatic downloads. |
-| **Python 3** | Runs `scripts/pool_build.py`, the last build step that lets text be longer than the Japanese original and sets the 16-character word limit (standard library only, no `pip install`) | [python.org](https://www.python.org/downloads). Needed for the full build. |
+**Optional:** [PPSSPP](https://ppsspp.org) (started automatically when found), UMDGen (to pack an `.iso`), Delta Patcher (to create an `.xdelta` patch).
 
-If a program is missing, the build script tells you exactly what it needs and stops before changing anything, so you can install everything in one go and run it again.
+### Running the build
 
-### Windows
-
-**Requirements:** Windows 10/11, [Python 3](https://www.python.org/downloads) installed to PATH.
-
-**Optional:** [PPSSPP emulator](https://ppsspp.org), UMDGen (to make iso), Delta Patcher (to make xdelta).
-
-1. Download the translation source code from this page or run `git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english.git`.
-2. Place your original unmodified game iso in the project folder. 
-3. In Command Prompt or PowerShell, run `.\build.cmd`.
-4. The game files will be extracted to the `build` folder and modified.
-5. The last step of the script (`scripts\pool_build.py`) lets English text be longer than the Japanese original and raises the typed-word limit from 8 to 16 characters (see [docs/BUILDING.md](docs/BUILDING.md)). Close PPSSPP first, it locks the files.
-6. If it all works, you can launch the game directly from the `build` folder in [PPSSPP](https://ppsspp.org) when finished.
-
-### Linux
-
-**Requirements:** [Wine](https://winehq.org) and GimConv (see [Dependencies](#dependencies) above). Everything else is downloaded or built automatically.
-
-**Optional:** a C compiler such as `gcc` (to build bpar from the included source), [pngquant](https://pngquant.org) (downloaded automatically if missing), [PPSSPP emulator](https://ppsspp.org) (the patched build folder is started automatically when PPSSPP is found).
-
-> **A note on Wine:** Atlas and GimConv are 32-bit Windows programs. On a 64-bit Linux system you may also need 32-bit support, for example `sudo dpkg --add-architecture i386 && sudo apt update && sudo apt install wine32:i386` on Debian/Ubuntu.
-
-#### Linux commands
 ```sh
-# Download the translation project source code from GitHub
 git clone https://github.com/pumpkinhasapatch/dokodemo-psp-english.git
-
 cd dokodemo-psp-english
 
-# Allow files like build.sh and tools/bpar to run as programs
-sudo chmod -R a+xX ./*
-
-# Install Wine (replace 'apt' with your package manager).
-# pngquant, Atlas, 7-Zip and bpar are set up by the build script automatically,
-# but installing pngquant and gcc yourself also works.
-sudo apt install wine -y
-
-# Attempt to patch the game based on current source files.
-# Should tell you if any files are missing.
-./build.sh
-
-# You can also pass a game iso, or place it in the project folder so the
-# script finds it automatically. The checksum is verified and the build
-# folder is cleared before the game is extracted.
-./build.sh path/to/ddipsp.iso
+# Place your original game .iso in this folder, or pass its path directly:
+python3 build.py path/to/game.iso
 ```
 
-The script also runs `scripts/pool_build.py` at the end (longer English text and the 16-character word limit).
+Thin wrapper scripts are also included if you prefer them:
 
-### Full build, in short
+- **Windows:** put your `.iso` in the project folder and double-click `build.cmd`, or run `.\build.cmd` in Command Prompt / PowerShell.
+- **Linux / macOS:** run `./build.sh` (or `./build.sh path/to/game.iso`). macOS uses the same Python build script, though it has not been tested on a Mac yet.
 
-`build.cmd` / `build.sh` give the complete patch. They finish by running `scripts/pool_build.py`, which is needed because Atlas cannot make a line longer than the Japanese original. It can also be run again on its own. See [docs/](docs/README.md) for how it works and known issues.
+`build.py` checks the ISO's MD5 before clearing `build/`, applies the IME patch, text patches, and converted textures, and finishes by running `scripts/pool_build.py` (longer English text for Toro and the 16-character typed-word limit). Close PPSSPP before rebuilding so it does not lock files in `build/`.
 
-### MacOS
-
-The build script has not been tested on MacOS. You may be able to run the Windows or Linux script on MacOS with some changes or compatibility layers. If you are a Mac user and would like to improve compatibility please create a pull request or join our [Discord server](https://pumpkin.moe/discord).
+When it finishes, open the `build` folder in [PPSSPP](https://ppsspp.org) (or pass `--no-launch` to skip auto-launching). See [docs/BUILDING.md](docs/BUILDING.md) for options and troubleshooting.
 
 ### Creating iso/xdelta files
 For how to convert your patched game folder into a disc image or .xdelta file, please read the [Build instructions](https://github.com/pumpkinhasapatch/dokodemo-psp-english/wiki/Build-instructions) on the project wiki.
@@ -179,12 +131,13 @@ You can also provide financial support to pumpkinhasapatch. I spend a lot of tim
 - **[swagtoy](https://swag.toys)** - Developed the [ddi-tools](https://github.com/pumpkinhasapatch/ddi-tools) set of scripts including the **bpar** archiving tool for the game's DATA.BP file, which made it possible to read and modify most of the game's data.
 - **[verkkarscd](https://github.com/verkkarscd)** - IME word prediction patch and Chinese translation team
 
-### Dependency programs used by build scripts:
-The following programs are included in the `tools` folder or required for the `build.cmd` and `build.sh` scripts to work. They are used under a different license not covered by the GPL. These programs are also open to changes (except GimConv) and the source code can be found on the linked webpages:
+### Earlier tools this project builds on:
+The patch formats and pure-Python build scripts in `scripts/` follow the formats of these tools used earlier in the project:
 
-- [Atlas v1.12 by Steve Monaco "Klarth"](https://github.com/stevemonaco/Atlas) (older versions at [Romhacking.net](https://www.romhacking.net/utilities/224)) - A text patching tool and scripting language to insert new text over the Doko Demo Issyo game data.
-- bpar by swagtoys - https://code.neko.rehab/ddi-tools/file (dead link, [archived](https://github.com/pumpkinhasapatch/ddi-tools)) - To extract and insert files from the game's proprietary DATA.BP archive.
-- Sony's GimConv - A freeware/proprietary program for Windows developed by Sony for converting PNG images to the GIM format the game uses. GimConv is not included with the Patcher due to copyright reasons, and you may need to add it to the `tools` folder yourself.
+- [Atlas by Steve Monaco "Klarth"](https://github.com/stevemonaco/Atlas) (older versions at [Romhacking.net](https://www.romhacking.net/utilities/224)) - Scripting format used by the text patches in `patches/`.
+- bpar by swagtoys - https://code.neko.rehab/ddi-tools/file (dead link, [archived](https://github.com/pumpkinhasapatch/ddi-tools)) - Original tool for reading and writing the game's `DATA.BP` archive format.
+- [armips by Kingcom](https://github.com/Kingcom/armips) - MIPS assembler syntax used by `patches/ime/boot_ime_patch.asm`.
+- Sony's GimConv - Reference format for converting PNG images into the game's PSP GIM textures.
 
 ### Other people who indirectly helped:
 - [Suzuki Log](https://suzukilog.jimdofree.com/) for transcribing some of Suzuki's text from the game into Japanese.
@@ -198,7 +151,7 @@ Please contact the repository owner if you have helped out and would like to be 
 
 ## License
 
-The code, text and images in this repository (except contents of the `tools` folder) are available under the [GNU General Public License](./LICENSE-GPL.txt) version 3 or later.
+The code, text and images in this repository are available under the [GNU General Public License](./LICENSE-GPL.txt) version 3 or later.
 
 ### Disclaimer
 This translation patch is a hobby project created from many hours of work by English-speaking fans of the Doko Demo Issyo series. It is not an official product developed by, associated with, approved, nor endorsed by Sony Interactive Entertainment or BeXide, Inc.

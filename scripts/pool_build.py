@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-pool_build.py - last step of a full build (run by build.cmd / build.sh): Toro's long English lines.
+pool_build.py - last step of a full build (run by build.py / build.cmd / build.sh): Toro's long English lines.
 
-build.sh / build.cmd (Atlas) cannot make a line longer than its Japanese original.
-This script runs AFTER the normal build, on the finished  build/  folder, and redoes Toro's
-script (NEKO.KSC) with the length-fixing tool (ksc_pool.py) instead of Atlas:
+Fixed-length Atlas patching cannot make a line longer than its Japanese original.
+This script runs AFTER the base build, on the finished  build/  folder, and redoes Toro's
+script (NEKO.KSC) with the length-fixing tool (ksc_pool.py):
 
   1. sets the typed-word limit in build/PSP_GAME/SYSDIR/BOOT.BIN (and copies it to EBOOT.BIN). Long text
      needs no BOOT.BIN change: it is reached with the script's own JMP opcode (see ksc_pool.py)
@@ -19,9 +19,9 @@ script (NEKO.KSC) with the length-fixing tool (ksc_pool.py) instead of Atlas:
 Everything else the normal build made (menus and other textures, BOOT.BIN text, the other four
 characters, Toro's word list NEKO.DIC) is left alone.
 
-Usage (after ./build.sh game.iso or .\\build.cmd game.iso has finished successfully):
+Usage (after python3 build.py game.iso has finished successfully):
 
-    python scripts/pool_build.py            # run from the repository root
+    python3 scripts/pool_build.py           # run from the repository root
 
 Options: --no-base / --no-base-long leave out the machine-translated base layers, --word-max N sets
 the typed-word length (default 16, the original game has 8), --no-dic and --no-op-rewrite are
@@ -29,7 +29,7 @@ troubleshooting switches. Close PPSSPP first: Windows will not let the script re
 
 It can be run again on the same build (for example after editing a patch in patches/pool/): it
 always starts from the original NEKO.KSC, so it just redoes it. No need to rebuild the
-textures, which is the slow part of build.sh / build.cmd.
+textures, which is the slower part of build.py.
 
 Not covered yet: Toro lines the pool tool has to skip (they are listed when it runs) stay as the
 normal build left them.
@@ -90,7 +90,7 @@ def main(argv=None):
     orig_ksc = os.path.join(os.path.abspath(a.extract), "NEKO.KSC")
     for p, what in ((boot, "BOOT.BIN"), (databp, "DATA.BP"), (orig_ksc, "the original NEKO.KSC")):
         if not os.path.exists(p):
-            sys.exit(f"Cannot find {what} at {p}. Run the normal build first (build.sh / build.cmd).")
+            sys.exit(f"Cannot find {what} at {p}. Run build.py (or build.sh / build.cmd) first.")
 
     py = [sys.executable, "-I"]
     pool = os.path.join(HERE, "ksc_pool.py")

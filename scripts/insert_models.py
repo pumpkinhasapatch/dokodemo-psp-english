@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Insert replacement character models into a built game.
 
-Run this AFTER build.cmd / build.sh (building again removes the models).
+Run this AFTER build.py / build.cmd / build.sh (building again removes the models).
 
     python scripts/insert_models.py                       ask which models to install
     python scripts/insert_models.py koneko_toro L_suzuki  install these two
@@ -336,10 +336,10 @@ def main():
     data_bp = game / "USRDIR" / "data" / "DATA.BP"
     boot = game / "SYSDIR" / "BOOT.BIN"
     if not data_bp.is_file() or not boot.is_file():
-        raise Stop("No built game in %s. Run build.cmd or build.sh first." % args.build)
+        raise Stop("No built game in %s. Run build.py (or build.cmd / build.sh) first." % args.build)
     copies = plan_title_copies(chosen, game_files(data_bp))
     check_conflicts(chosen)
-    # The Windows build also copies BOOT.BIN to EBOOT.BIN, which is what the game runs
+    # build.py copies BOOT.BIN to EBOOT.BIN, which is what the game runs
     boots = [p for p in (boot, boot.with_name("EBOOT.BIN")) if p.is_file()]
     patched_boots = [(p, patch_boot(p, writes)) for p in boots]
 

@@ -26,4 +26,4 @@ The game breaks lines by pixel width (about 124 px per bubble row, not at word b
 
 ## How it is run
 
-`build.cmd` and `build.sh` call `scripts/pool_build.py` as their last step (after the textures), and check for Python at the start. The two scripts are kept in sync (see `AGENTS.md`).
+`build.py` (and the `build.cmd` / `build.sh` wrappers) runs `scripts/pool_build.py` as its last step, right after the textures.

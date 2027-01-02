@@ -161,24 +161,14 @@ python3 scripts/check_patches.py [--summary] [--csv report.csv]
 - `verify_ksc_pool.py` re-checks the hook by emulation (needs `pip install unicorn`).
 - `check_patches.py` lints the Atlas scripts (needs nothing). See the next sections.
 
-### Where it would fit in the build
+### Build integration (historical note)
 
-`apply` has to run **before** Atlas, on the extracted copy in `insert/`, and Atlas then uses the
-residual files instead of the originals. `patch-boot` runs after `BOOT.BIN` is extracted. `bpar`
-inserts the larger `.KSC` as usual.
+Originally this section described how `ksc_pool.py` could fit into the older `bpar`/Atlas build scripts. The whole build now runs in Python 3.8+ via `build.py` (with `scripts/bpar_tool.py` replacing `bpar`, `scripts/atlas_patch.py` replacing Atlas, and `scripts/pool_build.py` running automatically as the last step).
 
-This would make **Python 3 a build requirement**, which the README says it is not today. That is a
-decision for the maintainer. Alternatives are shipping the pooled `.KSC` changes as pre-made
-patches, or porting the tool. `build.sh` and `build.cmd` were **not changed**.
+### Historical tool pitfalls (now resolved)
 
-### Tool pitfalls found on the way
-
-- `bpar id` strips only the **first** path component and silently inserts nothing otherwise. Run
-  it as `bpar id <DATA.BP> insert/NEKO.KSC` from the folder that contains `insert/`, exactly as
-  `build.sh` does. A deeper path such as `work/insert/NEKO.KSC` is ignored without an error.
-- `scripts/extract_ksc_strings.py` does not run on Python 3 (`b'♥'` is a syntax error; it should
-  be `b'\x85\x40'`). It also silently drops control bytes `0x11`, `0x12`, `0x13` and `0x15`, so
-  text extracted with it and reinserted would lose them.
+- The old `bpar id` binary stripped only the first path component and silently ignored deeper paths. `scripts/bpar_tool.py` replaces `bpar` and resolves archive paths explicitly.
+- `scripts/extract_ksc_strings.py` previously had a Python 3 syntax error (`b'♥'`), which has since been fixed to `b'\x85\x40'`. Note that it still skips control bytes `0x11`, `0x12`, `0x13` and `0x15`; prefer `scripts/ksc_extract.py` for new extractions.
 
 ---
 
@@ -268,11 +258,8 @@ Addresses are link-time addresses in the `BOOT.BIN` ELF. **File offset = address
 1. **Test with `--with-real`** to cover placeholder lines in the game.
 2. **Play-test the string-table method.** `make_pool_test.py` includes a test line, "POOL TEST 7",
    for the first diary entry. See [String-table text](#string-table-text).
-3. Decide whether to adopt Python in the build or ship the changes another way, and update both
-   `build.cmd` and `build.sh` together (see `AGENTS.md`).
-4. Fix the `#FIXEDLENGTH` mismatches and the dropped `[WORDn]` codes listed above in the patches
+3. Fix the `#FIXEDLENGTH` mismatches and the dropped `[WORDn]` codes listed above in the patches
    and the spreadsheet.
-5. Fix `extract_ksc_strings.py` (the `♥` byte literal and the dropped control bytes).
 
 ---
 
@@ -340,15 +327,9 @@ project's reviewed spreadsheet, not from a machine pass.
 
 ## Full build with the long lines (`pool_build.py`)
 
-`build.sh` / `build.cmd` apply Toro's patches with Atlas, which cannot lengthen a string.
-`scripts/pool_build.py` is a second step that runs on the finished `build/` folder:
+`build.py` (wrapped by `build.cmd` and `build.sh`) runs `scripts/pool_build.py` automatically at the end of a full build. You can also re-run `scripts/pool_build.py` on its own after editing files in `patches/pool/`:
 
-    ./build.sh game.iso          # or .\build.cmd game.iso   (everything as usual)
-    python scripts/pool_build.py # then Toro's long lines
+    python3 build.py game.iso    # full build (runs pool_build.py at the end)
+    python3 scripts/pool_build.py # redo Toro's long lines and NEKO.DIC only
 
-It adds the pool handlers to `BOOT.BIN`/`EBOOT.BIN`, redoes `NEKO.KSC` from the original
-(`extract/NEKO.KSC`) with `toro_messages/excel/diary.txt` plus `patches/pool/*.txt`, and replaces
-the copy Atlas wrote in `DATA.BP`. Menus, textures, BOOT.BIN text, the other characters and
-`NEKO.DIC` stay as the normal build made them. Entries the tool must skip are listed when it runs.
-Tested only against an unpatched extract of the ISO (it gives a byte-identical `DATA.BP` to
-`make_pool_test.py --with-real --real-only`); not yet run on top of a real Atlas build.
+It redoes `NEKO.KSC` from the original (`extract/NEKO.KSC`) with Toro's patches plus `patches/pool/*.txt` and `patches/pool_base*/*.txt`, updates `NEKO.DIC`, sets the 16-character typed-word limit in `BOOT.BIN`/`EBOOT.BIN`, and writes the updated files into `DATA.BP` via `scripts/bpar_tool.py`. Menus, textures, BOOT.BIN text, and the other characters stay as `build.py` made them. Entries the tool must skip are listed when it runs.

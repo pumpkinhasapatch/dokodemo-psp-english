@@ -22,19 +22,17 @@ Do not assume you can test end-to-end. See "Testing" below.
 
 | Path | What it is |
 |------|-----------|
-| `build.cmd` | Windows build script (batch). The reference implementation. |
-| `build.sh` | Linux build script (POSIX `sh`). Should match `build.cmd` in behaviour. |
-| `patches/` | Atlas text scripts. `boot.txt` and per-character message files. |
+| `build.py` | Cross-platform build script (Python 3.8+, stdlib only). Calls the toolchain in `scripts/` directly in-process. |
+| `build.cmd` / `build.sh` | Thin Windows batch / POSIX `sh` wrappers that check for Python 3.8+ and run `build.py`. |
+| `patches/` | Atlas-format text scripts (`boot.txt`, per-character message files) and `patches/ime/boot_ime_patch.asm`. |
 | `translation/` | Weblate CSV files for the `.KSC` message scripts. The **source of truth** for translated text. See "Translation CSVs and Weblate". |
 | `weblate/` | Weblate setup script and the optional byte-limit check. Not part of the build. |
 | `textures/GUI/` | English UI textures as `.png`, in per-menu folders. Exported from private vector sources, not edited in place. |
 | `xmb/` | Game icon and background shown in the XMB / PPSSPP menu. |
-| `patches/pool/` | Toro's extra lines, applied by `scripts/pool_build.py` (not Atlas). Highest priority of the pool layers, `toro_*.txt` A-Z, later wins. |
+| `patches/pool/` | Toro's extra lines, applied by `scripts/pool_build.py` (not fixed-length Atlas patching). Highest priority of the pool layers, `toro_*.txt` A-Z, later wins. |
 | `patches/pool_base/`, `patches/pool_base_long/` | Lowest-priority base layer: unreviewed machine translation for the rest of Toro. Replace entries by putting reviewed text in `patches/pool/`. |
-| `scripts/pool_build.py` | Last build step, run by `build.sh`/`build.cmd`: long-text pool, `NEKO.DIC` words, 16-character word limit. Python 3 standard library only, no new dependencies. |
-| `scripts/` | Python and batch helpers (`ksc_pool.py`, `fix_msgs.py`, `gen_msg_block.py`, `check_patches.py`, ...). See `docs/`. **All project-written Python goes here.** |
-| `tools/` | Third-party programs. Vendored, licensed separately, do not modify. Never put project scripts here. |
-| `shiftjis.tbl` | Shift-JIS character table used by Atlas for text encoding. |
+| `scripts/` | Pure-Python (3.8+ stdlib only) build toolchain (`iso_extract.py`, `bpar_tool.py`, `atlas_patch.py`, `armips_patch.py`, `png_to_gim.py`, `pool_build.py`, `extract_all.py`), their `test_*.py` suites, and translation helpers. **All project-written Python goes here.** |
+| `shiftjis.tbl` | Shift-JIS character table used by `scripts/atlas_patch.py` and `scripts/ksc_pool.py` for text encoding. |
 | `build/`, `extract/`, `insert/` | Generated at build time. Gitignored. |
 
 `textures/GUI/README.txt` maps the cryptic folder names to the menus they belong
@@ -45,60 +43,63 @@ to (`ENIKKI` = Diary, `SOFTKEY` = on-screen keyboard, and so on).
 These cause real breakage. Check them before changing anything.
 
 1. **Line endings are load-bearing.** `.gitattributes` enforces CRLF for
-   `patches/*.txt`, `*.cmd`, `*.bat`, `*.cfg` and `shiftjis.tbl`, and LF for
-   `*.sh`. Atlas versions before 1.12 hang on LF table files. If you generate a
-   file in `patches/`, write `\r\n`.
+   `patches/*.txt`, `*.cmd`, `*.bat`, and `shiftjis.tbl`, and LF for
+   `*.sh`. If you generate a file in `patches/`, write `\r\n`.
 
 2. **Filenames inside `build/` are case-sensitive on Linux.** The game files are
    uppercase (`PSP_GAME/SYSDIR/BOOT.BIN`, `ICON0.PNG`). Note that `xmb/ICON0.png`
    is lowercase in the repo and becomes `ICON0.PNG` when copied. Do not
    "normalise" these.
 
-3. **GIM images must keep the original width, height and file size.** The game
-   and the `bpar` archiver both assume this. `bpar` has known bugs that corrupt
-   DATA.BP when a replacement file changes size. See `tools/bpar/README.md`.
+3. **GIM images must keep the original width, height, and index4 normal layout.**
+   `scripts/png_to_gim.py` writes 16-color indexed PSP GIMs matching Sony
+   GimConv `-bpp4 -N` (exact size `0x110 + pitch * height`). `scripts/bpar_tool.py`
+   also safely handles size changes with 16-byte inner / 2048-byte outer alignment
+   when needed (such as `NEKO.KSC`).
 
-4. **Do not modify anything in `tools/`.** It is vendored third-party code under
-   separate licenses, marked `linguist-vendored`. GimConv in particular is
-   proprietary Sony freeware. Python helpers belong in `scripts/`, not here.
+4. **Do not add new dependencies.** The sole build requirement is **Python 3.8+
+   (standard library only)** — no `pip` packages or external binaries. If a
+   change seems to need a third-party binary or package, rethink the approach.
+   (Weblate is a hosting service for the translation CSVs, not a build
+   dependency. `scripts/ksc_extract.py` needs `openpyxl` only when writing
+   `.xlsx`; CSV output needs nothing extra.)
 
-5. **Do not add new dependencies.** The toolchain is fixed: Atlas, bpar, GimConv,
-   pngquant, 7-Zip and Wine. If a change seems to need something else, that is a
-   signal the approach is wrong. (Weblate is a hosting service for the
-   translation CSVs, not a build dependency. `scripts/ksc_extract.py` needs
-   `openpyxl` only when writing `.xlsx`; CSV output needs nothing extra.)
-
-6. **Never commit game data.** No ISOs, no `.KSC`/`.DIC`/`.GIM` files, no
+5. **Never commit game data.** No ISOs, no `.KSC`/`.DIC`/`.GIM` files, no
    `build/`, `extract/` or `insert/` contents. `.gitignore` covers these; do not
    weaken it. The game is copyrighted and the project does not distribute it.
    The CSVs in `translation/` hold only the text strings, which is intentional.
    Do not add raw bytes, whole script dumps or other extracted files next to them.
 
-## The two build scripts must stay in sync
+## Build pipeline (`build.py`)
 
-`build.cmd` (Windows) and `build.sh` (Linux) do the same job. `build.cmd` is the
-reference. If you change one, check whether the other needs the same change, and
-say so if you deliberately leave them different.
+`build.py` owns the build steps on all platforms; `build.sh` (POSIX `sh`) and
+`build.cmd` (Windows batch) are thin wrappers that locate Python 3.8+ and
+forward arguments to `build.py`.
 
-Both scripts, in order:
+In order, `build.py`:
 
-1. Verify the ISO's MD5 against `a7d8ff8050ac0d1fd6b0d5970eecbd8d`.
-2. Clear `build/` and extract the ISO into it with 7-Zip.
-3. Copy the three `xmb/` files over the game's icon and background.
-4. Apply `patches/boot.txt` to `BOOT.BIN` with Atlas.
-5. Generate `patches/param.txt` with the build date and apply it to `PARAM.SFO`.
-6. Make the game load the modified boot file. Windows copies `BOOT.BIN` over
-   `EBOOT.BIN`; Linux deletes `EBOOT.BIN`.
-7. Extract the `.KSC`/`.DIC` text files from `DATA.BP` with bpar, into `extract/`.
-8. Copy them to `insert/`, apply the per-character Atlas patches, write them back.
-9. Convert `textures/**/*.png` to `.GIM`: pngquant to 8-bit alpha PNG first, then
-   GimConv with `-bpp4 -N`, then insert with bpar and delete the temporary files.
-10. Launch the `build/` folder in PPSSPP if it is installed.
+1. Locates the `.iso` (passed on the command line or found in the repo root) and
+   verifies its MD5 against `a7d8ff8050ac0d1fd6b0d5970eecbd8d` before clearing
+   `build/` and extracting with `scripts/iso_extract.py`.
+2. Copies the three `xmb/` files over the game's icon and background.
+3. Applies the English IME patch (`scripts/armips_patch.py` on
+   `patches/ime/boot_ime_patch.asm` and `scripts/bpar_tool.py` for
+   `NJBASE.A` / `NJLEARN.A`).
+4. Patches `BOOT.BIN` with `patches/boot.txt` and updates `PARAM.SFO` with the
+   build date via `scripts/atlas_patch.py`, then copies `BOOT.BIN` to `EBOOT.BIN`.
+5. Extracts original `.KSC`/`.DIC` files from `KS*.BPM` into `extract/` (if
+   missing), copies them to `insert/`, applies per-character patches with
+   `scripts/atlas_patch.py`, and injects them back into `DATA.BP` in one pass.
+6. Converts `textures/**/*.png` into a temporary directory with
+   `scripts/png_to_gim.py` and batch-injects them into `DATA.BP`.
+7. Runs `scripts/pool_build.py` in-process (Toro's long-text pool, `NEKO.DIC`,
+   and the 16-character typed-word limit).
+8. Launches `build/` in PPSSPP if installed (unless `--no-launch` is passed).
 
 ### Character name mapping
 
 The game's internal filenames are the animal in Japanese; the patch files use
-the character's English name. Both scripts hardcode this mapping:
+the character's English name. `build.py` maps them as:
 
 | Patch file prefix | Game file | Character |
 |---|---|---|
@@ -115,13 +116,8 @@ the character's English name. Both scripts hardcode this mapping:
 - **POSIX `sh`, not bash.** The shebang is `#!/bin/sh`. No arrays, no `[[ ]]`,
   no `local`, no `${var,,}`, no `source`. Validate with both
   `sh -n build.sh` and `dash -n build.sh`.
-- `set -e` is on. Commands that may fail need explicit handling.
-- Check for missing programs with `command -v`, accumulate into `error=1`, and
-  exit before touching `build/` so the user gets one complete list.
-- Quote all paths. Game folders and ISO filenames can contain spaces.
-- Use `printf` rather than `echo` for anything with escapes or variables.
-- `find ... -exec sh -c '...' sh {} +` is the established pattern for batch work.
-  Variables used inside those subshells must be `export`ed.
+- Keep `build.sh` and `build.cmd` thin wrappers around `build.py`; put build
+  logic in `build.py`. Quote all paths and forward `"$@"`.
 
 ## Atlas script conventions (`patches/*.txt`)
 
@@ -148,8 +144,9 @@ Text goes here<END>
 - `<END>` terminates a string. `[LR]` is a line return.
 - Keep the `//` comment with the original Japanese where it exists. It is how
   reviewers check the translation.
-- `patches/param.txt` is **generated by the build scripts on every run** and is
-  gitignored. Do not edit it or commit it.
+- `scripts/atlas_patch.py build/PSP_GAME/PARAM.SFO --param-sfo` updates the
+  build-dated game title in memory (no generated `patches/param.txt` is needed;
+  `patches/param.txt` stays gitignored for backwards compatibility).
 
 ### Generated patch files
 
@@ -307,34 +304,24 @@ listing into readable KS-style pseudo code (`say "...";`, `sys_22(52, nil);`, `g
 
 ## Testing
 
-**You probably cannot run a full build.** It needs a copy of the game, plus Wine
-with 32-bit support for Atlas and GimConv. State clearly what you did and did not
-verify rather than implying a change is tested.
+**You probably cannot run a full end-to-end build without a copy of the game.**
+State clearly what you did and did not verify rather than implying a change is
+tested against the real ISO.
 
-What you can always do:
+What you can always run without the game (only Python 3.8+ and POSIX `sh`/`dash` needed):
 
 ```sh
-sh -n build.sh && dash -n build.sh    # POSIX syntax check
+sh -n build.sh && dash -n build.sh                          # POSIX syntax check
+python3 -m unittest discover -s scripts -p "test_*.py" -v   # Pure-Python toolchain tests
+python3 weblate/test_ksc_bytes_check.py                     # Weblate byte-limit check
 ```
 
-What you can do without the game: exercise the script's logic in a temporary
-directory with stub executables on `PATH` in place of `wine`, `bpar` and `7zz`.
-This verifies control flow, error handling and cleanup. It does **not** verify
-that the resulting game works.
-
-`pngquant` can be tested for real against the repo's own textures, since they
-are committed:
+If you have the original Japanese ISO locally, you can also run the optional
+real-game texture cross-check and a full `python3 build.py path/to/game.iso --no-launch`
+build (clean up `build/`, `extract/`, `insert/` afterwards and never commit game data):
 
 ```sh
-pngquant --force 16 -o /tmp/out.png textures/GUI/MAIN_MENU/MENU1.png
-file /tmp/out.png     # expect a paletted PNG
-```
-
-The Weblate byte-limit check has its own test. It reads the committed CSVs, so
-it runs without the game. Run it from the repo root:
-
-```sh
-python3 weblate/test_ksc_bytes_check.py
+DDI_ISO_PATH="/path/to/Doko Demo Issho (Japan).iso" python3 scripts/test_png_to_gim.py -v
 ```
 
 Clean up any temporary directories you create.
